@@ -465,7 +465,7 @@ export const SERVICE_PAGES: SeoPage[] = [
     ],
     related: ["/ai-voice-agents", "/crm-automation", "/funnels-for/med-spas", "/funnels-for/dentists", "/funnels-for/gyms", "/compare/ai-voice-agent-vs-human-setter", "/tools/no-show-cost-calculator", "/ai-sales-funnels", "/blog/ai-calling-for-lead-generation", "/ai-appointment-setter/real-estate", "/ai-appointment-setter/insurance", "/ai-voice-agent-dubai", "/ai-agents", "/ai-chat-agent"],
     parent: HUB,
-    updated: "2026-11-23",
+    updated: "2026-11-27",
   },
   {
     path: "/speed-to-lead",

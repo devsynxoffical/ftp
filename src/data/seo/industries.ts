@@ -595,7 +595,7 @@ export const INDUSTRY_PAGES: SeoPage[] = [
     ],
     related: ["/case-studies/med-spa-marketing", "/ai-appointment-setter", "/crm-automation", "/funnels-for/dentists", "/funnels-for/gyms", "/funnels-for/ecommerce", "/templates/no-show-reminder-sequence", "/blog/quiz-funnel-examples", "/ai-voice-agents/dental-clinics", "/ai-answering-service/new-york-ny", "/ai-answering-service", "/ai-receptionist", "/blog/med-spa-patient-acquisition"],
     parent: HUB,
-    updated: "2026-11-23",
+    updated: "2026-11-27",
   },
   {
     path: "/funnels-for/personal-injury-lawyers",
