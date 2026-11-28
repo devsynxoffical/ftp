@@ -216,7 +216,7 @@ export const NOV19_PAGES: SeoPage[] = [
     ],
     related: ["/gohighlevel-agency", "/gohighlevel-expert", "/glossary/gohighlevel-snapshot", "/glossary/gohighlevel", "/blog/gohighlevel-review", "/compare/gohighlevel-alternatives", "/funnels-for/marketing-agencies", "/crm-automation"],
     parent: SERVICES,
-    updated: "2026-11-23",
+    updated: "2026-11-27",
   },
   {
     path: "/compare/gohighlevel-alternatives",

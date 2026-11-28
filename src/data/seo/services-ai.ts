@@ -254,7 +254,7 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
     ],
     related: ["/ai-agents", "/ai-chat-agent", "/speed-to-lead", "/ai-voice-agents/dental-clinics", "/funnels-for/hvac", "/funnels-for/home-services", "/tools/no-show-cost-calculator"],
     parent: HUB,
-    updated: "2026-11-23",
+    updated: "2026-11-27",
   },
   {
     path: "/lead-reactivation",
