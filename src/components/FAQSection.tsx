@@ -212,28 +212,28 @@ export default function FAQSection() {
               className={activeTab === "all" ? "on" : ""}
               onClick={() => setActiveTab("all")}
             >
-              All <b>11</b>
+              All <b>{FAQS_DATA.length}</b>
             </button>
             <button
               type="button"
               className={activeTab === "build" ? "on" : ""}
               onClick={() => setActiveTab("build")}
             >
-              Builds <b>5</b>
+              Builds <b>{FAQS_DATA.filter((f) => f.cat === "build").length}</b>
             </button>
             <button
               type="button"
               className={activeTab === "auto" ? "on" : ""}
               onClick={() => setActiveTab("auto")}
             >
-              Automation <b>3</b>
+              Automation <b>{FAQS_DATA.filter((f) => f.cat === "auto").length}</b>
             </button>
             <button
               type="button"
               className={activeTab === "work" ? "on" : ""}
               onClick={() => setActiveTab("work")}
             >
-              Working together <b>3</b>
+              Working together <b>{FAQS_DATA.filter((f) => f.cat === "work").length}</b>
             </button>
           </div>
 
@@ -253,6 +253,8 @@ export default function FAQSection() {
                     <span>{item.q}</span>
                     <i>&rarr;</i>
                   </button>
+                  {/* Full answer in the HTML for search and answer engines; shown in the chat panel on click. */}
+                  <p hidden>{item.a}</p>
                 </li>
               );
             })}

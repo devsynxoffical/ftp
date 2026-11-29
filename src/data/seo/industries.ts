@@ -550,6 +550,20 @@ export const INDUSTRY_PAGES: SeoPage[] = [
       q: "What should a med spa funnel include?",
       a: "An intro offer page, a short qualification form, instant SMS follow-up, online booking with a deposit, and reminders before the appointment. Each step protects your show rate. Builds start at $999 and go live in 5 to 10 days; published results include $639,000 from 178 clients and $11,700 from $590 in ad spend.",
     },
+    features: {
+      eyebrow: "What we build",
+      heading: "A med spa funnel that",
+      accent: "fills the calendar.",
+      items: [
+        { icon: "target", title: "Intro offer page", text: "One treatment people already search for, at a clear price, with who it is for and what happens at the visit." },
+        { icon: "chat", title: "Instant SMS follow-up", text: "Every lead gets a text within a minute, so they book while they are still interested." },
+        { icon: "calendar", title: "Online booking with deposit", text: "A small deposit at booking filters casual bookers and protects your show rate." },
+        { icon: "bolt", title: "Reminders before the visit", text: "Text, email and call reminders at set intervals, with easy rescheduling." },
+        { icon: "shield", title: "Privacy-safe tracking", text: "Generic booked events through the Conversions API, with no treatment or health details sent to ad platforms." },
+        { icon: "flow", title: "Rebooking automation", text: "Follow-ups timed to each treatment's natural interval turn a first visit into repeat revenue." },
+      ],
+    },
+    planner: { sell: "local" },
     sections: [
       {
         h2: "Picking the intro offer",
@@ -577,6 +591,29 @@ export const INDUSTRY_PAGES: SeoPage[] = [
 </ul>
 <p>Related builds: <a href="/funnels-for/dentists">dentists</a>, <a href="/funnels-for/gyms">gyms</a> and <a href="/funnels-for/ecommerce">eCommerce</a> for clinics selling skincare products.</p>`,
       },
+      {
+        h2: "What should a med spa funnel include?",
+        html: `<ol>
+<li><strong>An intro offer page</strong> for one treatment, with the price and what happens at the visit.</li>
+<li><strong>A short qualification form:</strong> treatment interest, first visit or returning, preferred times.</li>
+<li><strong>Instant SMS follow-up</strong> so the lead books while still interested.</li>
+<li><strong>Online booking with a deposit</strong> to cut casual bookings.</li>
+<li><strong>Reminders before the appointment</strong> by text, email and call.</li>
+</ol>
+<p>Each step protects your show rate. Leads who do not book are followed up by an <a href="/ai-appointment-setter">AI appointment setter</a>.</p>`,
+      },
+      {
+        h2: "How much does med spa lead generation cost?",
+        html: `<p>There are two costs: the funnel build and your ad spend.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Cost</th></tr></thead>
+<tbody>
+<tr><td>Funnel build</td><td>From $999 one-time; $1,999 for the complete suite with CRM, AI booking and reminders</td></tr>
+<tr><td>Ad spend</td><td>Paid by you to Meta or Google; you choose the budget</td></tr>
+<tr><td>Cost per lead in our published med spa campaigns</td><td>From $0.50 on a strong intro offer to about $4.65 (1,011 leads on $4,703)</td></tr>
+</tbody></table></div>
+<p>Cost per lead and per booking depend on your treatment and city, so treat these as examples from our <a href="/case-studies/med-spa-marketing">med spa case studies</a>, not a promise.</p>`,
+      },
     ],
     proof: {
       items: [
@@ -592,10 +629,14 @@ export const INDUSTRY_PAGES: SeoPage[] = [
       { q: "What are good med spa marketing ideas?", a: "Seasonal treatment offers, before-and-after content with consent, referral rewards, and reactivation messages to past clients." },
       { q: "How much does med spa lead generation cost?", a: "Our funnel builds start at $999, plus your ad spend. Cost per lead and per booking depend on your treatment and city." },
       { q: "How do I reduce no-shows at my med spa?", a: "Take a small deposit at booking and send SMS reminders the day before and on the day." },
+      { q: "What is the best intro offer for a med spa?", a: "One treatment people already understand, at a clear price that removes hesitation: a first injectable session, a facial, an intro laser package or a consultation with a credit toward treatment. Use the first visit to build a treatment plan." },
+      { q: "How long does it take to launch a med spa funnel?", a: "Most builds are live in 5 to 10 business days: intro offer page, booking calendar with deposit, reminders and tracking." },
+      { q: "Do med spa ads need special compliance?", a: "Yes. Ad copy should not imply the viewer has a condition, before-and-after images must follow Meta's personal health policies, and treatment or health details should never be sent to ad platforms in events or URLs." },
+      { q: "How do I track which med spa ads bring paying clients?", a: "Send a generic booked event and, later, a purchase value back to the ad platform through the Conversions API, and keep the lead source on the contact in your CRM. That shows cost per booked consult and revenue per campaign." },
     ],
     related: ["/case-studies/med-spa-marketing", "/ai-appointment-setter", "/crm-automation", "/funnels-for/dentists", "/funnels-for/gyms", "/funnels-for/ecommerce", "/templates/no-show-reminder-sequence", "/blog/quiz-funnel-examples", "/ai-voice-agents/dental-clinics", "/ai-answering-service/new-york-ny", "/ai-answering-service", "/ai-receptionist", "/blog/med-spa-patient-acquisition"],
     parent: HUB,
-    updated: "2026-11-27",
+    updated: "2026-11-29",
   },
   {
     path: "/funnels-for/personal-injury-lawyers",

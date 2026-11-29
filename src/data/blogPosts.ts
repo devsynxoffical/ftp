@@ -3,6 +3,7 @@ import { PLAN_POSTS_A } from "./blogPostsPlanA";
 import { PLAN_POSTS_B } from "./blogPostsPlanB";
 import { PLAN_POSTS_C } from "./blogPostsPlanC";
 import { PLAN_POSTS_D } from "./blogPostsPlanD";
+import { DAILY_POSTS } from "./blogPostsDaily";
 
 export type BlogAuthor = Author;
 
@@ -2135,6 +2136,7 @@ export const BLOG_POSTS: BlogPost[] = [
   ...PLAN_POSTS_B,
   ...PLAN_POSTS_C,
   ...PLAN_POSTS_D,
+  ...DAILY_POSTS,
 ];
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {

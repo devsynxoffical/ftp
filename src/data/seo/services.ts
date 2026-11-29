@@ -402,6 +402,20 @@ export const SERVICE_PAGES: SeoPage[] = [
       q: "What is an AI appointment setter?",
       a: "An AI appointment setter is software that talks to your leads by SMS, WhatsApp, Instagram DM or phone, asks your qualification questions and books qualified people into your calendar, around the clock. Builds start at $999, go live in 5 to 10 days, and run at roughly $3 to $9 per booked appointment in our deployments.",
     },
+    features: {
+      eyebrow: "What you get",
+      heading: "An AI setter that",
+      accent: "works every lead.",
+      items: [
+        { icon: "bolt", title: "Replies in seconds", text: "Every form, ad lead and missed call gets a text and, if you want, a call within a minute, day or night." },
+        { icon: "chat", title: "Asks your questions", text: "Three to five qualification questions you approve, such as budget, timeline, location or need." },
+        { icon: "calendar", title: "Books into your calendar", text: "Qualified leads pick a live slot during the conversation, with buffers and working hours respected." },
+        { icon: "flow", title: "Follows up until they book", text: "Leads who go quiet get a short, polite sequence over the next days instead of being forgotten." },
+        { icon: "users", title: "Hands over to a person", text: "Anyone who asks for a human is transferred or booked for a callback, with the conversation attached." },
+        { icon: "chart", title: "Logs everything in your CRM", text: "Answers, outcome and booking are written to the contact, so you can see cost per booked appointment." },
+      ],
+    },
+    planner: { sell: "local" },
     sections: [
       {
         h2: "What is AI lead follow-up?",
@@ -446,6 +460,33 @@ export const SERVICE_PAGES: SeoPage[] = [
         h2: "Best fit",
         html: `<p>Businesses with steady inbound leads and a sales call: <a href="/funnels-for/coaches">coaching</a>, <a href="/ai-appointment-setter/insurance">insurance</a>, <a href="/ai-appointment-setter/real-estate">real estate</a>, <a href="/funnels-for/med-spas">med spas</a>, <a href="/funnels-for/home-services">home services</a>, legal and agencies. See how it fits the full system on our <a href="/">AI automation agency</a> page. The voice technology itself is covered on our <a href="/ai-voice-agents">AI voice agents</a> page, and the human alternative in <a href="/compare/ai-voice-agent-vs-human-setter">AI voice agent vs human setter</a>.</p>`,
       },
+      {
+        h2: "How an AI appointment setter works, step by step",
+        html: `<ol>
+<li><strong>A lead comes in.</strong> A form, a Meta or Google lead ad, a website chat or a missed call creates the contact in your CRM.</li>
+<li><strong>The first message goes out within a minute.</strong> The setter texts the lead by name, mentions what they asked about and asks the first question.</li>
+<li><strong>It qualifies.</strong> It asks the questions you approved and answers common questions from a knowledge base you signed off.</li>
+<li><strong>It offers two specific times.</strong> Slots come from your live calendar, so nothing is double-booked.</li>
+<li><strong>It confirms and reminds.</strong> A confirmation goes out at once, then reminders by SMS and email before the call.</li>
+<li><strong>It rebooks no-shows.</strong> Anyone who misses gets a friendly message with new times.</li>
+</ol>
+<p>Phone calls into your business line are handled the same way by the <a href="/ai-receptionist">AI receptionist</a>, and the speed of the first reply is covered on our <a href="/speed-to-lead">speed to lead automation</a> page.</p>`,
+      },
+      {
+        h2: "AI appointment setter pricing and setup time",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th>Option</th><th>Price</th><th>What it includes</th></tr></thead>
+<tbody>
+<tr><td>Design only</td><td>$999 one-time</td><td>Funnel and booking flow designed for your team or builder</td></tr>
+<tr><td>Design + copy build</td><td>$1,499 one-time</td><td>Complete done-for-you funnel with copy</td></tr>
+<tr><td>Complete suite</td><td>$1,999 one-time</td><td>Funnel, CRM, AI setter and receptionist, automations and tracking</td></tr>
+</tbody></table></div>
+<p>Most builds are live in 5 to 10 business days. Running costs in our deployments are roughly $3 to $9 per booked appointment, paid to the messaging and voice platforms, not to us. There is no monthly retainer for the setter itself.</p>`,
+      },
+      {
+        h2: "When an AI appointment setter is not the right fit",
+        html: `<p>An AI setter multiplies a lead flow that already exists. It is not the right first step if you get only a handful of leads a month, if your offer is not yet proven, or if every sale needs a long, technical conversation before a meeting makes sense. In those cases fix the offer and the lead source first. If you run outbound instead of inbound, read <a href="/blog/ai-calling-for-lead-generation">AI calling for lead generation</a> for the consent rules before you start.</p>`,
+      },
     ],
     proof: {
       items: [
@@ -462,10 +503,13 @@ export const SERVICE_PAGES: SeoPage[] = [
       { q: "Does an AI appointment setter work for insurance agents?", a: "Yes. It can qualify by age, coverage type and state and then book a call with a licensed agent." },
       { q: "Will leads know they are talking to AI?", a: "We recommend being transparent. The setter can introduce itself as an assistant and hand over to a person whenever the lead asks." },
       { q: "Which channels can the AI setter use?", a: "SMS, WhatsApp, email, Instagram and Facebook DMs, website chat and phone calls." },
+      { q: "What is the difference between an AI appointment setter and a chatbot?", a: "A chatbot waits on your website and answers questions. An AI appointment setter starts the conversation with every new lead by text or call, qualifies them, books a time in your calendar and follows up until they book or opt out." },
+      { q: "How fast can an AI appointment setter be set up?", a: "Most builds are live in 5 to 10 business days, including the script, the knowledge base, the calendar and CRM connection, and test conversations before it talks to real leads." },
+      { q: "Does an AI appointment setter work with GoHighLevel?", a: "Yes. Most of our builds run inside GoHighLevel, connected to your calendar, phone numbers and ad accounts, so every conversation and booking is logged on the contact." },
     ],
     related: ["/ai-voice-agents", "/crm-automation", "/funnels-for/med-spas", "/funnels-for/dentists", "/funnels-for/gyms", "/compare/ai-voice-agent-vs-human-setter", "/tools/no-show-cost-calculator", "/ai-sales-funnels", "/blog/ai-calling-for-lead-generation", "/ai-appointment-setter/real-estate", "/ai-appointment-setter/insurance", "/ai-voice-agent-dubai", "/ai-agents", "/ai-chat-agent"],
     parent: HUB,
-    updated: "2026-11-27",
+    updated: "2026-11-29",
   },
   {
     path: "/speed-to-lead",
