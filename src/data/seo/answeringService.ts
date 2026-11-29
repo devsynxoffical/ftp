@@ -37,6 +37,20 @@ export const ANSWERING_SERVICE_PAGES: SeoPage[] = [
       q: "What is an AI answering service?",
       a: "An AI answering service is a voice agent that answers your business phone 24/7, handles common questions, qualifies the caller and books an appointment in your live calendar, then texts your team a summary. Unlike a human message service, it never puts callers on hold and books the job during the call. Our build is included in the $1,999 complete suite and goes live in 5 to 10 business days.",
     },
+    features: {
+      eyebrow: "What you get",
+      heading: "An answering service that",
+      accent: "books the job.",
+      items: [
+        { icon: "phone", title: "Every call answered", text: "First ring, 24/7, with your business name and a natural voice." },
+        { icon: "calendar", title: "Appointments, not messages", text: "The caller hangs up with a booked time instead of a promise of a callback." },
+        { icon: "users", title: "Many calls at once", text: "No hold queue when ten calls arrive together after a storm or a promotion." },
+        { icon: "swap", title: "Human handover", text: "Urgent, sensitive or high-value calls transfer to the person you choose." },
+        { icon: "dollar", title: "No per-call fee from us", text: "A one-time build; call minutes are paid to the voice platform at its usage rates." },
+        { icon: "layers", title: "Logged in your CRM", text: "A summary, recording and outcome for every call, ready before anyone calls back." },
+      ],
+    },
+    planner: { sell: "local" },
     sections: [
       {
         h2: "AI answering service vs a live answering service",
@@ -108,7 +122,7 @@ ${citiesList}
     ],
     related: ["/ai-receptionist", "/ai-appointment-setter", "/speed-to-lead", "/ai-voice-agents", "/ai-answering-service/houston-tx", "/ai-answering-service/new-york-ny", "/crm-automation"],
     parent: { name: "Services", path: "/services" },
-    updated: U,
+    updated: "2026-11-29",
   },
   {
     path: "/ai-answering-service/houston-tx",

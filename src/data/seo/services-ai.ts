@@ -189,6 +189,20 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
       q: "What does an AI receptionist do?",
       a: "In short: an AI receptionist answers your phone 24/7 in a natural voice, answers common questions, takes job details, books appointments and texts your team a summary. It is part of our $1,999 complete suite, with call minutes paid to the voice platform, and goes live in 5 to 10 business days.",
     },
+    features: {
+      eyebrow: "What you get",
+      heading: "A receptionist that",
+      accent: "never misses a call.",
+      items: [
+        { icon: "phone", title: "Answers on the first ring", text: "Every call is picked up 24/7 with your business name, even when ten calls arrive together." },
+        { icon: "chat", title: "Handles common questions", text: "Hours, service area, prices you publish and what to expect, from a list you approve." },
+        { icon: "calendar", title: "Books the job", text: "It checks your live calendar, offers open times and books the appointment during the call." },
+        { icon: "swap", title: "Transfers what matters", text: "Emergencies, existing clients and high-value calls go to the person you choose." },
+        { icon: "bolt", title: "Texts back missed callers", text: "If a call drops, the caller gets a text within seconds asking how you can help." },
+        { icon: "layers", title: "Writes to your CRM", text: "A summary, the reason for the call and the outcome are saved to the contact." },
+      ],
+    },
+    planner: { sell: "local" },
     sections: [
       {
         h2: "What the AI receptionist handles",
@@ -234,6 +248,26 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
         h2: "Cost and setup",
         html: `<p>The build is part of our $1,999 complete suite, which includes the CRM and automations. Call minutes are paid directly to the voice platform at its usage rates, usually $0.10 to $0.25 per minute of talk time. Leads who fill in a form instead of calling are handled by the <a href="/ai-appointment-setter">AI appointment setter</a>. Setup takes 5 to 10 business days: call flow and script, FAQ list, calendar and transfer rules, then at least 50 test calls before your real line is forwarded. Other AI options are on our <a href="/ai-agents">AI agents</a> page, or you can <a href="/book-a-call">book a call</a> to map your call flow.</p>`,
       },
+      {
+        h2: "How much does an AI receptionist cost?",
+        html: `<p>An AI receptionist has two costs: the build and the call minutes.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Cost</th><th>Amount</th><th>Paid to</th></tr></thead>
+<tbody>
+<tr><td>Build</td><td>Included in the $1,999 complete suite, one-time</td><td>Funnels That Print</td></tr>
+<tr><td>Call minutes</td><td>Usually $0.10 to $0.25 per minute of talk time</td><td>The voice platform, directly</td></tr>
+<tr><td>Monthly fee from us</td><td>None</td><td>Not applicable</td></tr>
+</tbody></table></div>
+<p>For comparison, a fully human answering service is billed by the minute on a monthly plan; the numbers are on our <a href="/ai-answering-service">AI answering service</a> page.</p>`,
+      },
+      {
+        h2: "Is an AI receptionist worth it?",
+        html: `<p>It is worth it when missed calls cost you jobs. Three signs: calls arrive while your team is on a job or with a customer, a share of your leads call after hours, and callers who reach voicemail do not call back. The receptionist plugs into the same booking systems behind our published appointment results, such as <a href="/case-studies/home-services-337-appointments-booked">337 home services appointments on $1,621</a>. It is not worth it if you receive only a few calls a week and already answer all of them.</p>`,
+      },
+      {
+        h2: "Does GoHighLevel have an AI receptionist?",
+        html: `<p>Yes. GoHighLevel includes voice AI that can answer inbound calls, and we build most receptionists on it so calls, texts, the calendar and the CRM live in one account. Out of the box it needs a script, a knowledge base, transfer rules and testing before it sounds like your business, which is the work we do. See our <a href="/gohighlevel-expert">GoHighLevel expert</a> page for the wider setup.</p>`,
+      },
     ],
     proof: {
       heading: "Appointment results from our follow-up and booking systems",
@@ -251,10 +285,13 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
       { q: "Does it work for medical or med spa offices?", a: "Yes, for booking and common questions. It should not give medical advice, and HIPAA-sensitive details need a compliant setup, which we discuss before building." },
       { q: "Can callers reach a real person?", a: "Yes. You choose when calls transfer to your team, for example emergencies or existing clients." },
       { q: "Will it sound like a robot?", a: "Modern voice AI sounds natural. We write the script around your business so answers match how your team talks." },
+      { q: "What is the best AI receptionist for a small business?", a: "The best one is the one set up around your calls: it answers with your business name, knows your services and prices, books into your real calendar and transfers urgent calls. The platform matters less than the script, the knowledge base and the testing." },
+      { q: "How long does it take to set up an AI receptionist?", a: "Setup takes 5 to 10 business days: call flow and script, FAQ list, calendar and transfer rules, then test calls before your real line is forwarded." },
+      { q: "Is an AI receptionist better than an answering service?", a: "For volume, after-hours calls and calls that should end in a booking, yes: it answers every call at once and books during the call. A human service is better for sensitive or complex conversations, which is why we set transfer rules." },
     ],
     related: ["/ai-agents", "/ai-chat-agent", "/speed-to-lead", "/ai-voice-agents/dental-clinics", "/funnels-for/hvac", "/funnels-for/home-services", "/tools/no-show-cost-calculator"],
     parent: HUB,
-    updated: "2026-11-27",
+    updated: "2026-11-29",
   },
   {
     path: "/lead-reactivation",

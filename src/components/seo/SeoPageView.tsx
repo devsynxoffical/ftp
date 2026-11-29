@@ -169,6 +169,9 @@ export default function SeoPageView({ path }: { path: string }) {
             <div className="sx-hero-copy">
               <div className="eyebrow mono">{p.eyebrow}</div>
               <h1 className="h1 d">{accentH1(p.h1)}</h1>
+              <p className="mono" style={{ fontSize: 12, opacity: 0.65, margin: "10px 0 0" }}>
+                Updated <time dateTime={p.updated}>{new Date(`${p.updated}T00:00:00Z`).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" })}</time>
+              </p>
               <div className="lead seo-intro" dangerouslySetInnerHTML={{ __html: p.intro }} />
               <div className="seo-cta">
                 <Link className="btn o" href="/book-a-call">
