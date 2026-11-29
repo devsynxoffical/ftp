@@ -6,12 +6,23 @@
     <atom:link href="https://www.funnelsthatprint.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Guides on AI sales funnels, speed-to-lead automation, GoHighLevel workflows, Meta Conversions API tracking and high-ticket funnels, backed by client data.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 23 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
     <image>
       <url>https://www.funnelsthatprint.com/img/og/funnels-that-print-og.jpg</url>
       <title>Funnels That Print Journal</title>
       <link>https://www.funnelsthatprint.com/blog</link>
     </image>
+    <item>
+      <title>How Much Does an AI Receptionist Cost? 2026 Pricing</title>
+      <link>https://www.funnelsthatprint.com/blog/ai-receptionist-cost</link>
+      <guid isPermaLink="true">https://www.funnelsthatprint.com/blog/ai-receptionist-cost</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Rahul Kapoor</dc:creator>
+      <category>AI &amp; Automation</category>
+      <description>AI receptionist cost explained: build price, per-minute usage and a comparison with a human answering service, with worked examples for small businesses.</description>
+      <content:encoded><![CDATA[<p>AI receptionist pricing is confusing because vendors quote it three different ways. This guide separates the build from the usage, shows the math for a small business, and compares it with the published price of a human answering service.</p><ul><li>An AI receptionist has two costs: a one-time build and per-minute usage. Our build is part of the $1,999 complete suite, and call minutes usually run $0.10 to $0.25 per minute, paid to the voice platform.</li><li>A fully human answering service is billed by the minute on a monthly plan. PATLive lists $99 a month for 50 minutes and $349 for 200 minutes as of November 2026.</li><li>At 200 minutes of calls a month, AI usage comes to about $20 to $50, against a $349 human plan. The AI also books the appointment during the call instead of taking a message.</li><li>An AI receptionist pays off when missed calls cost you jobs: calls during busy hours, after-hours calls and callers who do not leave voicemail.</li></ul><p><a href="https://www.funnelsthatprint.com/blog/ai-receptionist-cost">Read the full guide</a></p>]]></content:encoded>
+      <enclosure url="https://www.funnelsthatprint.com/img/blog/ai-calling-for-lead-generation.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Med Spa Patient Acquisition Funnel: Guide With Real Numbers</title>
       <link>https://www.funnelsthatprint.com/blog/med-spa-patient-acquisition</link>
