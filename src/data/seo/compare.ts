@@ -53,7 +53,7 @@ export const COMPARE_PAGES: SeoPage[] = [
       items: [
         { value: "$1.52M", label: "High-ticket consulting funnel on a CRM-driven follow-up stack", href: "/milliondollarcasestudy" },
         { value: "$847K", label: "Low-ticket front end on a ClickFunnels-style checkout", href: "/scalelowticket" },
-        { value: "180", label: "Agency appointments from $2,824 in ad spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
+        { value: "174", label: "Agency appointments from $2,824 in ad spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
       ],
       more: { label: "See all case studies", href: "/case-studies/all" },
     },
@@ -119,7 +119,7 @@ export const COMPARE_PAGES: SeoPage[] = [
     ],
     proof: {
       items: [
-        { value: "180", label: "Agency appointments and $14,040 revenue on $2,824 spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
+        { value: "174", label: "Agency appointments and $14,040 revenue on $2,824 spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
         { value: "$115,500", label: "Coaching revenue, 174 appointments on $2,214 spend", href: "/case-studies/coaching-116k-revenue-on-2214-ad-spend" },
         { value: "$1.52M", label: "High-ticket consulting funnel with CRM follow-up", href: "/milliondollarcasestudy" },
       ],
@@ -133,7 +133,7 @@ export const COMPARE_PAGES: SeoPage[] = [
       { q: "Which has better reporting?", a: "HubSpot, clearly. Its attribution, deal forecasting and custom reports are stronger and easier for leadership to trust. GoHighLevel's dashboards cover pipeline, appointments and source data well enough for most small businesses, and we pair them with Conversions API tracking so the ad platforms see booked calls and sales." },
       { q: "Does HubSpot have a free plan?", a: "Yes. HubSpot's free CRM tools cost $0 and suit a founder or small team logging contacts and deals. Paid features such as automation sequences, removal of HubSpot branding and more seats start at the Starter tier. GoHighLevel has no permanent free plan, only a trial, but includes automation at every paid tier." },
     ],
-    related: ["/gohighlevel-agency", "/crm-automation", "/compare/gohighlevel-vs-systeme-io", "/blog/gohighlevel-review", "/blog/gohighlevel-vs-clickfunnels-lead-generation-2026", "/compare", "/compare/gohighlevel-alternatives"],
+    related: ["/gohighlevel-agency", "/crm-automation", "/compare/gohighlevel-vs-systeme-io", "/blog/gohighlevel-review", "/blog/gohighlevel-vs-clickfunnels-lead-generation-2026", "/compare", "/compare/gohighlevel-alternatives", "/blog/gohighlevel-pricing"],
     parent: HUB,
     updated: U,
   },
@@ -202,7 +202,7 @@ export const COMPARE_PAGES: SeoPage[] = [
       { q: "Can I migrate from Systeme.io to GoHighLevel?", a: "Yes. Contacts and tags export cleanly as CSV, and funnels, email sequences and courses are rebuilt in GoHighLevel. Payment subscriptions are the hardest part, because active subscribers may need to stay on the old checkout until they renew. We plan that cutover before moving any traffic." },
       { q: "Which is better for a course business?", a: "For a solo course creator, Systeme.io is simpler and cheaper and does the job well. Once you add high-ticket coaching calls, a sales team or SMS follow-up, GoHighLevel becomes the better fit. Kajabi is also worth comparing if course experience and community are the priority, which we cover in ClickFunnels vs Kajabi." },
     ],
-    related: ["/gohighlevel-agency", "/compare/gohighlevel-vs-hubspot", "/compare/clickfunnels-vs-kajabi", "/blog/best-funnel-builder-2026", "/blog/low-ticket-funnel-guide", "/compare", "/compare/gohighlevel-alternatives", "/compare/clickfunnels-alternatives"],
+    related: ["/gohighlevel-agency", "/compare/gohighlevel-vs-hubspot", "/compare/clickfunnels-vs-kajabi", "/blog/best-funnel-builder-2026", "/blog/low-ticket-funnel-guide", "/compare", "/compare/gohighlevel-alternatives", "/compare/clickfunnels-alternatives", "/blog/gohighlevel-pricing"],
     parent: HUB,
     updated: U,
   },
@@ -327,7 +327,7 @@ export const COMPARE_PAGES: SeoPage[] = [
     proof: {
       items: [
         { value: "38 sec", label: "Median first contact across 60+ speed-to-lead deployments", href: "/case-leadgen" },
-        { value: "180", label: "Agency appointments booked on $2,824 ad spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
+        { value: "174", label: "Agency appointments booked on $2,824 ad spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
         { value: "52", label: "Roofing calls booked on $646 ad spend", href: "/case-studies/roofing-52-booked-calls" },
         { value: "40", label: "Coaching appointments booked at $35 per lead", href: "/case-studies/coaching-40-appointments-booked" },
       ],
@@ -340,7 +340,7 @@ export const COMPARE_PAGES: SeoPage[] = [
       { q: "Is AI calling legal?", a: "AI calling is regulated. In the United States the FCC treats AI-generated voices as artificial voices under the TCPA, so you need prior express consent before calling, clear disclosure and working opt-outs. We build consent capture into the form and log it in the CRM, but you should confirm requirements for your state and industry with counsel." },
       { q: "Should I replace my setters with AI?", a: "Usually not entirely. The best results come from letting AI handle first contact, after-hours leads, confirmations and old-lead reactivation, while setters focus on high-value prospects and warm transfers. That way each setter spends time on conversations that need a person, and no lead waits hours for a first call." },
     ],
-    related: ["/ai-voice-agents", "/ai-appointment-setter", "/speed-to-lead", "/tools/ai-voice-agent-roi-calculator", "/blog/ai-appointment-setter-voice-agent-cost-setup-results", "/compare", "/ai-agents"],
+    related: ["/ai-voice-agents", "/ai-appointment-setter", "/speed-to-lead", "/tools/ai-voice-agent-roi-calculator", "/blog/ai-appointment-setter-voice-agent-cost-setup-results", "/compare", "/ai-agents", "/blog/how-to-choose-an-answering-service", "/blog/answering-service-cost"],
     parent: HUB,
     updated: U,
   },

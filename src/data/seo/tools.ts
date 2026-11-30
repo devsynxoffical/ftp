@@ -14,7 +14,7 @@ export const TOOL_PAGES: SeoPage[] = [
     eyebrow: "Tools",
     h1: "Free sales funnel calculators for the numbers that decide profit",
     intro:
-      "These free <strong>sales funnel calculators</strong> turn your ad spend, conversion rates and deal values into the five numbers we check first on every audit: funnel conversion, cost per lead, ROAS, the cost of no-shows and the return on an AI voice agent. Each one runs in your browser, shows its formula and needs no email address.",
+      "Looking for one tool? The <a href=\"/tools/funnel-conversion-calculator\">sales funnel calculator</a> models visits, leads, calls and sales in one place. These free <strong>sales funnel calculators</strong> turn your ad spend, conversion rates and deal values into the five numbers we check first on every audit: funnel conversion, cost per lead, ROAS, the cost of no-shows and the return on an AI voice agent. Each one runs in your browser, shows its formula and needs no email address.",
     quick: {
       q: "Which sales funnel calculator should I use first?",
       a: "Start with the funnel conversion calculator, because it shows every stage from visitor to sale and reveals the weakest step. Then use the cost per lead calculator to find your break-even lead price, the ROAS calculator to check profit, and the no-show and AI voice calculators to price the follow-up gaps.",
@@ -71,7 +71,7 @@ export const TOOL_PAGES: SeoPage[] = [
     ],
     related: ["/tools/funnel-conversion-calculator", "/tools/cost-per-lead-calculator", "/tools/roas-calculator", "/templates", "/blog/how-to-increase-funnel-conversion-rate"],
     parent: { name: "Home", path: "/" },
-    updated: "2026-11-09",
+    updated: "2026-11-30",
   },
   {
     path: "/tools/funnel-conversion-calculator",
@@ -154,7 +154,7 @@ export const TOOL_PAGES: SeoPage[] = [
     kind: "tool",
     tool: "cost-per-lead",
     keyword: "cost per lead calculator",
-    title: "Cost Per Lead Calculator + Average CPL by Industry",
+    title: "Cost Per Lead Calculator: CPL and Break-Even CPL",
     description: "Free cost per lead calculator: get your CPL, break-even CPL and cost per customer, plus average cost per lead by industry from 40+ real campaigns.",
     eyebrow: "Free tool",
     h1: "Cost per lead calculator with break-even CPL",
@@ -219,6 +219,30 @@ ${cplBenchmarkTable()}
 </ul>
 <p>Our guide on <a href="/blog/how-to-reduce-cost-per-lead">how to reduce cost per lead</a> goes deeper.</p>`,
       },
+      {
+        h2: "CPL calculator formulas at a glance",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th>Number</th><th>Formula</th><th>With the default inputs</th></tr></thead>
+<tbody>
+<tr><td>Cost per lead (CPL)</td><td>Ad spend ÷ leads</td><td>$5,000 ÷ 250 = $20</td></tr>
+<tr><td>Cost per customer</td><td>CPL ÷ lead-to-customer rate</td><td>$20 ÷ 5% = $400</td></tr>
+<tr><td>Gross profit per customer</td><td>Revenue per customer × gross margin</td><td>$4,000 × 50% = $2,000</td></tr>
+<tr><td>Break-even CPL</td><td>Gross profit per customer × lead-to-customer rate</td><td>$2,000 × 5% = $100</td></tr>
+<tr><td>Headroom per lead</td><td>Break-even CPL minus CPL</td><td>$100 minus $20 = $80</td></tr>
+</tbody></table></div>
+<p>The calculator above does the same arithmetic with your numbers. Nothing is sent to a server and no email address is needed.</p>`,
+      },
+      {
+        h2: "How do you lower cost per lead?",
+        html: `<ol>
+<li><strong>Fix the offer first.</strong> A clearer promise lowers CPL more than any targeting change.</li>
+<li><strong>Shorten the path.</strong> Send clicks to a short quiz or form built for one action. Our <a href="/funnel-builder">funnel builder service</a> covers the build.</li>
+<li><strong>Verify phone numbers.</strong> You pay for fewer leads, but more of them answer.</li>
+<li><strong>Reply within a minute.</strong> Faster follow-up raises the lead-to-customer rate, which raises your break-even CPL. See <a href="/speed-to-lead">speed to lead</a>.</li>
+<li><strong>Send conversions back to the ad platform</strong> so it optimizes for booked calls, not form fills.</li>
+</ol>
+<p>The step-by-step guide is <a href="/blog/how-to-reduce-cost-per-lead">how to reduce cost per lead</a>.</p>`,
+      },
     ],
     proof: {
       items: [
@@ -236,10 +260,12 @@ ${cplBenchmarkTable()}
       { q: "Why is my cost per lead low but sales are poor?", a: "The ad platform is optimizing for form fills, so it finds people who fill forms rather than people who buy. Add verification and qualification, then send booked calls or sales back through the Conversions API so the algorithm learns which leads matter. Cost per lead may rise while cost per sale falls." },
       { q: "How is cost per lead different from cost per acquisition?", a: "Cost per lead counts every form fill or call. Cost per acquisition, also called CAC, counts only paying customers, so it equals cost per lead divided by your lead-to-customer rate. In the default example, a $20 lead with a 5% close rate produces a $400 cost per customer." },
       { q: "How many leads do I need for a reliable number?", a: "Aim for at least 100 leads and a full sales cycle before trusting the lead-to-customer rate. Cost per lead stabilizes faster, often within a few hundred dollars of spend, but close rate takes longer because leads need time to book, attend and buy before you can count them." },
+      { q: "What is the formula for break-even cost per lead?", a: "Break-even cost per lead is revenue per customer, multiplied by gross margin, multiplied by the lead-to-customer rate. With $4,000 revenue, a 50% margin and a 5% close rate, break-even CPL is $100. Any lead that costs less than that earns gross profit on average, and anything above it loses money." },
+      { q: "Is this CPL calculator free?", a: "Yes. The cost per lead calculator runs in your browser, needs no email address and stores nothing. Enter ad spend and leads for the same period, then add your close rate, revenue per customer and margin to see the break-even figure and how much headroom each lead has." },
     ],
-    related: ["/tools", "/tools/funnel-conversion-calculator", "/tools/roas-calculator", "/glossary/cost-per-lead", "/blog/how-to-reduce-cost-per-lead", "/blog/roofing-lead-generation-funnel-cost-per-lead-playbook", "/facebook-ads-agency"],
+    related: ["/tools", "/tools/funnel-conversion-calculator", "/tools/roas-calculator", "/glossary/cost-per-lead", "/blog/how-to-reduce-cost-per-lead", "/blog/roofing-lead-generation-funnel-cost-per-lead-playbook", "/facebook-ads-agency", "/funnel-builder", "/speed-to-lead", "/pricing"],
     parent: HUB,
-    updated: "2026-11-09",
+    updated: "2026-11-30",
   },
   {
     path: "/tools/roas-calculator",

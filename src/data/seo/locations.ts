@@ -133,7 +133,7 @@ export const LOCATION_PAGES: SeoPage[] = [
       heading: "Booked appointments from our funnel and follow-up builds",
       items: [
         { value: "174", label: "Coaching appointments, $115,500 revenue", href: "/case-studies/coaching-116k-revenue-on-2214-ad-spend" },
-        { value: "180", label: "Agency appointments on $2,824 ad spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
+        { value: "174", label: "Agency appointments on $2,824 ad spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
         { value: "140", label: "Webinar appointments, 29.7x ROAS", href: "/case-studies/webinar-65k-revenue-on-2184-ad-spend" },
         { value: "10", label: "Real estate appointments booked", href: "/case-studies/real-estate-10-appointments-booked" },
       ],
@@ -235,7 +235,7 @@ export const LOCATION_PAGES: SeoPage[] = [
       items: [
         { value: "$15,900", label: "Agency closed in 10 days", href: "/case-studies/agency-15900-closed-in-10-days" },
         { value: "235", label: "New clients signed by an agency", href: "/case-studies/agency-235-new-clients-signed" },
-        { value: "180", label: "Appointments booked on $2,824 ad spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
+        { value: "174", label: "Appointments booked on $2,824 ad spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
         { value: "$1.52M", label: "High-ticket consulting funnel, 19 months", href: "/milliondollarcasestudy" },
       ],
       more: { label: "Browse agency and SaaS results", href: "/case-studies/agency-saas-lead-generation" },
@@ -248,7 +248,7 @@ export const LOCATION_PAGES: SeoPage[] = [
       { q: "Do you build snapshots for agencies?", a: "Yes. If you run an agency on GoHighLevel, we can build the system once and package it as a snapshot, so each new client sub-account starts with the funnels, pipelines, workflows, calendars and custom values in place. You then only change the client-specific details instead of rebuilding." },
       { q: "What is the difference between a GoHighLevel expert and a GoHighLevel agency?", a: "An expert or developer usually executes a defined build or fix. An agency also owns strategy, copy, ads, tracking and ongoing optimization. We do both: fixed-scope builds for teams that want to run the account themselves, and done-for-you systems for businesses that want a partner accountable for results." },
     ],
-    related: ["/gohighlevel-agency", "/compare/funnel-agency-vs-freelancer", "/glossary/gohighlevel-snapshot", "/crm-automation", "/blog/gohighlevel-review", "/compare/gohighlevel-vs-hubspot", "/ai-voice-agent-dubai", "/funnels-for/marketing-agencies", "/gohighlevel-white-label", "/glossary/gohighlevel"],
+    related: ["/gohighlevel-agency", "/compare/funnel-agency-vs-freelancer", "/glossary/gohighlevel-snapshot", "/crm-automation", "/blog/gohighlevel-review", "/compare/gohighlevel-vs-hubspot", "/ai-voice-agent-dubai", "/funnels-for/marketing-agencies", "/gohighlevel-white-label", "/glossary/gohighlevel", "/blog/gohighlevel-pricing", "/pricing"],
     parent: HUB,
     updated: "2026-11-20",
   },
