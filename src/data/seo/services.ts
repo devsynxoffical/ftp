@@ -524,8 +524,22 @@ export const SERVICE_PAGES: SeoPage[] = [
       "<strong>Speed to lead automation</strong> contacts every new lead within seconds, by text, call and email, before they move on to a competitor. We build it into your CRM with missed-call text-back, round-robin routing and a 5-day sequence for leads who do not answer. Across 60+ deployments it lifted lead-to-booking rates 2.4x on the same ads.",
     quick: {
       q: "What is speed to lead automation?",
-      a: "Speed to lead automation is a workflow that fires the moment a lead submits a form: an SMS from a real name, an immediate call from a rep or AI agent, and an email, all within about 60 seconds. Unanswered leads get retries and a short nurture sequence, and inbound missed calls get an instant text back.",
+      a: "Speed to lead automation contacts every new lead within about 60 seconds by text, call and email, then retries and nurtures anyone who does not answer. It suits any business that sells through a call. Builds start at $999 and go live in 5 to 10 days; in our campaigns, first-minute contact rate was 84% against 27% after an hour.",
     },
+    features: {
+      eyebrow: "What you get",
+      heading: "Every lead answered",
+      accent: "in under a minute.",
+      items: [
+        { icon: "bolt", title: "Text in seconds", text: "An SMS from a real name goes out within about 10 seconds of the form, referencing what the lead asked for." },
+        { icon: "phone", title: "Call inside a minute", text: "The next available rep or an AI voice agent calls while the lead is still on their phone." },
+        { icon: "chat", title: "Missed-call text-back", text: "Anyone who rings your business line and gets no answer receives a text right away." },
+        { icon: "swap", title: "Round-robin routing", text: "Leads are shared across reps by rules you set, so nobody waits for one busy person." },
+        { icon: "flow", title: "Retries and a 5-day sequence", text: "Unreached leads get call retries at 10 minutes and 2 hours, then texts and emails with a booking link." },
+        { icon: "chart", title: "Response time on a dashboard", text: "Time to first contact is tracked for every lead, so slow follow-up is visible." },
+      ],
+    },
+    planner: { sell: "local" },
     sections: [
       {
         h2: "Why the first minute matters",
@@ -550,6 +564,32 @@ export const SERVICE_PAGES: SeoPage[] = [
         h2: "What it needs to work",
         html: `<p>Accurate phone numbers (we use OTP verification on high-volume funnels), a CRM that can trigger texts and calls in real time, such as <a href="/gohighlevel-agency">GoHighLevel</a>, and a calendar the rep or agent can book into. Model the cost per lead you can afford with the <a href="/tools/cost-per-lead-calculator">cost per lead calculator</a>, and see why automation beats manual follow-up in <a href="/compare/ai-voice-agent-vs-human-setter">AI voice agent vs human setter</a>.</p>`,
       },
+      {
+        h2: "What is speed to lead?",
+        html: `<p><strong>Speed to lead</strong> is the time between a prospect asking to be contacted and your first reply. Speed to lead automation makes that reply happen within about 60 seconds, by text, call and email, at any hour. In our campaigns the contact rate is 84% when the lead is reached in the first minute and 27% after a one-hour delay.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Time to first contact</th><th>Contact rate in our campaigns</th></tr></thead>
+<tbody>
+<tr><td>Within the first minute</td><td>84%</td></tr>
+<tr><td>After one hour</td><td>27%</td></tr>
+</tbody></table></div>
+<p>More figures and their sources are in our <a href="/blog/speed-to-lead-statistics">speed to lead statistics</a> guide.</p>`,
+      },
+      {
+        h2: "Speed to lead automation pricing and setup",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th>Option</th><th>Price</th><th>What it includes</th></tr></thead>
+<tbody>
+<tr><td>Design only</td><td>$999 one-time</td><td>Funnel and booking flow designed for your team or builder</td></tr>
+<tr><td>Design + copy build</td><td>$1,499 one-time</td><td>Complete done-for-you funnel with copy</td></tr>
+<tr><td>Complete suite</td><td>$1,999 one-time</td><td>Funnel, CRM, speed to lead workflow, AI follow-up and tracking</td></tr>
+</tbody></table></div>
+<p>Most builds are live in 5 to 10 business days. Texts, calls and software are paid by you to the platform at its rates. After the first contact, an <a href="/ai-appointment-setter">AI appointment setter</a> can qualify and book the lead, and an <a href="/ai-receptionist">AI receptionist</a> covers inbound calls.</p>`,
+      },
+      {
+        h2: "When speed to lead automation is not the fix",
+        html: `<p>Fast follow-up multiplies good leads; it does not repair bad ones. It is not the fix if most of your leads have wrong phone numbers, if you get only a few leads a month and already call each one at once, or if your offer does not convert even when you reach people quickly. In those cases start with the lead source and the offer, then add the automation.</p>`,
+      },
     ],
     proof: {
       items: [
@@ -566,10 +606,13 @@ export const SERVICE_PAGES: SeoPage[] = [
       { q: "Which CRM do I need?", a: "Any CRM that can send texts and trigger calls in real time from a form. We build most speed-to-lead systems in GoHighLevel because SMS, calling, email, calendar and pipeline are in one account, but HubSpot and other CRMs can work with the right integrations." },
       { q: "What if the lead does not answer?", a: "The workflow retries the call at 10 minutes and 2 hours, keeps the SMS thread open, then moves the lead into a 5-day sequence of texts and emails with a booking link. Any reply stops the sequence and alerts a rep immediately." },
       { q: "Will instant texts annoy leads?", a: "Not when the lead has just asked to be contacted and the message is short, personal and relevant. Texts come from a real person's name, reference what the lead asked for and offer a quick call. Every message includes an opt-out, and opt-outs are honored instantly." },
+      { q: "What is a good lead response time?", a: "Under one minute for a new form lead. In our campaigns the contact rate was 84% in the first minute and 27% after an hour, so every minute of delay costs conversations." },
+      { q: "How much does speed to lead automation cost?", a: "It is part of our builds, which are a one-time $999, $1,499 or $1,999 depending on scope. Texts, calls and CRM software are paid directly to the platform. Most builds are live in 5 to 10 business days." },
+      { q: "What is missed call text back?", a: "When someone calls your business line and nobody answers, the system sends them a text within seconds asking how you can help. It keeps the conversation alive instead of losing the caller to the next company on their list." },
     ],
     related: ["/crm-automation", "/ai-voice-agents", "/funnels-for/roofing", "/funnels-for/hvac", "/funnels-for/personal-injury-lawyers", "/compare/ai-voice-agent-vs-human-setter", "/tools/cost-per-lead-calculator", "/ai-sales-funnels", "/blog/speed-to-lead-statistics", "/funnels-for/car-dealerships", "/funnels-for/pressure-washing", "/ai-chat-agent", "/lead-reactivation"],
     parent: HUB,
-    updated: U,
+    updated: "2026-11-29",
   },
   {
     path: "/vsl-funnels",
