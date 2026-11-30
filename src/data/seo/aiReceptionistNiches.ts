@@ -16,17 +16,17 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
   {
     path: "/ai-receptionist/hvac",
     kind: "service",
-    keyword: "ai receptionist for hvac",
+    keyword: "hvac answering service",
     serviceType: "AI receptionist for HVAC companies",
-    title: "AI Receptionist for HVAC: Answer Every Call and Book Jobs",
-    description: "An AI receptionist for HVAC companies that answers every call 24/7, triages no-heat and no-cool emergencies, books service windows and texts back misses.",
-    eyebrow: "AI receptionist for HVAC",
-    h1: "AI receptionist for HVAC companies that books every service call",
+    title: "HVAC Answering Service: Never Miss an Emergency Call",
+    description: "HVAC answering service that answers every call 24/7, triages no-heat and no-cool emergencies, books service windows and texts back missed callers.",
+    eyebrow: "HVAC answering service",
+    h1: "HVAC Answering Service for No-Heat and No-Cool Calls",
     intro:
-      "An <strong>AI receptionist for HVAC</strong> answers your business line whenever your dispatcher cannot: during the morning rush, while techs are on a roof, and at 11 pm when a family has no heat. It asks what is wrong, separates emergencies from routine maintenance, books the right service window from your calendar, sends urgent calls to the on-call tech and writes every call into your CRM. Peak-season calls stop going to voicemail, and voicemail is where HVAC jobs go to the next company on Google.",
+      "Our <strong>HVAC answering service</strong> is an AI receptionist for HVAC companies that answers your business line whenever your dispatcher cannot: during the morning rush, while techs are on a roof, and at 11 pm when a family has no heat. It asks what is wrong, separates emergencies from routine maintenance, books the right service window from your calendar, sends urgent calls to the on-call tech and writes every call into your CRM. Peak-season calls stop going to voicemail, and voicemail is where HVAC jobs go to the next company on Google.",
     quick: {
-      q: "What does an AI receptionist for HVAC do?",
-      a: "It answers every inbound call 24/7, asks about the system and the problem, flags no-heat, no-cool and safety calls as emergencies, books repair, maintenance or estimate appointments into your calendar, transfers urgent calls to the on-call tech, and texts back anyone whose call was missed. Each call is summarised in your CRM with the address and issue.",
+      q: "What is an HVAC answering service?",
+      a: "An HVAC answering service picks up your calls when your dispatcher cannot. Ours is an AI receptionist for HVAC: it answers 24/7, flags no-heat, no-cool and safety calls, books repair and maintenance visits and transfers emergencies to the on-call tech. The build is part of our one-time $1,999 complete suite and is usually live in 5 to 10 business days.",
     },
     features: {
       eyebrow: "Built for HVAC",
@@ -94,6 +94,23 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
         h2: "How much does an AI receptionist for HVAC cost?",
         html: `${COST}<p>To see what missed calls cost you today, multiply your monthly missed calls by your booking rate and average ticket, or use the <a href="/tools/no-show-cost-calculator">no-show cost calculator</a>. Read more about the general setup on our <a href="/ai-receptionist">AI receptionist</a> page, or see how we generate HVAC leads on <a href="/funnels-for/hvac">HVAC lead generation</a>.</p>`,
       },
+      {
+        h2: "HVAC answering service: AI or a human service?",
+        html: `<p>Many searches for a HVAC answering service are looking for a human service, and that is a fair option. The honest comparison, using <a href="https://www.patlive.com/pricing/" rel="nofollow noopener" target="_blank">PATLive's published prices</a> for a fully human, US-based service as listed in November 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Human answering service (PATLive)</th><th>AI answering service (our build)</th></tr></thead>
+<tbody>
+<tr><td>200 minutes a month</td><td>$349 plan</td><td>About $20 to $50 in usage at $0.10 to $0.25 per minute</td></tr>
+<tr><td>Setup</td><td>Free trial, monthly plan</td><td>One-time build in the $1,999 complete suite</td></tr>
+<tr><td>On the call</td><td>Takes a message or follows a script</td><td>Books the appointment in your live calendar</td></tr>
+<tr><td>Busy periods</td><td>Depends on staffing</td><td>Every call answered at once</td></tr>
+</tbody></table></div>
+<p>Calls that need a person still transfer to your team. The full comparison is on our <a href="/ai-answering-service">AI answering service</a> page, and night and weekend coverage is covered on the <a href="/after-hours-answering-service">after hours answering service</a> page.</p>`,
+      },
+      {
+        h2: "Seasonal call spikes and maintenance plan bookings",
+        html: `<p>HVAC call volume is not steady. A heat wave or a cold snap can bring a week of calls in one afternoon, and a human service or a single dispatcher cannot answer them all at once. The AI answers every call immediately, books emergencies first and offers routine callers the next open window. In quieter months the same system books tune-ups and maintenance plan visits, and usage costs fall with the call volume. The lead side of the business is covered on our <a href="/funnels-for/hvac">HVAC lead generation</a> page.</p>`,
+      },
     ],
     proof: {
       heading: "HVAC results from our booking and follow-up systems",
@@ -111,25 +128,27 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
       { q: "What happens during peak season when hundreds of people call?", a: "The AI receptionist answers many calls at the same time, so callers are not left on hold. You set how many emergency slots it can book per day, and once those are full it books the next available window or takes details for a callback." },
       { q: "Can it quote prices for repairs or new systems?", a: "Only what you approve. Most HVAC companies let it quote a diagnostic or trip fee and a maintenance plan price, and book an in-home estimate for replacements. It never invents a price that is not in the script." },
       { q: "How long does setup take?", a: "Five to ten business days. We map your call types, write the script, load your service area and FAQs, connect the calendar and transfer numbers, and run at least 50 test calls, including emergencies and strong accents, before forwarding your real line." },
+      { q: "How much does an HVAC answering service cost?", a: "A fully human service such as PATLive lists $349 a month for 200 minutes as of November 2026. Our AI answering service is a one-time build in the $1,999 complete suite, with call minutes usually $0.10 to $0.25 each, paid to the voice platform." },
+      { q: "Does an HVAC answering service cover after hours?", a: "Yes. It answers nights, weekends and holidays, books routine calls for the next open window and transfers true emergencies such as no heat in winter to the on-call tech." },
     ],
     related: ["/ai-receptionist", "/ai-receptionist/plumbers", "/ai-receptionist/contractors", "/funnels-for/hvac", "/speed-to-lead", "/ai-appointment-setter", "/gohighlevel-expert", "/case-studies/hvac-lead-generation"],
     parent: RECEPTIONIST,
-    updated: U,
+    updated: "2026-11-30",
   },
   {
     path: "/ai-receptionist/plumbers",
     kind: "service",
-    keyword: "ai receptionist for plumbers",
+    keyword: "plumbing answering service",
     serviceType: "AI receptionist for plumbing companies",
-    title: "AI Receptionist for Plumbers: Never Miss an Emergency Call",
-    description: "AI receptionist for plumbers that answers every call 24/7, triages burst pipes and backups, books service calls and texts back missed callers in seconds.",
-    eyebrow: "AI receptionist for plumbers",
-    h1: "AI receptionist for plumbers that answers while you are under the sink",
+    title: "Plumbing Answering Service: AI That Books Jobs 24/7",
+    description: "Plumbing answering service that answers every call 24/7, triages burst pipes and backups, books the job and texts back missed callers within seconds.",
+    eyebrow: "Plumbing answering service",
+    h1: "Plumbing Answering Service for Emergency and Routine Calls",
     intro:
-      "An <strong>AI receptionist for plumbers</strong> picks up every call when your hands are full, literally. It answers in your company name, finds out whether the caller has a burst pipe or a dripping tap, gives approved shut-off steps for emergencies, books the job into your calendar, sends urgent calls to whoever is on call and logs everything in your CRM. Plumbing emergencies do not wait for voicemail, and neither do the customers who call the next plumber on the list.",
+      "Our <strong>plumbing answering service</strong> is an AI receptionist for plumbers that picks up every call when your hands are full, literally. It answers in your company name, finds out whether the caller has a burst pipe or a dripping tap, gives approved shut-off steps for emergencies, books the job into your calendar, sends urgent calls to whoever is on call and logs everything in your CRM. Plumbing emergencies do not wait for voicemail, and neither do the customers who call the next plumber on the list.",
     quick: {
-      q: "What does an AI receptionist for plumbers do?",
-      a: "It answers inbound calls 24/7, identifies the problem, flags emergencies such as burst pipes, no water, sewage backups and leaking water heaters, tells callers where to shut off the water, books the visit into your calendar, transfers urgent calls to the on-call plumber and texts back any missed caller within seconds.",
+      q: "What is a plumbing answering service?",
+      a: "A plumbing answering service picks up your calls when you cannot. Ours is an AI receptionist for plumbers: it answers 24/7, flags emergencies such as burst pipes, books the job into your calendar and transfers urgent calls to the on-call plumber. The build is part of our one-time $1,999 complete suite and is usually live in 5 to 10 business days.",
     },
     features: {
       eyebrow: "Built for plumbers",
@@ -187,6 +206,19 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
         h2: "How much does an AI receptionist for plumbers cost?",
         html: `${COST}<p>For most plumbing companies one recovered emergency call a week pays for the minutes many times over. See the full feature list on our <a href="/ai-receptionist">AI receptionist</a> page, or <a href="/book-a-call">book a call</a> to map your call types.</p>`,
       },
+      {
+        h2: "Plumbing answering service: AI or a human service?",
+        html: `<p>Many searches for a plumbing answering service are looking for a human service, and that is a fair option. The honest comparison, using <a href="https://www.patlive.com/pricing/" rel="nofollow noopener" target="_blank">PATLive's published prices</a> for a fully human, US-based service as listed in November 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Human answering service (PATLive)</th><th>AI answering service (our build)</th></tr></thead>
+<tbody>
+<tr><td>200 minutes a month</td><td>$349 plan</td><td>About $20 to $50 in usage at $0.10 to $0.25 per minute</td></tr>
+<tr><td>Setup</td><td>Free trial, monthly plan</td><td>One-time build in the $1,999 complete suite</td></tr>
+<tr><td>On the call</td><td>Takes a message or follows a script</td><td>Books the appointment in your live calendar</td></tr>
+<tr><td>Busy periods</td><td>Depends on staffing</td><td>Every call answered at once</td></tr>
+</tbody></table></div>
+<p>Calls that need a person still transfer to your team. The full comparison is on our <a href="/ai-answering-service">AI answering service</a> page, and night and weekend coverage is covered on the <a href="/after-hours-answering-service">after hours answering service</a> page.</p>`,
+      },
     ],
     proof: {
       heading: "Home service results from our booking and follow-up systems",
@@ -204,10 +236,12 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
       { q: "Can it take a deposit or card payment?", a: "We do not set receptionists up to take card details by voice. If you take deposits, the receptionist can text a secure payment link from your existing payment provider after the booking." },
       { q: "What if a caller is outside my service area?", a: "It checks the ZIP code against your service area. Callers outside it are told politely, and you can choose to have it refer them on, take their details anyway or offer an out-of-area fee." },
       { q: "How quickly can I go live?", a: "Five to ten business days, including at least 50 test calls covering emergencies, quotes, wrong numbers and unclear callers. Your real line is only forwarded once the test calls pass." },
+      { q: "How much does a plumbing answering service cost?", a: "A fully human service such as PATLive lists $349 a month for 200 minutes as of November 2026. Our AI answering service is a one-time build in the $1,999 complete suite, with call minutes usually $0.10 to $0.25 each, paid to the voice platform." },
+      { q: "Is an answering service for plumbers worth it?", a: "It is worth it when calls arrive while you are on a job and callers who reach voicemail ring the next plumber. One extra booked job a month usually covers the running cost." },
     ],
     related: ["/ai-receptionist", "/ai-receptionist/hvac", "/ai-receptionist/contractors", "/funnels-for/home-services", "/speed-to-lead", "/ai-appointment-setter", "/gohighlevel-expert", "/crm-automation"],
     parent: RECEPTIONIST,
-    updated: U,
+    updated: "2026-11-30",
   },
   {
     path: "/ai-receptionist/contractors",
@@ -314,17 +348,17 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
   {
     path: "/ai-receptionist/real-estate",
     kind: "service",
-    keyword: "ai receptionist for real estate",
+    keyword: "real estate answering service",
     serviceType: "AI receptionist for real estate agents and brokerages",
-    title: "AI Receptionist for Real Estate: Answer Every Lead 24/7",
-    description: "An AI receptionist for real estate agents and brokerages that answers listing and sign calls 24/7, qualifies buyers and sellers and books showings.",
-    eyebrow: "AI receptionist for real estate",
-    h1: "AI receptionist for real estate agents that answers every listing call",
+    title: "Real Estate Answering Service for Agents and Teams",
+    description: "Real estate answering service that answers listing and sign calls 24/7, qualifies buyers and sellers, books showings and logs every lead in your CRM.",
+    eyebrow: "Real estate answering service",
+    h1: "Real Estate Answering Service That Qualifies Every Lead",
     intro:
-      "An <strong>AI receptionist for real estate</strong> answers sign calls, listing inquiries and seller questions when you are at a showing, a closing or asleep. It answers questions about the property from your approved listing details, finds out whether the caller is buying, selling or both, checks their timeline and financing status, books a showing or a valuation call into your calendar, and logs every conversation in your CRM. Fewer warm leads go cold because nobody picked up.",
+      "Our <strong>real estate answering service</strong> is an AI receptionist for real estate that answers sign calls, listing inquiries and seller questions when you are at a showing, a closing or asleep. It answers questions about the property from your approved listing details, finds out whether the caller is buying, selling or both, checks their timeline and financing status, books a showing or a valuation call into your calendar, and logs every conversation in your CRM. Fewer warm leads go cold because nobody picked up.",
     quick: {
-      q: "What does an AI receptionist for real estate do?",
-      a: "It answers inbound calls 24/7, answers questions about your listings from approved details, asks whether the caller wants to buy, sell or both, checks timeline and pre-approval, books showings or listing appointments into your calendar, transfers hot leads to the agent on duty and texts back anyone who called and hung up.",
+      q: "What is a real estate answering service?",
+      a: "A real estate answering service picks up listing and sign calls when you are at a showing or a closing. Ours is an AI voice agent for real estate: it answers 24/7, qualifies buyers and sellers, books showings and logs each lead in your CRM. The build is part of our one-time $1,999 complete suite and is usually live in 5 to 10 business days.",
     },
     features: {
       eyebrow: "Built for real estate",
@@ -376,6 +410,30 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
         h2: "How much does an AI receptionist for real estate cost?",
         html: `${COST}<p>One extra listing appointment a quarter usually covers it many times over. See how we generate real estate leads on <a href="/funnels-for/real-estate">real estate lead generation</a>, or read the general setup on our <a href="/ai-receptionist">AI receptionist</a> page.</p>`,
       },
+      {
+        h2: "Real estate answering service: AI or a human service?",
+        html: `<p>Many searches for a real estate answering service are looking for a human service, and that is a fair option. The honest comparison, using <a href="https://www.patlive.com/pricing/" rel="nofollow noopener" target="_blank">PATLive's published prices</a> for a fully human, US-based service as listed in November 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Human answering service (PATLive)</th><th>AI answering service (our build)</th></tr></thead>
+<tbody>
+<tr><td>200 minutes a month</td><td>$349 plan</td><td>About $20 to $50 in usage at $0.10 to $0.25 per minute</td></tr>
+<tr><td>Setup</td><td>Free trial, monthly plan</td><td>One-time build in the $1,999 complete suite</td></tr>
+<tr><td>On the call</td><td>Takes a message or follows a script</td><td>Books the appointment in your live calendar</td></tr>
+<tr><td>Busy periods</td><td>Depends on staffing</td><td>Every call answered at once</td></tr>
+</tbody></table></div>
+<p>Calls that need a person still transfer to your team. The full comparison is on our <a href="/ai-answering-service">AI answering service</a> page, and night and weekend coverage is covered on the <a href="/after-hours-answering-service">after hours answering service</a> page.</p>`,
+      },
+      {
+        h2: "Lead qualification questions and CRM handoff",
+        html: `<ol>
+<li><strong>Buying, selling or both?</strong> The answer decides which agent and which calendar.</li>
+<li><strong>Which property or area?</strong> For sign calls it confirms the listing; for sellers it takes the address.</li>
+<li><strong>Timeline:</strong> ready now, within three months, or just looking.</li>
+<li><strong>Financing:</strong> pre-approved, cash or not started.</li>
+<li><strong>Best time for a showing or a valuation call.</strong></li>
+</ol>
+<p>The answers, a summary and the booking are written to the contact in your CRM and the agent on duty is alerted. Form leads who do not call are worked by the <a href="/ai-appointment-setter/real-estate">AI appointment setter for real estate</a>.</p>`,
+      },
     ],
     proof: {
       heading: "Real estate results from our booking and follow-up systems",
@@ -393,9 +451,11 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
       { q: "Will it work for a whole brokerage?", a: "Yes. Calls can be routed by listing, by area or by round-robin across agents, with separate calendars and an office line for everything else. Brokers see a summary of every call across the team." },
       { q: "Does it handle fair housing correctly?", a: "It answers every caller from the same approved script and is set up not to discuss protected characteristics or steer callers. Your broker approves the script before launch, and you keep a record of every conversation." },
       { q: "How fast can it go live?", a: "Five to ten business days: we write the scripts for buyers, sellers and listing questions, load your listings, connect calendars and transfer numbers, and run at least 50 test calls before your number is forwarded." },
+      { q: "How much does a real estate answering service cost?", a: "A fully human service such as PATLive lists $349 a month for 200 minutes as of November 2026. Our AI answering service is a one-time build in the $1,999 complete suite, with call minutes usually $0.10 to $0.25 each, paid to the voice platform." },
+      { q: "What is an AI voice agent for real estate?", a: "It is voice software that answers or returns calls for an agent or team, answers listing questions from approved details, qualifies the caller and books a showing or valuation call. It is the technology behind our real estate answering service." },
     ],
     related: ["/ai-receptionist", "/ai-appointment-setter/real-estate", "/funnels-for/real-estate", "/ai-receptionist/contractors", "/lead-reactivation", "/ai-appointment-setter", "/gohighlevel-expert", "/case-studies/real-estate-lead-generation"],
     parent: RECEPTIONIST,
-    updated: U,
+    updated: "2026-11-30",
   },
 ];

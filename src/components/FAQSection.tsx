@@ -11,6 +11,18 @@ interface FAQItem {
 
 const FAQS_DATA: FAQItem[] = [
   {
+    q: "What does a sales funnel agency do?",
+    a: "A sales funnel agency plans, writes, designs and builds the pages and follow-up that turn ad clicks into booked calls or sales. Ours also adds AI receptionists, AI appointment setters and CRM automation, so leads are answered and booked.",
+    cat: "build",
+    tags: ["Funnels", "AI", "CRM"],
+  },
+  {
+    q: "What does a sales funnel consultant do?",
+    a: "A sales funnel consultant reviews your offer, traffic and follow-up and recommends what to change. We start every project with that review, then build the funnel for you in 5 to 10 days.",
+    cat: "work",
+    tags: ["Consulting", "Audit"],
+  },
+  {
     q: "What does an AI automation agency do?",
     a: "It builds systems that answer, qualify and book your leads without manual work: AI receptionists, AI appointment setters, CRM pipelines and follow-up sequences.",
     cat: "build",

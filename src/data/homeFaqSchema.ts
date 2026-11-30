@@ -10,6 +10,22 @@ export const HOME_FAQ_SCHEMA = {
   mainEntity: [
     {
       "@type": "Question",
+      name: "What does a sales funnel agency do?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "A sales funnel agency plans, writes, designs and builds the pages and follow-up that turn ad clicks into booked calls or sales. Ours also adds AI receptionists, AI appointment setters and CRM automation, so leads are answered and booked.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "What does a sales funnel consultant do?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "A sales funnel consultant reviews your offer, traffic and follow-up and recommends what to change. We start every project with that review, then build the funnel for you in 5 to 10 days.",
+      },
+    },
+    {
+      "@type": "Question",
       name: "What does an AI automation agency do?",
       acceptedAnswer: {
         "@type": "Answer",

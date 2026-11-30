@@ -5140,6 +5140,10 @@ main {
 @media (prefers-reduced-motion:reduce){.sx-feat-grid li,.sx-gal-grid a,.sx-gal-img img,.fp-out.on{transition:none;animation:none}}
 
 /* Home: every service as a tag list */
+.hx-consult{margin-top:clamp(44px,5vw,70px);max-width:860px}
+.hx-consult h3{margin:0 0 16px}
+.hx-consult p{margin:0 0 14px;font-size:16px;line-height:1.65;color:var(--body)}
+.hx-consult a{font-weight:600;text-decoration:underline;text-underline-offset:3px;color:var(--fg)}
 .hx-svc{margin-top:clamp(44px,5vw,70px)}
 .hx-svc h3{margin:0 0 18px}
 .hx-svc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
