@@ -18,7 +18,7 @@ export const PLAN_POSTS_C: BlogPost[] = [
     category: "AI & Automation",
     author: AUTHORS.rahul,
     publishedAt: "2026-11-06",
-    updatedAt: "2026-11-06",
+    updatedAt: "2026-11-30",
     readTime: "8 min read",
     image: "/img/blog/speed-to-lead-statistics.jpg",
     imageAlt: "Dashboard showing a lead response time histogram with most first contacts under 60 seconds next to a phone receiving an instant text message",
@@ -83,6 +83,7 @@ export const PLAN_POSTS_C: BlogPost[] = [
 <section id="why-it-matters">
   <h2>1. Why Speed to Lead Statistics Matter</h2>
   <p><strong>Speed to lead statistics</strong> answer one practical question: how much revenue do you lose for every minute a new lead waits? The answer from both published research and our own client data is the same in direction, if not in exact size. Leads go cold fast, and the business that reaches them first usually gets the conversation.</p>
+  <p>If you want this fixed rather than measured, see our <a href="/speed-to-lead">speed to lead</a> service, which contacts every new lead within 60 seconds.</p>
   <p>The problem with most statistics pages on this topic is that they repeat the same few numbers without saying where they came from, and some of the figures in circulation cannot be traced to any study at all. In this article we separate three things clearly: what the two best-known studies actually covered, what we measured ourselves across more than 60 deployments, and what you should measure in your own business.</p>
   <p>If you need the definition first, see our <a href="/glossary/speed-to-lead">speed to lead glossary entry</a>. If you already know the theory and want the system, our <a href="/speed-to-lead">speed-to-lead service</a> page shows what we build.</p>
 </section>

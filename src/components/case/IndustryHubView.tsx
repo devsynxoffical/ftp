@@ -18,7 +18,7 @@ const PLAYBOOK: Record<string, { href: string; anchor: string }> = {
   "roofing-lead-generation": { href: "/funnels-for/roofing", anchor: "roofing lead generation funnel" },
   "mva-personal-injury-lead-generation": { href: "/funnels-for/personal-injury-lawyers", anchor: "personal injury lead funnel" },
   "mortgage-insurance-lead-generation": { href: "/funnels-for/mortgage", anchor: "mortgage lead funnel" },
-  "med-spa-marketing": { href: "/funnels-for/med-spas", anchor: "med spa patient acquisition funnel" },
+  "med-spa-marketing": { href: "/funnels-for/med-spas", anchor: "med spa lead generation funnel" },
   "hvac-lead-generation": { href: "/funnels-for/hvac", anchor: "HVAC lead funnel" },
   "solar-home-services-lead-generation": { href: "/funnels-for/solar", anchor: "solar lead funnel" },
   "real-estate-lead-generation": { href: "/funnels-for/real-estate", anchor: "real estate lead funnel" },

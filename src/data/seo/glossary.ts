@@ -780,7 +780,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
         { value: "88%", label: "Show rate with 3-channel reminders", href: "/ai-appointment-setter" },
         { value: "174", label: "Coaching appointments on $2,214 spend", href: "/case-studies/coaching-116k-revenue-on-2214-ad-spend" },
         { value: "140", label: "Webinar appointments, $64,960 revenue", href: "/case-studies/webinar-65k-revenue-on-2184-ad-spend" },
-        { value: "180", label: "Appointments on $2,824 spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
+        { value: "174", label: "Appointments on $2,824 spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
       ],
       more: { label: "See coaching and consulting results", href: "/case-studies/coaching-consulting-funnels" },
     },
@@ -1018,7 +1018,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
     proof: {
       items: [
         { value: "5,628", label: "HVAC appointments booked", href: "/case-studies/hvac-5628-appointments-booked" },
-        { value: "180", label: "Appointments on $2,824 spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
+        { value: "174", label: "Appointments on $2,824 spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
         { value: "337", label: "Home services appointments on $1,621", href: "/case-studies/home-services-337-appointments-booked" },
       ],
       more: { label: "See agency and SaaS results", href: "/case-studies/agency-saas-lead-generation" },

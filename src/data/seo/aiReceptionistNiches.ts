@@ -341,7 +341,7 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
       { q: "Do I keep my business number?", a: "Yes. You forward calls to the receptionist from your existing number, or use a separate tracked number for ads so you can see which campaigns bring booked estimates." },
       { q: "How do I know it is working?", a: "Every call gets a summary and outcome in your CRM, and you see weekly counts of answered calls, booked estimates, transfers and after-hours calls. That makes it easy to compare with the calls you were missing before." },
     ],
-    related: ["/ai-receptionist", "/ai-receptionist/hvac", "/ai-receptionist/plumbers", "/funnels-for/roofing", "/funnels-for/home-services", "/lead-generation-agency", "/ai-appointment-setter", "/gohighlevel-expert"],
+    related: ["/ai-receptionist", "/ai-receptionist/hvac", "/ai-receptionist/plumbers", "/funnels-for/roofing", "/funnels-for/home-services", "/lead-generation-agency", "/ai-appointment-setter", "/gohighlevel-expert", "/blog/business-calls-going-to-voicemail", "/blog/how-to-choose-an-answering-service", "/blog/answering-service-cost", "/pricing"],
     parent: RECEPTIONIST,
     updated: U,
   },

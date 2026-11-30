@@ -37,7 +37,7 @@ export const SERVICE_PAGES: SeoPage[] = [
 <tr><td>Design + copy build</td><td>$1,499 one-time</td><td>Design, direct-response copy, VSL script, full ClickFunnels or GoHighLevel build, order bumps and upsells, 14 days of QA.</td></tr>
 <tr><td>Full funnel suite</td><td>$1,999 one-time</td><td>Everything above plus CRM pipelines, email and SMS workflows, booking and reminders, AI voice booking agent, tracking and 30 days of support.</td></tr>
 </tbody></table></div>
-<p>Ad spend, software subscriptions and AI calling minutes are paid directly by the client. Use the <a href="/tools/funnel-conversion-calculator">funnel conversion calculator</a> to model what a build needs to return.</p>`,
+<p>Ad spend, software subscriptions and AI calling minutes are paid directly by the client. Use the <a href="/tools/funnel-conversion-calculator">funnel conversion calculator</a> to model what a build needs to return. The same packages, with usage costs, are on the <a href="/pricing">pricing</a> page, and the build process is on our <a href="/funnel-builder">funnel builder service</a> page.</p>`,
       },
       {
         h2: "Who the services are for",
@@ -65,9 +65,9 @@ export const SERVICE_PAGES: SeoPage[] = [
       { q: "Which platforms do you build on?", a: "Most lead generation builds run on GoHighLevel because the CRM, SMS, email, calendar and automation live in one account. Product funnels with order bumps and upsells often use ClickFunnels for checkout. We also integrate HubSpot, Shopify, Calendly and custom code when the business already depends on them." },
       { q: "Do you run the ads as well?", a: "The core services are the funnel, automation, AI and tracking. Many case studies on this site include ad management and done-with-you sessions where we work inside the client's ad account. On a strategy call we confirm whether you need ads managed or only the system the ads send traffic to." },
     ],
-    related: ["/funnels-for", "/case-studies", "/tools/funnel-conversion-calculator", "/compare/funnel-agency-vs-freelancer", "/lead-generation-agency-dubai", "/gohighlevel-expert", "/blog/how-much-does-a-sales-funnel-cost"],
+    related: ["/funnels-for", "/case-studies", "/tools/funnel-conversion-calculator", "/compare/funnel-agency-vs-freelancer", "/lead-generation-agency-dubai", "/gohighlevel-expert", "/blog/how-much-does-a-sales-funnel-cost", "/pricing", "/funnel-builder", "/answering-service/medical-offices"],
     parent: { name: "Home", path: "/" },
-    updated: U,
+    updated: "2026-11-30",
   },
   {
     path: "/sales-funnel-agency",
@@ -197,7 +197,7 @@ export const SERVICE_PAGES: SeoPage[] = [
       { q: "Which CRM does it connect to?", a: "Any CRM with webhooks or an API. We build most on GoHighLevel because the form trigger, calendar and pipeline sit in one account, but we also connect HubSpot and other CRMs. The AI writes the call outcome, answers and booked slot back to the contact record." },
       { q: "Is it compliant to call leads with AI?", a: "It can be, when the lead has given consent to be called and texted on the form, the agent discloses it is an AI in the opening lines, and calling hours and opt-outs are respected. Rules differ by country and state, so scripts should be reviewed before launch." },
     ],
-    related: ["/ai-voice-agents", "/ai-appointment-setter", "/funnels-for/personal-injury-lawyers", "/funnels-for/coaches", "/funnels-for/mortgage", "/compare/ai-voice-agent-vs-human-setter", "/tools/ai-voice-agent-roi-calculator", "/blog/speed-to-lead-statistics", "/ai-agents", "/ai-chat-agent"],
+    related: ["/ai-voice-agents", "/ai-appointment-setter", "/funnels-for/personal-injury-lawyers", "/funnels-for/coaches", "/funnels-for/mortgage", "/compare/ai-voice-agent-vs-human-setter", "/tools/ai-voice-agent-roi-calculator", "/blog/speed-to-lead-statistics", "/ai-agents", "/ai-chat-agent", "/funnel-builder", "/pricing"],
     parent: HUB,
     updated: U,
   },
@@ -206,17 +206,31 @@ export const SERVICE_PAGES: SeoPage[] = [
     kind: "service",
     keyword: "gohighlevel agency",
     serviceType: "GoHighLevel setup and automation",
-    title: "GoHighLevel Agency: Setup, Snapshots and Automation",
-    description: "GoHighLevel agency services: account setup, funnels, pipelines, workflows, calendars, snapshots and white-label builds, done for you in 5 to 10 days.",
+    title: "GoHighLevel Agency: Setup, White Label and Experts",
+    description: "GoHighLevel agency for setup, automation, snapshots and white label builds. Hire a GHL expert for a fixed one-time price, live in 5 to 10 business days.",
     eyebrow: "GoHighLevel agency",
-    h1: "GoHighLevel agency services: setup, workflows and snapshots",
+    h1: "GoHighLevel agency for setup, automation and white label builds",
     intro:
       "As a <strong>GoHighLevel agency</strong>, we set up and automate HighLevel accounts for businesses and for other agencies: funnels and forms, pipelines, calendars, SMS and email workflows, AI calling and reporting. Most of the lead generation results on this site run on GoHighLevel, and a typical build is live in 5 to 10 business days.",
     quick: {
-      q: "What does a GoHighLevel agency set up?",
-      a: "A GoHighLevel agency configures the account end to end: funnels and forms, the CRM pipeline and stages, calendars with round-robin and reminders, SMS and email workflows, missed-call text-back, conversation AI, reputation requests and dashboards. Agencies also get snapshots, reusable templates that clone the whole setup into client sub-accounts.",
+      q: "What does a GoHighLevel agency do?",
+      a: "A GoHighLevel agency sets up and automates your HighLevel account: funnels and forms, the CRM pipeline, calendars, SMS and email workflows, missed-call text-back, AI calling and reporting. For other agencies it also builds snapshots and white label setups. Our builds cost $999 to $1,999 one-time and are usually live in 5 to 10 business days.",
     },
     gallery: { heading: "GoHighLevel systems in real", slugs: ["agency-15900-closed-in-10-days", "agency-14k-revenue-on-2824-ad-spend", "coaching-116k-revenue-on-2214-ad-spend", "roofing-686-leads-at-5-31-cpl"] },
+    features: {
+      eyebrow: "What you get",
+      heading: "A working GoHighLevel account,",
+      accent: "built for how you sell.",
+      items: [
+        { icon: "layers", title: "Funnels and forms", text: "Multi-step forms, quizzes and landing pages built inside your account." },
+        { icon: "flow", title: "Pipelines and workflows", text: "Stages that match your sales process, with SMS and email follow-up on every lead." },
+        { icon: "calendar", title: "Calendars and reminders", text: "Round-robin booking, buffers and reminder sequences that lift show rates." },
+        { icon: "phone", title: "Missed-call text-back and AI", text: "Texts on missed calls, conversation AI and an AI voice booking agent." },
+        { icon: "swap", title: "Snapshots and white label", text: "One build packaged as a snapshot for every client sub-account, under your brand." },
+        { icon: "chart", title: "Reporting", text: "Dashboards and conversion tracking so booked calls trace back to the ad." },
+      ],
+    },
+    planner: { sell: "b2b" },
     sections: [
       {
         h2: "What we build in GoHighLevel",
@@ -241,11 +255,48 @@ export const SERVICE_PAGES: SeoPage[] = [
         h2: "Who uses it",
         html: `<p>GoHighLevel suits businesses that book appointments: <a href="/funnels-for/roofing">roofers</a>, <a href="/funnels-for/hvac">HVAC companies</a>, <a href="/funnels-for/med-spas">med spas</a>, <a href="/funnels-for/real-estate">real estate teams</a>, <a href="/funnels-for/coaches">coaches</a> and lead generation agencies.</p>`,
       },
+      {
+        h2: "How does a GoHighLevel setup work?",
+        html: `<ol>
+<li><strong>Discovery call.</strong> We map your offer, lead sources and sales steps.</li>
+<li><strong>Plan and fixed price.</strong> You get a written plan within one business day.</li>
+<li><strong>Build.</strong> Funnels, pipeline, calendars and workflows are built in your own account.</li>
+<li><strong>Connect.</strong> Phone, email domain, calendar, ad accounts and tracking are connected.</li>
+<li><strong>Test.</strong> Every form, text, booking and reminder is tested with real numbers.</li>
+<li><strong>Launch and handover.</strong> Most setups are live in 5 to 10 business days, with a walkthrough for your team.</li>
+</ol>`,
+      },
+      {
+        h2: "What does a GoHighLevel agency cost?",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th>Package</th><th>Price</th><th>Includes</th></tr></thead>
+<tbody>
+<tr><td>Design only</td><td>$999 one-time</td><td>Funnel design, desktop and mobile layouts, wireframes, developer handoff.</td></tr>
+<tr><td>Design, copy and build</td><td>$1,499 one-time</td><td>Design, copy, the full build and 14 days of QA.</td></tr>
+<tr><td>Complete suite</td><td>$1,999 one-time</td><td>Everything above plus CRM pipelines, email and SMS workflows, booking and reminders, AI voice booking agent, tracking and 30 days of support.</td></tr>
+</tbody></table></div><p>The GoHighLevel subscription and usage for SMS, calls and email are paid by you to GoHighLevel. Plan prices are in our <a href="/blog/gohighlevel-pricing">GoHighLevel pricing guide</a>, and every package is on the <a href="/pricing">pricing</a> page.</p>`,
+      },
+      {
+        h2: "GoHighLevel white label for agencies",
+        html: `<p>If you want to sell the software under your own brand, we set up the white label side as well: your domain and branding, SaaS mode plans, a snapshot that loads your funnels and workflows into each new client account, and onboarding automation. That work has its own page: <a href="/gohighlevel-white-label">GoHighLevel white label</a>.</p>`,
+      },
+      {
+        h2: "Should you hire a GoHighLevel expert or an agency?",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th></th><th>Freelance GHL expert</th><th>GoHighLevel agency</th></tr></thead>
+<tbody>
+<tr><td>Best for</td><td>A fix or one workflow in an existing account</td><td>A full build: funnel, CRM, follow-up, AI and tracking</td></tr>
+<tr><td>Skills</td><td>One person, usually strong on the platform</td><td>Strategy, copy, design and build in one team</td></tr>
+<tr><td>Price</td><td>Usually hourly</td><td>Fixed one-time price, $999 to $1,999 with us</td></tr>
+<tr><td>Timeline</td><td>Depends on availability</td><td>Usually 5 to 10 business days</td></tr>
+</tbody></table></div>
+<p>If you already have an account and need audits, fixes or single automations, see our <a href="/gohighlevel-expert">GoHighLevel expert</a> page. It is the right place to hire a GHL expert for a defined job.</p>`,
+      },
     ],
     proof: {
       items: [
         { value: "1,890", label: "Agency leads at $6.72 each", href: "/case-studies/agency-1890-leads-at-6-72-cpl" },
-        { value: "180", label: "Appointments on $2,824 spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
+        { value: "174", label: "Appointments on $2,824 spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
         { value: "5,628", label: "HVAC appointments booked", href: "/case-studies/hvac-5628-appointments-booked" },
         { value: "337", label: "Home services appointments on $1,621", href: "/case-studies/home-services-337-appointments-booked" },
       ],
@@ -257,10 +308,13 @@ export const SERVICE_PAGES: SeoPage[] = [
       { q: "Can you migrate me from another CRM?", a: "Yes. We export contacts, tags and pipeline stages from your current CRM, rebuild forms and workflows in GoHighLevel, and test every automation before switching your ads over. Historical email and SMS conversations usually stay in the old system for reference rather than being migrated." },
       { q: "How long does a GoHighLevel setup take?", a: "A standard business setup with funnel, pipeline, calendar, speed-to-lead and reminder workflows takes 5 to 10 business days. Agency snapshots with several funnels and niche variations take longer and are scoped on a strategy call before work starts. You review everything on staging links before launch." },
       { q: "Does GoHighLevel include AI calling?", a: "GoHighLevel has native conversation AI for SMS and voice, which handles confirmations and simple questions well. For full qualification calls we connect a dedicated AI voice agent by webhook, which writes outcomes and booked slots back into the GoHighLevel pipeline and triggers the right reminders." },
+      { q: "How much does a GoHighLevel agency charge?", a: "Our GoHighLevel builds are fixed one-time prices: $999 for design only, $1,499 for design, copy and the full build, and $1,999 for the complete suite with pipelines, workflows, booking, the AI voice booking agent and tracking. Your GoHighLevel subscription and usage are paid to GoHighLevel directly." },
+      { q: "Can you white label GoHighLevel for my agency?", a: "Yes. We set up your branding and domain, SaaS mode plans, a snapshot that loads your funnels and workflows into each client account, and onboarding automation. Full white labeling with SaaS mode needs the $497 a month agency plan at the time of writing. Details are on our GoHighLevel white label page." },
+      { q: "What is the difference between a GoHighLevel expert and a GoHighLevel agency?", a: "A GoHighLevel expert is usually one specialist hired for a defined job, such as fixing a workflow or auditing an account. A GoHighLevel agency delivers the whole system, including strategy, copy, design, the build and tracking. We offer both: fixed-price builds here and expert help for existing accounts." },
     ],
-    related: ["/crm-automation", "/funnels-for/hvac", "/funnels-for/real-estate", "/funnels-for/med-spas", "/compare/gohighlevel-vs-hubspot", "/glossary/gohighlevel-snapshot", "/tools/cost-per-lead-calculator", "/gohighlevel-expert", "/funnels-for/marketing-agencies", "/ai-chat-agent", "/gohighlevel-white-label", "/glossary/gohighlevel"],
+    related: ["/crm-automation", "/funnels-for/hvac", "/funnels-for/real-estate", "/funnels-for/med-spas", "/compare/gohighlevel-vs-hubspot", "/glossary/gohighlevel-snapshot", "/tools/cost-per-lead-calculator", "/gohighlevel-expert", "/funnels-for/marketing-agencies", "/ai-chat-agent", "/gohighlevel-white-label", "/glossary/gohighlevel", "/pricing", "/blog/gohighlevel-pricing", "/funnel-builder"],
     parent: HUB,
-    updated: U,
+    updated: "2026-11-30",
   },
   {
     path: "/crm-automation",
@@ -318,7 +372,7 @@ export const SERVICE_PAGES: SeoPage[] = [
       { q: "Can automation work with my sales team?", a: "Yes. Automation handles the repetitive steps, such as first contact, reminders and chasing no-shows, and hands leads to people at the right moment. Reps get tasks and notifications when a lead replies or books, so they spend their time on conversations instead of admin." },
       { q: "How do I know the automations are working?", a: "We build a dashboard with the numbers that matter: speed to first contact, contact rate, booking rate, show rate and close rate by source. Every workflow is tested end to end before launch, and we review the numbers after the first weeks of real traffic, then fix the weakest step first." },
     ],
-    related: ["/gohighlevel-agency", "/speed-to-lead", "/funnels-for/med-spas", "/funnels-for/dentists", "/funnels-for/insurance", "/compare/gohighlevel-vs-hubspot", "/tools/no-show-cost-calculator", "/gohighlevel-expert", "/blog/lead-nurturing-strategies", "/lead-reactivation"],
+    related: ["/gohighlevel-agency", "/speed-to-lead", "/funnels-for/med-spas", "/funnels-for/dentists", "/funnels-for/insurance", "/compare/gohighlevel-vs-hubspot", "/tools/no-show-cost-calculator", "/gohighlevel-expert", "/blog/lead-nurturing-strategies", "/lead-reactivation", "/blog/gohighlevel-pricing", "/pricing"],
     parent: HUB,
     updated: U,
   },
@@ -383,7 +437,7 @@ export const SERVICE_PAGES: SeoPage[] = [
       { q: "Do I need to tell people they are speaking to an AI?", a: "We always disclose it in the first lines of the call. It is the honest approach, many jurisdictions require it, and in our experience clear disclosure followed by a quick, useful conversation keeps more prospects on the line than trying to pass as human." },
       { q: "How do you test the agent before launch?", a: "We run at least 50 internal test calls covering normal bookings, objections, interruptions, wrong numbers and requests for a human, then fix the script and knowledge base before the agent touches a real lead. After launch we review transcripts weekly for the first month." },
     ],
-    related: ["/ai-appointment-setter", "/ai-sales-funnels", "/funnels-for/personal-injury-lawyers", "/funnels-for/solar", "/funnels-for/insurance", "/compare/ai-voice-agent-vs-human-setter", "/tools/ai-voice-agent-roi-calculator", "/blog/ai-calling-for-lead-generation", "/ai-voice-agents/dental-clinics", "/ai-voice-agent-dubai", "/ai-agents", "/ai-receptionist"],
+    related: ["/ai-appointment-setter", "/ai-sales-funnels", "/funnels-for/personal-injury-lawyers", "/funnels-for/solar", "/funnels-for/insurance", "/compare/ai-voice-agent-vs-human-setter", "/tools/ai-voice-agent-roi-calculator", "/blog/ai-calling-for-lead-generation", "/ai-voice-agents/dental-clinics", "/ai-voice-agent-dubai", "/ai-agents", "/ai-receptionist", "/answering-service/medical-offices", "/blog/business-calls-going-to-voicemail", "/blog/how-to-choose-an-answering-service"],
     parent: HUB,
     updated: U,
   },
@@ -619,16 +673,30 @@ export const SERVICE_PAGES: SeoPage[] = [
     kind: "service",
     keyword: "vsl funnel",
     serviceType: "VSL funnel build",
-    title: "VSL Funnel: Video Sales Letter Funnels for High-Ticket",
-    description: "VSL funnels for high-ticket offers: the video sales letter script, page, application, booking calendar and reminders, built and connected in 5 to 10 days.",
+    title: "VSL Funnel: Done-For-You Video Sales Letter Funnels",
+    description: "VSL funnel builds that book calls: the script, VSL page, application, calendar, reminders and tracking, built for you in 5 to 10 business days. From $999.",
     eyebrow: "VSL funnels",
-    h1: "VSL funnels for high-ticket offers",
+    h1: "VSL funnel builds that book calls for high-ticket offers",
     intro:
       "A <strong>VSL funnel</strong> uses a video sales letter to explain the offer, build belief and pre-qualify prospects before they book a call. We write the VSL script, build the page, application and booking flow, and connect reminders and tracking. The VSL was a core part of the $1.52M high-ticket consulting funnel documented on this site.",
     quick: {
       q: "What is a VSL funnel?",
       a: "A VSL funnel is a sales funnel built around a video sales letter: a 5 to 20 minute video that presents the problem, the mechanism, proof and the offer. Viewers who are convinced apply or book a call, so salespeople speak to prospects who already understand the offer and have pre-qualified themselves.",
     },
+    features: {
+      eyebrow: "What you get",
+      heading: "A VSL funnel,",
+      accent: "written and built for you.",
+      items: [
+        { icon: "chat", title: "VSL script", text: "Hook, problem, mechanism, proof, offer and call to action, written for your offer." },
+        { icon: "layers", title: "VSL page", text: "One headline, the video, proof and a single call to action, for desktop and mobile." },
+        { icon: "target", title: "Application", text: "Budget, timeline and situation questions that filter who reaches the calendar." },
+        { icon: "calendar", title: "Booking and reminders", text: "A calendar with a confirmation step, a pre-call video and reminder texts." },
+        { icon: "flow", title: "Follow-up", text: "Email and SMS for people who watched and did not book." },
+        { icon: "chart", title: "Tracking", text: "Booked, attended and closed calls reported back to the ad platform." },
+      ],
+    },
+    planner: { sell: "coaching" },
     sections: [
       {
         h2: "When a VSL funnel is the right choice",
@@ -652,6 +720,41 @@ export const SERVICE_PAGES: SeoPage[] = [
         h2: "Who uses VSL funnels",
         html: `<p><a href="/funnels-for/coaches">Coaches</a>, <a href="/funnels-for/consultants">consultants</a>, agencies, <a href="/funnels-for/saas">B2B software</a> and premium services. Estimate whether your numbers support a VSL funnel with the <a href="/tools/funnel-conversion-calculator">funnel conversion calculator</a>.</p>`,
       },
+      {
+        h2: "VSL funnel structure, page by page",
+        html: `<ol>
+<li><strong>Ad.</strong> One problem and one promise, sending the click to the next step.</li>
+<li><strong>Quiz or opt-in (optional).</strong> A short diagnostic for cold traffic, so the viewer arrives with context.</li>
+<li><strong>VSL page.</strong> Headline, the video and one button. Nothing else to click.</li>
+<li><strong>Application.</strong> Four to six questions on situation, budget and timeline.</li>
+<li><strong>Calendar.</strong> Qualified applicants pick a time. Others get a different next step.</li>
+<li><strong>Confirmation page.</strong> A short pre-call video and what to prepare.</li>
+<li><strong>Reminders.</strong> Email and SMS before the call to lift the show rate.</li>
+</ol>
+<p>We build the funnel and write the script. Filming and editing the video is your side or your video team's. If you want the page-by-page teardown of live examples, see <a href="/blog/vsl-funnel-examples">VSL funnel examples</a>.</p>`,
+      },
+      {
+        h2: "What does a VSL funnel cost?",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th>Package</th><th>Price</th><th>Includes</th></tr></thead>
+<tbody>
+<tr><td>Design only</td><td>$999 one-time</td><td>Funnel design, desktop and mobile layouts, wireframes, developer handoff.</td></tr>
+<tr><td>Design, copy and build</td><td>$1,499 one-time</td><td>Design, copy, the full build and 14 days of QA.</td></tr>
+<tr><td>Complete suite</td><td>$1,999 one-time</td><td>Everything above plus CRM pipelines, email and SMS workflows, booking and reminders, AI voice booking agent, tracking and 30 days of support.</td></tr>
+</tbody></table></div><p>The VSL script is part of the $1,499 and $1,999 packages. Ad spend, software and video production are not included. All packages are on the <a href="/pricing">pricing</a> page.</p>`,
+      },
+      {
+        h2: "VSL funnel or webinar funnel?",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th></th><th>VSL funnel</th><th>Webinar funnel</th></tr></thead>
+<tbody>
+<tr><td>Format</td><td>A recorded video, watched on demand</td><td>A live or automated presentation at a set time</td></tr>
+<tr><td>Time asked of the prospect</td><td>Minutes</td><td>Usually an hour</td></tr>
+<tr><td>Best for</td><td>Always-on traffic to a booked call</td><td>Launches, cohorts and offers that need teaching</td></tr>
+<tr><td>Main number to watch</td><td>Cost per booked call</td><td>Show-up rate and offer conversion</td></tr>
+</tbody></table></div>
+<p>The longer comparison is at <a href="/compare/vsl-funnel-vs-webinar-funnel">VSL funnel vs webinar funnel</a>, and the alternative is on our <a href="/webinar-funnels">webinar funnel</a> page.</p>`,
+      },
     ],
     proof: {
       items: [
@@ -668,10 +771,12 @@ export const SERVICE_PAGES: SeoPage[] = [
       { q: "Are VSL funnels still effective in 2026?", a: "Yes, when the VSL is placed after some qualification rather than as a locked wall for cold traffic. A short quiz first, then a focused video on the results page, captures far more leads while keeping the authority and pre-selling that make VSLs close well." },
       { q: "What should a VSL funnel include besides the video?", a: "A strong headline above the video, proof below it, an application with qualifying questions, a booking calendar, confirmation and reminders, a pre-call video, and tracking of booked, attended and closed calls. The follow-up after booking often decides more revenue than the video itself." },
       { q: "VSL funnel or webinar funnel?", a: "A VSL suits offers you can explain in under 15 minutes and sell on a one-to-one call. A webinar suits offers that need a longer teaching session, or when you want to present to many prospects at once and sell during or after the event." },
+      { q: "How much does a VSL funnel cost to build?", a: "Our VSL funnel builds are one-time prices. The $1,499 package covers design, copy, the VSL script and the full build with 14 days of QA. The $1,999 complete suite adds the CRM pipeline, follow-up, booking reminders, AI voice booking agent and tracking. Video production and ad spend are separate." },
+      { q: "Do you film and edit the VSL video?", a: "No. We write the script and build the funnel around the video: the page, application, calendar, reminders and tracking. You record the video yourself or with your own video team, using the script and a simple shot guide. Many clients record on a phone or as slides with voiceover." },
     ],
-    related: ["/quiz-funnels", "/webinar-funnels", "/funnels-for/coaches", "/funnels-for/consultants", "/funnels-for/saas", "/blog/high-ticket-vsl-vs-interactive-quiz-funnel-2026", "/tools/funnel-conversion-calculator", "/blog/vsl-funnel-examples", "/compare/vsl-funnel-vs-webinar-funnel", "/landing-page-design"],
+    related: ["/quiz-funnels", "/webinar-funnels", "/funnels-for/coaches", "/funnels-for/consultants", "/funnels-for/saas", "/blog/high-ticket-vsl-vs-interactive-quiz-funnel-2026", "/tools/funnel-conversion-calculator", "/blog/vsl-funnel-examples", "/compare/vsl-funnel-vs-webinar-funnel", "/landing-page-design", "/pricing", "/funnel-builder"],
     parent: HUB,
-    updated: U,
+    updated: "2026-11-30",
   },
   {
     path: "/quiz-funnels",
@@ -735,7 +840,7 @@ export const SERVICE_PAGES: SeoPage[] = [
       { q: "How do I track where people drop off?", a: "We fire an event at each step, so you can see the exact question where visitors abandon. The weakest step gets rewritten or removed first, and the final submission is sent to the ad platform as the conversion event. Qualified completions can be sent as a separate event so ads optimize for fit, not volume." },
       { q: "How much does a quiz funnel cost?", a: "Quiz funnels are built inside our standard packages: $1,499 for design, copy and a full build, or $1,999 with CRM automation, an AI booking agent and Conversions API tracking. Ad spend and software subscriptions are paid directly by you. Most quizzes launch within 5 to 10 business days." },
     ],
-    related: ["/vsl-funnels", "/sales-funnel-agency", "/funnels-for/roofing", "/funnels-for/mortgage", "/funnels-for/personal-injury-lawyers", "/blog/high-ticket-vsl-vs-interactive-quiz-funnel-2026", "/tools/cost-per-lead-calculator", "/blog/quiz-funnel-examples", "/landing-page-design"],
+    related: ["/vsl-funnels", "/sales-funnel-agency", "/funnels-for/roofing", "/funnels-for/mortgage", "/funnels-for/personal-injury-lawyers", "/blog/high-ticket-vsl-vs-interactive-quiz-funnel-2026", "/tools/cost-per-lead-calculator", "/blog/quiz-funnel-examples", "/landing-page-design", "/funnel-builder", "/pricing"],
     parent: HUB,
     updated: U,
   },
@@ -744,16 +849,30 @@ export const SERVICE_PAGES: SeoPage[] = [
     kind: "service",
     keyword: "webinar funnel",
     serviceType: "Webinar funnel build",
-    title: "Webinar Funnel: Registration, Show-Up and Sales",
-    description: "Webinar funnels for coaches, course creators and B2B: registration page, paid or free entry, reminders that lift attendance, replays and sales calls.",
+    title: "Webinar Funnel: Done-For-You Registration to Sales",
+    description: "Webinar funnel builds: registration page, paid or free entry, reminders that lift attendance, replay and sales follow-up. Built in 5 to 10 business days.",
     eyebrow: "Webinar funnels",
-    h1: "Webinar funnels that fill the room and sell after the event",
+    h1: "Webinar funnel builds that fill the room and sell after the event",
     intro:
       "A <strong>webinar funnel</strong> invites prospects to a live or automated presentation, gets them to attend, and turns attendees into buyers or booked calls. We build the registration page, the reminder sequence that lifts show-up, the replay and follow-up, and the tracking, for live webinars, automated webinars, challenges and online summits.",
     quick: {
       q: "What is a webinar funnel?",
       a: "A webinar funnel is a sequence that turns ad traffic into webinar registrants, attendees and buyers: a registration page, confirmation and reminder messages, the webinar itself with an offer, then replay and follow-up emails, texts and calls. Its key numbers are cost per registration, show-up rate and sales per attendee.",
     },
+    features: {
+      eyebrow: "What you get",
+      heading: "A webinar funnel,",
+      accent: "from registration to replay.",
+      items: [
+        { icon: "layers", title: "Registration page", text: "One promise, the date and a short form, for free or paid entry." },
+        { icon: "calendar", title: "Reminder sequence", text: "Email and SMS reminders at set times before the event to lift attendance." },
+        { icon: "chat", title: "Copy and emails", text: "Registration copy, confirmation, reminders and post-event follow-up." },
+        { icon: "swap", title: "Replay and follow-up", text: "A replay page with a deadline and a sequence for people who did not attend." },
+        { icon: "phone", title: "Sales call booking", text: "A calendar for attendees who want to talk, with reminders." },
+        { icon: "chart", title: "Tracking", text: "Cost per registration, show-up rate and revenue per registrant in one view." },
+      ],
+    },
+    planner: { sell: "coaching" },
     sections: [
       {
         h2: "Free or paid registration?",
@@ -777,6 +896,32 @@ export const SERVICE_PAGES: SeoPage[] = [
         h2: "Who uses webinar funnels",
         html: `<p><a href="/funnels-for/coaches">Coaches</a>, course creators, <a href="/funnels-for/consultants">consultants</a> and <a href="/funnels-for/saas">B2B software</a> companies that need time to teach before they sell. For shorter explanations, a <a href="/vsl-funnels">VSL funnel</a> is usually more efficient; for low-priced offers, see the <a href="/scalelowticket">low-ticket funnel</a>.</p>`,
       },
+      {
+        h2: "How does a webinar funnel work, step by step?",
+        html: `<ol>
+<li><strong>Ad.</strong> One clear promise for one audience.</li>
+<li><strong>Registration page.</strong> The promise, the date and a short form, with payment if entry is paid.</li>
+<li><strong>Confirmation page.</strong> Add-to-calendar links and what to expect.</li>
+<li><strong>Reminders.</strong> Email and SMS at once, the day before, an hour before and at start time.</li>
+<li><strong>The webinar.</strong> Teaching, proof and the offer, live or automated.</li>
+<li><strong>Offer page or call booking.</strong> A checkout for lower prices, a calendar for higher ones.</li>
+<li><strong>Replay and follow-up.</strong> A replay with a deadline for people who registered and missed it.</li>
+</ol>`,
+      },
+      {
+        h2: "What does a webinar funnel cost?",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th>Package</th><th>Price</th><th>Includes</th></tr></thead>
+<tbody>
+<tr><td>Design only</td><td>$999 one-time</td><td>Funnel design, desktop and mobile layouts, wireframes, developer handoff.</td></tr>
+<tr><td>Design, copy and build</td><td>$1,499 one-time</td><td>Design, copy, the full build and 14 days of QA.</td></tr>
+<tr><td>Complete suite</td><td>$1,999 one-time</td><td>Everything above plus CRM pipelines, email and SMS workflows, booking and reminders, AI voice booking agent, tracking and 30 days of support.</td></tr>
+</tbody></table></div><p>Webinar software and ad spend are paid by you. All packages are on the <a href="/pricing">pricing</a> page.</p>`,
+      },
+      {
+        h2: "Webinar funnel or VSL funnel?",
+        html: `<p>A webinar asks for about an hour at a set time and suits launches, cohorts and offers that need teaching. A <a href="/vsl-funnels">VSL funnel</a> asks for minutes, runs on demand and suits always-on traffic to a booked call. If the offer sells well in a short video, start with the VSL. If buyers need to see the method worked through, use the webinar. The full comparison is at <a href="/compare/vsl-funnel-vs-webinar-funnel">VSL funnel vs webinar funnel</a>.</p>`,
+      },
     ],
     proof: {
       items: [
@@ -794,10 +939,11 @@ export const SERVICE_PAGES: SeoPage[] = [
       { q: "What is a good cost per webinar registration?", a: "Our campaigns range from about $4.57 for paid registrations to $7.48 for a large online summit. It depends heavily on niche and offer. The more useful number is revenue per registrant, which tells you how much you can pay for each registration." },
       { q: "Do webinars work for high-ticket offers?", a: "Yes. The webinar teaches and builds trust, then invites qualified attendees to book a call. Several of our coaching results came from webinars selling programs priced in the thousands, with the sale closed on a call booked during or after the event." },
       { q: "How much does a webinar funnel cost to build?", a: "Webinar funnels fit our standard packages: $1,499 for the registration page, confirmation page, copy and reminder sequence, or $1,999 with CRM automation, an AI booking agent for post-webinar calls and Conversions API tracking. Ad spend and webinar software are paid directly by you, so you keep ownership of every asset." },
+      { q: "What is a webinar funnel and how does it work?", a: "A webinar funnel moves a prospect from an ad to a registration page, then through reminders to a live or automated presentation, and finally to an offer or a booked call. People who miss the event get a replay with a deadline. Each step is measured, so you can see where registrants drop out." },
     ],
-    related: ["/vsl-funnels", "/quiz-funnels", "/funnels-for/coaches", "/funnels-for/consultants", "/funnels-for/saas", "/compare/clickfunnels-vs-kajabi", "/tools/roas-calculator", "/compare/vsl-funnel-vs-webinar-funnel", "/funnels-for/course-creators"],
+    related: ["/vsl-funnels", "/quiz-funnels", "/funnels-for/coaches", "/funnels-for/consultants", "/funnels-for/saas", "/compare/clickfunnels-vs-kajabi", "/tools/roas-calculator", "/compare/vsl-funnel-vs-webinar-funnel", "/funnels-for/course-creators", "/pricing", "/funnel-builder"],
     parent: HUB,
-    updated: U,
+    updated: "2026-11-30",
   },
   {
     path: "/meta-conversions-api-setup",

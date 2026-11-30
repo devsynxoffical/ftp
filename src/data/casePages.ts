@@ -202,8 +202,15 @@ const NICHE_FIX: Record<string, string> = {
 const EMOJI =
   /[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{2300}-\u{23FF}\u{25A0}-\u{25FF}\u{FE0F}\u{200D}\u{20E3}\u{3030}\u{303D}\u{3297}\u{3299}\u{E0020}-\u{E007F}]/gu;
 
-export function cleanInline(s: string): string {
+/** House style: no em or en dashes. Number ranges read "5 to 10"; other dashes become commas. */
+export function noDash(s: string): string {
   return s
+    .replace(/(\d)\s*[\u2013\u2014]\s*(?=[$\d])/g, "$1 to ")
+    .replace(/\s*[\u2013\u2014]\s*/g, ", ");
+}
+
+export function cleanInline(s: string): string {
+  return noDash(s)
     .replace(EMOJI, "")
     .replace(/(^|\s)#[\p{L}\p{N}_]+/gu, " ")
     .replace(/(^|\s)@[\w.]+/g, " ")
@@ -219,7 +226,7 @@ const CTA_LINE =
 const HASHTAG_ONLY = /^\s*(?:#[\p{L}\p{N}_]+\s*)+$/u;
 
 function captionLines(cap: string): string[] {
-  return cap.split("\n").map((l) => l.trimEnd());
+  return noDash(cap).split("\n").map((l) => l.trimEnd());
 }
 
 /* ----------------------------------------------------------------- dates */

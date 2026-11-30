@@ -16,12 +16,12 @@ const LEADGEN_PROOF = [
   { value: "686", label: "Roofing leads at $5.31 each in 8 days", href: "/case-studies/roofing-686-leads-at-5-31-cpl" },
   { value: "823", label: "OTP-verified mortgage leads in 30 days", href: "/case-studies/mortgage-823-leads-at-23-97-cpl" },
   { value: "$388K", label: "MVA revenue on $20,324 ad spend", href: "/case-studies/mva-388k-revenue-on-20k-ad-spend" },
-  { value: "180", label: "Agency appointments and $14,040 revenue on $2,824 spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
+  { value: "174", label: "Agency appointments and $14,040 revenue on $2,824 spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
 ];
 
 const GHL_PROOF = [
   { value: "$15,900", label: "Closed in 10 days by a home services agency on our GHL system", href: "/case-studies/agency-15900-closed-in-10-days" },
-  { value: "180", label: "Agency appointments and $14,040 revenue on $2,824 spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
+  { value: "174", label: "Agency appointments and $14,040 revenue on $2,824 spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
   { value: "$115,500", label: "Coaching revenue, 174 appointments on $2,214 spend", href: "/case-studies/coaching-116k-revenue-on-2214-ad-spend" },
 ];
 
@@ -29,17 +29,17 @@ export const NOV19_PAGES: SeoPage[] = [
   {
     path: "/lead-generation-agency",
     kind: "service",
-    keyword: "lead generation agency",
-    serviceType: "Lead generation",
-    title: "Lead Generation Agency: Ads, Funnels and Booked Calls",
-    description: "Lead generation agency for service businesses: Meta ads, funnels, OTP-verified forms and 60-second follow-up, judged on booked calls, not cheap leads.",
-    eyebrow: "Lead generation agency",
-    h1: "Lead generation agency that delivers booked calls, not just leads",
+    keyword: "lead generation funnel",
+    serviceType: "Lead generation funnel build",
+    title: "Lead Generation Funnel: Built, Automated and Tracked",
+    description: "Lead generation funnel for service businesses: offer, page or verified form, CRM and 60-second follow-up, judged on booked calls. Live in 5 to 10 days.",
+    eyebrow: "Lead generation funnel",
+    h1: "Lead generation funnel that delivers booked calls, not just leads",
     intro:
-      "Funnels That Print is a <strong>lead generation agency</strong> for service businesses, coaches and B2B teams. We build the whole system that turns ad spend into appointments: the offer, Meta ads, a funnel or OTP-verified form, a CRM pipeline and follow-up that reaches every lead inside 60 seconds. We judge it on booked calls and closed revenue, because a cheap lead that never answers is the most expensive kind.",
+      "We build the <strong>lead generation funnel</strong> for service businesses, coaches and B2B teams: the offer, the landing page or OTP-verified form, the CRM pipeline and follow-up that reaches every lead inside 60 seconds. It is a done-for-you build, not a lead-selling service. We judge it on booked calls and closed revenue, because a cheap lead that never answers is the most expensive kind.",
     quick: {
-      q: "What does a lead generation agency do?",
-      a: "A lead generation agency finds and converts potential customers for your business. A full-service one plans the offer, runs paid ads, builds the landing page or form, verifies and qualifies each lead, follows up instantly and books appointments into your calendar. The best ones report on booked calls and revenue, not only on cost per lead.",
+      q: "What is a lead generation funnel?",
+      a: "A lead generation funnel is the path that turns a stranger into a booked call: an ad, a landing page or form that captures and verifies contact details, instant follow-up by text and phone, and a calendar booking. We build the whole path for a one-time $999 to $1,999, usually live in 5 to 10 business days.",
     },
     features: {
       eyebrow: "What you get",
@@ -61,7 +61,7 @@ export const NOV19_PAGES: SeoPage[] = [
     planner: { sell: "local" },
     sections: [
       {
-        h2: "How our lead generation system works",
+        h2: "How does a lead generation funnel work?",
         html: `<ol>
 <li><strong>Audit and offer.</strong> We look at your market, current cost per lead, close rate and what a customer is worth, then agree the offer and the target cost per booked call.</li>
 <li><strong>Funnel build.</strong> A <a href="/landing-page-design">landing page</a>, quiz or OTP-verified instant form, with tracking and the <a href="/meta-conversions-api-setup">Conversions API</a> connected before launch.</li>
@@ -97,7 +97,7 @@ export const NOV19_PAGES: SeoPage[] = [
 <p>We also run lead generation for <a href="/funnels-for/hvac">HVAC</a>, <a href="/funnels-for/solar">solar</a>, <a href="/funnels-for/insurance">insurance</a>, <a href="/funnels-for/real-estate">real estate</a> and <a href="/funnels-for/med-spas">med spas</a>. The full list is on <a href="/funnels-for">funnels by industry</a>, and all results are on <a href="/case-leadgen">lead generation case studies</a>.</p>`,
       },
       {
-        h2: "How to choose a lead generation agency",
+        h2: "How to choose who builds your lead generation funnel",
         html: `<p>Ask these questions on the first call. The answers tell you more than a portfolio does.</p>
 <ul>
 <li><strong>Are the leads exclusive to me?</strong> Shared leads are cheaper because three competitors are calling the same person.</li>
@@ -116,16 +116,16 @@ export const NOV19_PAGES: SeoPage[] = [
     ],
     proof: { items: LEADGEN_PROOF, more: { label: "See lead generation results", href: "/case-leadgen" } },
     faqs: [
-      { q: "How much does a lead generation agency cost?", a: "It depends on the model. Pay-per-lead vendors charge per lead, often from a few dollars to over a hundred depending on the industry. Retainer agencies charge a monthly management fee. Our funnel builds start at $999, ads management is quoted after we see your account, and your ad spend goes straight to Meta from your own account." },
+      { q: "How much does a lead generation funnel cost?", a: "It depends on the model. Pay-per-lead vendors charge per lead, often from a few dollars to over a hundred depending on the industry. Retainer agencies charge a monthly management fee. Our funnel builds start at $999, ads management is quoted after we see your account, and your ad spend goes straight to Meta from your own account." },
       { q: "Do you sell shared or exclusive leads?", a: "Exclusive. We do not sell lead lists. Every lead comes from ads running in your own ad account to your own funnel, so it belongs to you and no competitor receives the same contact. That is the main reason exclusive leads usually close at a much higher rate than bought, shared leads." },
       { q: "How fast will I get leads?", a: "Most lead campaigns produce first leads within days of launch once ads are approved. A Texas roofing client received 686 leads at $5.31 each in the first eight days. Reaching a stable cost per booked call usually takes several weeks of creative and offer testing, and we report on it weekly." },
       { q: "Which industries do you work with?", a: "Mostly service businesses that sell through a call or appointment: roofing, HVAC, solar, mortgage, insurance, personal injury, med spas, real estate, coaching, consulting and agencies. We also run eCommerce campaigns. If your sale needs a conversation, our system of instant follow-up and booking is built for you." },
       { q: "What do I need to provide?", a: "Access to your ad account (or we help you create one), your calendar, a clear service area and offer, and someone on your team who takes the booked calls. We handle the funnel, ads, tracking, CRM and follow-up automation, and we write the ad copy and scripts with you." },
       { q: "Do you guarantee results?", a: "We do not guarantee a number of leads or sales, because results depend on your market, offer, budget and sales team. We do guarantee transparency: you own the accounts, see the same dashboards we see, and get a weekly report on spend, leads, bookings, shows and revenue." },
     ],
-    related: ["/facebook-ads-agency", "/sales-funnel-agency", "/speed-to-lead", "/ai-appointment-setter", "/funnels-for", "/ai-answering-service", "/case-leadgen", "/tools/cost-per-lead-calculator"],
+    related: ["/facebook-ads-agency", "/sales-funnel-agency", "/speed-to-lead", "/ai-appointment-setter", "/funnels-for", "/ai-answering-service", "/case-leadgen", "/tools/cost-per-lead-calculator", "/funnel-builder", "/pricing"],
     parent: SERVICES,
-    updated: U,
+    updated: "2026-11-30",
   },
   {
     path: "/gohighlevel-white-label",
@@ -323,7 +323,7 @@ export const NOV19_PAGES: SeoPage[] = [
       { q: "What do agencies use instead of GoHighLevel?", a: "Agencies mostly compare GoHighLevel with Vendasta for reselling local marketing products, and with HubSpot's partner program for B2B clients. GoHighLevel remains the most common choice because snapshots, sub-accounts and SaaS mode let one team run and resell many client systems from a single login." },
       { q: "Should I leave GoHighLevel?", a: "Leave if your main job fits another tool better: courses, email-only marketing or complex B2B reporting. Stay if your complaint is complexity or messy automations, because a cleaner setup usually fixes that for less than a migration costs. A short audit of your account answers the question quickly." },
     ],
-    related: ["/compare/gohighlevel-vs-hubspot", "/compare/gohighlevel-vs-systeme-io", "/compare/clickfunnels-alternatives", "/blog/gohighlevel-review", "/gohighlevel-agency", "/gohighlevel-white-label", "/glossary/gohighlevel", "/compare"],
+    related: ["/compare/gohighlevel-vs-hubspot", "/compare/gohighlevel-vs-systeme-io", "/compare/clickfunnels-alternatives", "/blog/gohighlevel-review", "/gohighlevel-agency", "/gohighlevel-white-label", "/glossary/gohighlevel", "/compare", "/blog/gohighlevel-pricing"],
     parent: COMPARE,
     updated: U,
   },
@@ -500,7 +500,7 @@ export const NOV19_PAGES: SeoPage[] = [
       { q: "Is GoHighLevel hard to learn?", a: "It has a steep learning curve because it does so much. Most teams only use a few screens daily: the inbox, the pipeline, the calendar and contacts. A clean setup with clear stages and named workflows makes it easy for staff, which is why many businesses hire a specialist for the initial build." },
       { q: "Can GoHighLevel replace ClickFunnels?", a: "For lead generation funnels, yes, and it adds SMS, calendars and a CRM. For complex info product funnels with many upsells, ClickFunnels is still more polished. Our ClickFunnels alternatives comparison covers when each one fits." },
     ],
-    related: ["/glossary/gohighlevel-snapshot", "/blog/gohighlevel-review", "/gohighlevel-agency", "/gohighlevel-expert", "/gohighlevel-white-label", "/compare/gohighlevel-alternatives", "/glossary/crm-pipeline", "/glossary"],
+    related: ["/glossary/gohighlevel-snapshot", "/blog/gohighlevel-review", "/gohighlevel-agency", "/gohighlevel-expert", "/gohighlevel-white-label", "/compare/gohighlevel-alternatives", "/glossary/crm-pipeline", "/glossary", "/blog/gohighlevel-pricing"],
     parent: GLOSSARY,
     updated: U,
   },

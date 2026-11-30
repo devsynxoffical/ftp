@@ -92,16 +92,30 @@ export const INDUSTRY_PAGES_2: SeoPage[] = [
     kind: "industry",
     keyword: "pressure washing leads",
     serviceType: "Pressure washing lead generation",
-    title: "Pressure Washing Leads: Lead Generation That Books Jobs",
+    title: "Pressure Washing Leads: Funnels That Book Jobs",
     description: "Pressure washing leads from instant-quote funnels, fast follow-up and rebook reminders. Our real case: 142 leads at $11.24 each for a Texas company.",
     eyebrow: "Funnels for pressure washing companies",
-    h1: "Pressure washing lead generation that turns quote requests into booked jobs",
+    h1: "Pressure washing leads that turn quote requests into booked jobs",
     intro:
       "Most <strong>pressure washing leads</strong> go cold because the owner is on a job when the lead comes in, and a homeowner pricing a driveway clean rarely waits for a callback. We fix that with an instant-quote funnel that captures surface type and size, verifies the phone number and texts back within seconds. Our one documented pressure washing case, a Texas company, produced 142 leads at $11.24 each, and we lean on related home services results honestly.",
     quick: {
       q: "What is the best way to get pressure washing leads?",
       a: "Run local Meta ads with real before-and-after footage, send clicks to a short quote quiz asking surface, approximate size and timing, verify the phone number and reply within a minute. Then book the job or an on-site quote, and put every customer on a rebook reminder for the next season.",
     },
+    features: {
+      eyebrow: "What you get",
+      heading: "From ad click",
+      accent: "to booked wash.",
+      items: [
+        { icon: "target", title: "Local before-and-after ads", text: "Your own job footage, with the service area named in the copy." },
+        { icon: "layers", title: "Instant-quote quiz", text: "Surface, approximate size and timing, so you can price before you call." },
+        { icon: "shield", title: "Phone verification", text: "A one-time code filters fake numbers before they reach you." },
+        { icon: "bolt", title: "60-second text-back", text: "Every lead gets a text within a minute, even when you are on a job." },
+        { icon: "calendar", title: "Booking and reminders", text: "Jobs or on-site quotes booked into your calendar with reminders." },
+        { icon: "swap", title: "Rebook reminders", text: "Past customers get a reminder when the next season comes round." },
+      ],
+    },
+    planner: { sell: "local" },
     sections: [
       {
         h2: "Pressure washing leads: where they come from",
@@ -159,6 +173,29 @@ export const INDUSTRY_PAGES_2: SeoPage[] = [
 </ul>
 <p>If this sounds like your business, compare our <a href="/funnels-for/home-services">home services</a>, <a href="/funnels-for/roofing">roofing</a> and <a href="/funnels-for/hvac">HVAC</a> funnels, then <a href="/book-a-call">book a call</a>.</p>`,
       },
+      {
+        h2: "How do you get power washing leads?",
+        html: `<p>Power washing leads and pressure washing leads are the same thing: homeowners and property managers asking for a price to clean a driveway, house, roof, deck or fence. The steps that work are the same too.</p>
+<ol>
+<li><strong>Show the result.</strong> A short before-and-after clip of your own work, aimed at your service area.</li>
+<li><strong>Ask three questions.</strong> Surface, approximate size and when they want it done.</li>
+<li><strong>Verify the phone number</strong> with a one-time code.</li>
+<li><strong>Reply within a minute</strong> by text, with a price range or a time for an on-site quote.</li>
+<li><strong>Book it</strong> into your calendar and send reminders.</li>
+<li><strong>Rebook</strong> each customer the following season.</li>
+</ol>
+<p>The follow-up is the part most owners cannot do from a job site, which is what <a href="/speed-to-lead">speed to lead</a> automation and an <a href="/ai-answering-service">AI answering service</a> are for.</p>`,
+      },
+      {
+        h2: "What does a pressure washing lead funnel cost?",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th>Package</th><th>Price</th><th>Includes</th></tr></thead>
+<tbody>
+<tr><td>Design only</td><td>$999 one-time</td><td>Funnel design, desktop and mobile layouts, wireframes, developer handoff.</td></tr>
+<tr><td>Design, copy and build</td><td>$1,499 one-time</td><td>Design, copy, the full build and 14 days of QA.</td></tr>
+<tr><td>Complete suite</td><td>$1,999 one-time</td><td>Everything above plus CRM pipelines, email and SMS workflows, booking and reminders, AI voice booking agent, tracking and 30 days of support.</td></tr>
+</tbody></table></div><p>Ad spend is paid by you to Meta. In our one documented pressure washing case, $1,596 of ad spend produced 142 verified leads. All packages are on the <a href="/pricing">pricing</a> page.</p>`,
+      },
     ],
     proof: {
       items: [
@@ -175,10 +212,12 @@ export const INDUSTRY_PAGES_2: SeoPage[] = [
       { q: "How do I get repeat pressure washing customers?", a: "Tag every customer in the CRM by service and date, send a review request after the job, and schedule a rebook reminder for the following season. Offer a maintenance plan on the thank-you page or at the end of the job. Repeat customers cost almost nothing to win back and carry the best margin." },
       { q: "Do you work with pressure washing companies outside Texas?", a: "Yes. Funnels That Print is based in Dubai and works remotely with clients across the US and other countries. Our pressure washing case happens to be a Texas company, but the funnel, follow-up and reminders do not depend on location. We adapt service area, seasonality and offers to your market." },
       { q: "Who answers my leads while I am on a job?", a: "An automated text goes out within seconds. If you do not pick up the call alert, an AI appointment setter calls the homeowner, confirms surface and address, and books a slot or estimate. You review everything in the CRM between jobs. AI calling typically works out to about $3 to $9 per booked appointment." },
+      { q: "Are power washing leads different from pressure washing leads?", a: "No. Customers use both terms for the same service, and some regions prefer one over the other. Power washing strictly means heated water, but people searching rarely make that distinction. We write ads and pages with the wording your local customers use, and ask the surface type in the quiz." },
+      { q: "What is pressure washing lead generation?", a: "Pressure washing lead generation is the system that turns local ad views into quote requests and booked jobs. It combines before-and-after ads, a short quote quiz, phone verification, a reply within a minute and booking reminders. Buying shared leads from a directory is the alternative, where several companies get the same request." },
     ],
-    related: ["/case-studies/solar-home-services-lead-generation", "/speed-to-lead", "/ai-appointment-setter", "/funnels-for/home-services", "/funnels-for/roofing", "/funnels-for/hvac", "/ai-answering-service/houston-tx", "/blog/quiz-funnel-examples"],
+    related: ["/case-studies/solar-home-services-lead-generation", "/speed-to-lead", "/ai-appointment-setter", "/funnels-for/home-services", "/funnels-for/roofing", "/funnels-for/hvac", "/ai-answering-service/houston-tx", "/blog/quiz-funnel-examples", "/pricing", "/ai-answering-service", "/after-hours-answering-service"],
     parent: HUB,
-    updated: U,
+    updated: "2026-11-30",
   },
   {
     path: "/funnels-for/marketing-agencies",
@@ -195,10 +234,24 @@ export const INDUSTRY_PAGES_2: SeoPage[] = [
       q: "How do marketing agencies generate leads for themselves?",
       a: "The most predictable route is a paid acquisition funnel: an ad offering something useful to the ideal client, such as a free audit, a training or a case-study breakdown, then a short application, a qualified booked call and reminders. Referrals and outreach still help, but a funnel gives the agency a pipeline it controls.",
     },
+    features: {
+      eyebrow: "What you get",
+      heading: "A client acquisition funnel",
+      accent: "for your own agency.",
+      items: [
+        { icon: "target", title: "Offer and angle", text: "A webinar, VSL or audit offer shaped for the clients you want." },
+        { icon: "layers", title: "Funnel build", text: "Registration or VSL page, application and calendar, built in your account." },
+        { icon: "users", title: "Qualification", text: "Questions and AI follow-up that screen prospects before they reach you." },
+        { icon: "calendar", title: "Booked calls", text: "Qualified prospects booked into your calendar with reminders." },
+        { icon: "flow", title: "Follow-up", text: "Email and SMS for prospects who watched or applied and did not book." },
+        { icon: "chart", title: "Tracking", text: "Cost per booked call and cost per signed client, traced to the ad." },
+      ],
+    },
+    planner: { sell: "b2b" },
     sections: [
       {
-        h2: "Looking to hire a sales funnel agency instead?",
-        html: `<p>This page is about how marketing agencies win clients for themselves. If you are a business owner looking for a <a href="/sales-funnel-agency">sales funnel agency</a> to build your own funnel, see our done-for-you service: fixed one-time builds from $999 to $1,999, live in 5 to 10 business days, with CRM automation and tracking in the complete package. You can also <a href="/book-a-call">book a 30-minute strategy call</a> and get a plan and a fixed price within one business day.</p>`,
+        h2: "Looking to hire a funnel team for your own business?",
+        html: `<p>This page is about how marketing agencies win clients for themselves. If you are a business owner looking for a <a href="/">sales funnel agency</a> to build your own funnel, start on our home page. Builds are fixed one-time prices from $999 to $1,999, live in 5 to 10 business days, and the packages are on the <a href="/pricing">pricing</a> page. For a low-ticket or self-liquidating offer, see our <a href="/scalelowticket">SLO funnel agency</a> page. You can also <a href="/book-a-call">book a 30-minute strategy call</a> and get a plan and a fixed price within one business day.</p>`,
       },
       {
         h2: "Why marketing agencies need a client acquisition funnel",
@@ -252,12 +305,22 @@ export const INDUSTRY_PAGES_2: SeoPage[] = [
 </ul>
 <p>Agencies selling to software companies or packaging their know-how as training will find overlap with our <a href="/funnels-for/saas">SaaS</a>, <a href="/funnels-for/consultants">consultants</a> and <a href="/funnels-for/course-creators">course creators</a> pages. <a href="/book-a-call">Book a call</a> to plan your own funnel.</p>`,
       },
+      {
+        h2: "What does a client acquisition funnel for an agency cost?",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th>Package</th><th>Price</th><th>Includes</th></tr></thead>
+<tbody>
+<tr><td>Design only</td><td>$999 one-time</td><td>Funnel design, desktop and mobile layouts, wireframes, developer handoff.</td></tr>
+<tr><td>Design, copy and build</td><td>$1,499 one-time</td><td>Design, copy, the full build and 14 days of QA.</td></tr>
+<tr><td>Complete suite</td><td>$1,999 one-time</td><td>Everything above plus CRM pipelines, email and SMS workflows, booking and reminders, AI voice booking agent, tracking and 30 days of support.</td></tr>
+</tbody></table></div><p>Ad spend and software are paid by you. All packages are on the <a href="/pricing">pricing</a> page, and the build process is on our <a href="/funnel-builder">funnel builder service</a> page.</p>`,
+      },
     ],
     proof: {
       items: [
         { value: "235", label: "New clients signed by an agency", href: "/case-studies/agency-235-new-clients-signed" },
         { value: "$15,900", label: "Closed in 10 days", href: "/case-studies/agency-15900-closed-in-10-days" },
-        { value: "180", label: "Appointments and $14,040 revenue on $2,824 spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
+        { value: "174", label: "Appointments and $14,040 revenue on $2,824 spend", href: "/case-studies/agency-14k-revenue-on-2824-ad-spend" },
         { value: "$6.72", label: "Cost per lead across 1,890 leads", href: "/case-studies/agency-1890-leads-at-6-72-cpl" },
       ],
       more: { label: "Agency and SaaS case studies", href: "/case-studies/agency-saas-lead-generation" },
@@ -269,10 +332,11 @@ export const INDUSTRY_PAGES_2: SeoPage[] = [
       { q: "Can AI qualify prospects for an agency?", a: "Yes. An AI agent can call or text new applicants, confirm budget, decision-maker and timeline, book qualified prospects on your calendar and send poor fits to a nurture sequence. It saves founder hours. AI calling typically runs about $0.10 to $0.25 per minute, well below the cost of a human setter." },
       { q: "Should an agency run cold outreach or paid ads?", a: "Both can work, and they suit different stages. Cold email and LinkedIn outreach are cheap and good for testing a niche and message. Paid funnels cost more upfront but scale on demand and bring prospects who chose to engage. Many agencies validate an offer with outreach, then put ad spend behind what books calls." },
       { q: "How long until an agency funnel produces calls?", a: "Builds go live in 5 to 10 business days. After launch, expect a short testing period on creative and offer before cost per booked call settles. One agency case shows $15,900 closed within a 10-day window, but timelines vary with offer, price point, niche and budget, so we plan for testing first." },
+      { q: "How much does a client acquisition funnel for an agency cost?", a: "Our builds are fixed one-time prices: $1,499 for design, copy and the full build, or $1,999 for the complete suite with CRM pipeline, follow-up, booking reminders, AI qualification and tracking. Ad spend is separate and paid to the ad platform. Most agency funnels are live in 5 to 10 business days." },
     ],
-    related: ["/case-studies/agency-saas-lead-generation", "/webinar-funnels", "/vsl-funnels", "/funnels-for/saas", "/funnels-for/consultants", "/funnels-for/course-creators", "/templates/vsl-script-template", "/gohighlevel-white-label"],
+    related: ["/case-studies/agency-saas-lead-generation", "/webinar-funnels", "/vsl-funnels", "/funnels-for/saas", "/funnels-for/consultants", "/funnels-for/course-creators", "/templates/vsl-script-template", "/gohighlevel-white-label", "/pricing", "/funnel-builder"],
     parent: HUB,
-    updated: U,
+    updated: "2026-11-30",
   },
   {
     path: "/funnels-for/course-creators",
