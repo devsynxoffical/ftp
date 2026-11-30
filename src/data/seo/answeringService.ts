@@ -88,11 +88,14 @@ export const ANSWERING_SERVICE_PAGES: SeoPage[] = [
         h2: "Who uses an AI phone answering service",
         html: `<p>It works best for businesses where the phone call is the sale and a missed call goes to a competitor:</p>
 <ul>
-<li>HVAC companies that need emergency triage after hours: <a href="/ai-receptionist/hvac">AI receptionist for HVAC</a>.</li>
-<li>Plumbers who are on a job when the phone rings: <a href="/ai-receptionist/plumbers">AI receptionist for plumbers</a>.</li>
+<li>HVAC companies that need emergency triage after hours: <a href="/ai-receptionist/hvac">HVAC answering service</a>.</li>
+<li>Plumbers who are on a job when the phone rings: <a href="/ai-receptionist/plumbers">plumbing answering service</a>.</li>
 <li>Contractors booking estimates: <a href="/ai-receptionist/contractors">AI receptionist for contractors</a>.</li>
-<li>Real estate teams qualifying buyers and sellers: <a href="/ai-receptionist/real-estate">AI receptionist for real estate</a>.</li>
+<li>Real estate teams qualifying buyers and sellers: <a href="/ai-receptionist/real-estate">real estate answering service</a>.</li>
 <li>Clinics and med spas booking consults: <a href="/funnels-for/med-spas">med spa lead generation</a>.</li>
+<li>Law firms that need intake on every call: <a href="/answering-service/law-firms">answering service for law firms</a>.</li>
+<li>Dental clinics covering the front desk: <a href="/ai-voice-agents/dental-clinics">dental answering service</a>.</li>
+<li>Any business that closes at night: <a href="/after-hours-answering-service">after hours answering service</a>.</li>
 </ul>
 <p>For the full feature list, see our <a href="/ai-receptionist">AI receptionist</a> page.</p>`,
       },
@@ -120,9 +123,9 @@ ${citiesList}
       { q: "How long does setup take?", a: "Most builds are live in 5 to 10 business days, including the script, the knowledge base, calendar and CRM connection, and test calls before the agent answers real customers." },
       { q: "What happens with calls the AI cannot handle?", a: "It asks one clarifying question. If it still cannot help, it takes the caller's name, number and reason, promises a callback and creates a task for your team, or transfers the call live if you have set a transfer rule." },
     ],
-    related: ["/ai-receptionist", "/ai-appointment-setter", "/speed-to-lead", "/ai-voice-agents", "/ai-answering-service/houston-tx", "/ai-answering-service/new-york-ny", "/crm-automation"],
+    related: ["/after-hours-answering-service", "/answering-service/law-firms", "/ai-receptionist", "/ai-appointment-setter", "/speed-to-lead", "/ai-answering-service/houston-tx", "/ai-answering-service/new-york-ny", "/ai-voice-agents/dental-clinics"],
     parent: { name: "Services", path: "/services" },
-    updated: "2026-11-29",
+    updated: "2026-11-30",
   },
   {
     path: "/ai-answering-service/houston-tx",
@@ -261,5 +264,212 @@ ${citiesList}
     related: ["/ai-answering-service", "/ai-answering-service/houston-tx", "/ai-receptionist/real-estate", "/funnels-for/med-spas", "/ai-appointment-setter"],
     parent: PILLAR,
     updated: U,
+  },
+  {
+    path: "/after-hours-answering-service",
+    kind: "service",
+    keyword: "after hours answering service",
+    serviceType: "After hours answering service",
+    title: "After Hours Answering Service: 24/7 AI Call Answering",
+    description: "After hours answering service that picks up nights, weekends and holidays, books jobs into your calendar and routes emergencies to the on-call person.",
+    eyebrow: "After hours answering service",
+    h1: "After Hours Answering Service That Books Jobs Overnight",
+    intro:
+      "An <strong>after hours answering service</strong> picks up your business line when the office is closed: evenings, nights, weekends and holidays. Ours is an AI answering service, so it does more than take a message. It answers on the first ring, handles common questions, books the job into your live calendar and sends true emergencies to whoever is on call. It is part of our one-time $1,999 complete suite and is usually live in 5 to 10 business days.",
+    quick: {
+      q: "What is an after hours answering service?",
+      a: "An after hours answering service answers your calls when your team is off: nights, weekends and holidays. Ours is AI-powered, so it answers every call at once, books appointments into your calendar and routes emergencies to the on-call person. The build is part of our one-time $1,999 complete suite and goes live in 5 to 10 business days.",
+    },
+    features: {
+      eyebrow: "What you get",
+      heading: "Covered every night,",
+      accent: "weekend and holiday.",
+      items: [
+        { icon: "phone", title: "Answers after closing", text: "Calls forward to the AI when the office closes, or whenever nobody picks up." },
+        { icon: "calendar", title: "Books overnight", text: "Night and weekend callers leave with a booked time instead of waiting for a callback." },
+        { icon: "shield", title: "Emergency routing", text: "Calls that match your emergency rules are transferred to the on-call phone at once." },
+        { icon: "chat", title: "Missed-call text-back", text: "Anyone who hangs up gets a text within seconds, so the lead is not lost." },
+        { icon: "users", title: "Many calls at once", text: "No hold queue when a storm or an outage brings a wave of calls at 2 am." },
+        { icon: "layers", title: "Morning summary", text: "Every call, reason and booking is in your CRM before your team starts work." },
+      ],
+    },
+    planner: { sell: "local" },
+    sections: [
+      {
+        h2: "What happens on an after-hours call",
+        html: `<ol>
+<li><strong>The call forwards.</strong> After closing time, or after a set number of rings, your line forwards to the AI. You keep your number.</li>
+<li><strong>It answers with your business name</strong> and says it is an AI assistant.</li>
+<li><strong>It finds out why they are calling</strong> and answers common questions from a list you approve.</li>
+<li><strong>It checks urgency</strong> against your emergency rules.</li>
+<li><strong>It books or transfers.</strong> Routine callers get the next open slot; emergencies go to the on-call person.</li>
+<li><strong>It confirms by text</strong> and logs a summary in your CRM.</li>
+</ol>`,
+      },
+      {
+        h2: "Emergency routing",
+        html: `<p>You decide what counts as an emergency before launch: no heat in winter, a burst pipe, a gas smell, a lockout, a client in distress. When a call matches, the AI transfers it to the on-call phone. If nobody answers the transfer, it tries the backup number, then takes full details, tells the caller what happens next and alerts your team by text. Nothing is simply dropped. The AI does not give medical, legal or safety-critical advice beyond the simple steps you approve.</p>`,
+      },
+      {
+        h2: "What an after hours answering service costs",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th>Cost</th><th>Amount</th><th>Paid to</th></tr></thead>
+<tbody>
+<tr><td>Build</td><td>Included in the $1,999 complete suite, one-time</td><td>Funnels That Print</td></tr>
+<tr><td>Call minutes</td><td>Usually $0.10 to $0.25 per minute of talk time</td><td>The voice platform, directly</td></tr>
+<tr><td>Monthly fee from us</td><td>None</td><td>Not applicable</td></tr>
+</tbody></table></div>
+<p>Smaller builds start at $999 (design only) and $1,499 (design, copy and full build). Setup takes 5 to 10 business days. Details are in <a href="/blog/ai-receptionist-cost">how much an AI receptionist costs</a>.</p>`,
+      },
+      {
+        h2: "AI vs a human night service",
+        html: `<p>Human answering services also cover nights, and for sensitive calls they are a good choice. The comparison below uses <a href="https://www.patlive.com/pricing/" rel="nofollow noopener" target="_blank">PATLive's published prices</a>, a fully human, US-based service, as listed in November 2026.</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Human night service (PATLive)</th><th>AI after hours answering</th></tr></thead>
+<tbody>
+<tr><td>Price for 100 minutes a month</td><td>$189 plan</td><td>About $10 to $25 in usage</td></tr>
+<tr><td>Price for 200 minutes a month</td><td>$349 plan</td><td>About $20 to $50 in usage</td></tr>
+<tr><td>What the caller gets</td><td>A message taken or a script followed</td><td>A booked appointment in your calendar</td></tr>
+<tr><td>Several calls at the same time</td><td>Depends on staffing</td><td>All answered at once</td></tr>
+<tr><td>Best for</td><td>Sensitive or complex calls</td><td>Routine calls, bookings and high volume</td></tr>
+</tbody></table></div>
+<p>The AI figures are usage only; the build is a separate one-time cost. For the full picture see our <a href="/ai-answering-service">AI answering service</a> page.</p>`,
+      },
+      {
+        h2: "Which businesses use a 24/7 answering service",
+        html: `<ul>
+<li><strong>Plumbers:</strong> burst pipes and backups do not keep office hours. See our <a href="/ai-receptionist/plumbers">plumbing answering service</a>.</li>
+<li><strong>HVAC companies:</strong> no-heat and no-cool calls at night. See our <a href="/ai-receptionist/hvac">HVAC answering service</a>.</li>
+<li><strong>Real estate agents:</strong> buyers call about listings in the evening. See our <a href="/ai-receptionist/real-estate">real estate answering service</a>.</li>
+<li><strong>Law firms:</strong> new clients call when something has just happened. See our <a href="/answering-service/law-firms">answering service for law firms</a>.</li>
+<li><strong>Dental clinics:</strong> toothaches and booking requests at weekends. See our <a href="/ai-voice-agents/dental-clinics">dental answering service</a>.</li>
+<li><strong>Contractors and med spas:</strong> estimate and consult requests that arrive after work.</li>
+</ul>`,
+      },
+    ],
+    proof: {
+      heading: "Booking results from our client systems",
+      items: [
+        { value: "337", label: "home services appointments booked on $1,621", href: "/case-studies/home-services-337-appointments-booked" },
+        { value: "174", label: "coaching appointments on $2,214 in ad spend", href: "/case-studies/coaching-116k-revenue-on-2214-ad-spend" },
+        { value: "5 to 10 days", label: "typical build time from kickoff to live", href: "/services" },
+      ],
+    },
+    faqs: [
+      { q: "How much does an after hours answering service cost?", a: "Our AI after hours answering is a one-time build in the $1,999 complete suite, with call minutes usually $0.10 to $0.25 each, paid to the voice platform. A fully human service such as PATLive lists $189 a month for 100 minutes as of November 2026." },
+      { q: "Can an after hours answering service book appointments?", a: "Ours can. It checks your live calendar, offers open times, books the job and sends a text confirmation, so night and weekend callers do not wait until morning." },
+      { q: "What is a 24/7 answering service?", a: "It is a service that answers your business calls at any hour, including nights, weekends and holidays. With AI there is no shift pattern: the same assistant answers at 3 pm and 3 am." },
+      { q: "How are emergencies handled after hours?", a: "You set the rules. Calls that match them are transferred to the on-call phone, then a backup number. If nobody answers, the AI takes full details and alerts your team by text." },
+      { q: "Do I need a new phone number?", a: "No. You keep your number and forward calls to the AI after closing time or when nobody answers. Forwarding rules can change by time of day." },
+      { q: "Is an after hours virtual receptionist different from an answering service?", a: "The terms overlap. A virtual receptionist usually means a person answering remotely, while an answering service can be human or AI. Ours is AI with transfer to a person when a call needs one." },
+      { q: "How fast can after hours answering be set up?", a: "Most builds are live in 5 to 10 business days, including the script, the knowledge base, emergency rules, calendar connection and test calls." },
+    ],
+    related: ["/ai-answering-service", "/ai-receptionist", "/ai-receptionist/plumbers", "/ai-receptionist/hvac", "/answering-service/law-firms", "/speed-to-lead", "/ai-appointment-setter"],
+    parent: PILLAR,
+    updated: "2026-11-30",
+  },
+  {
+    path: "/answering-service/law-firms",
+    kind: "service",
+    keyword: "answering service for law firms",
+    serviceType: "Answering service for law firms",
+    title: "Answering Service for Law Firms: AI Legal Intake",
+    description: "Answering service for law firms that answers every call 24/7, runs your intake questions, screens urgency and books the consult with your team.",
+    eyebrow: "Answering service for law firms",
+    h1: "Answering Service for Law Firms That Captures Every Intake",
+    intro:
+      "An <strong>answering service for law firms</strong> makes sure a potential client who calls at 7 pm reaches someone. Ours is an AI receptionist for law firms: it answers every call, asks the intake questions your firm approves, screens for urgency, books a consultation with your intake team and logs the details in your CRM. It does not give legal advice. The build is part of our one-time $1,999 complete suite and is usually live in 5 to 10 business days.",
+    quick: {
+      q: "What does an answering service for law firms do?",
+      a: "It answers every call to the firm 24/7, asks your approved intake questions, flags urgent matters, books a consultation with your intake team and logs the call in your CRM. It never gives legal advice. Ours is AI-powered, part of a one-time $1,999 complete suite, and usually live in 5 to 10 business days.",
+    },
+    features: {
+      eyebrow: "Built for law firms",
+      heading: "Every new client call",
+      accent: "reaches intake.",
+      items: [
+        { icon: "phone", title: "Answers every call", text: "Days, nights and weekends, with the firm's name and a clear statement that it is an AI assistant." },
+        { icon: "chat", title: "Runs your intake questions", text: "Matter type, what happened and when, location and contact details, in the order your firm sets." },
+        { icon: "shield", title: "Urgency screening", text: "Matters that match your urgency rules are transferred to the on-call person at once." },
+        { icon: "calendar", title: "Books the consultation", text: "Offers real openings on your intake calendar and sends a confirmation." },
+        { icon: "swap", title: "Hands off to staff", text: "Existing clients and anything outside the script go to your team with a summary." },
+        { icon: "layers", title: "Logged in your CRM", text: "Answers, recording and outcome are saved to the contact for your intake team." },
+      ],
+    },
+    planner: { sell: "local" },
+    sections: [
+      {
+        h2: "Legal intake questions the service asks",
+        html: `<ol>
+<li>What kind of matter is this about?</li>
+<li>What happened, and on what date?</li>
+<li>Where did it happen?</li>
+<li>Has the caller already spoken to or hired another attorney?</li>
+<li>The best phone number, email and time for a consultation.</li>
+</ol>
+<p>Your firm writes and approves the list for each practice area, and the service asks nothing beyond it. It collects facts; it does not assess the case or tell the caller whether they have a claim.</p>`,
+      },
+      {
+        h2: "Conflict and urgency screening",
+        html: `<p>The service can collect the names of the other parties so your staff can run a conflict check before the consultation. It does not run the check itself. For urgency, you set the rules: for example a caller who says a deadline is close, who is in custody, or who has just been in an accident. Matching calls are transferred to the on-call person, with a backup number and a text alert if nobody answers.</p>`,
+      },
+      {
+        h2: "After-hours coverage for law firms",
+        html: `<p>People often call a lawyer right after something has happened, which is rarely during office hours. The service answers at any hour, completes intake and books the consultation for the next available time, so the firm starts the day with scheduled calls instead of voicemails. More detail is on our <a href="/after-hours-answering-service">after hours answering service</a> page.</p>`,
+      },
+      {
+        h2: "What the service does not do",
+        html: `<ul>
+<li>It does not give legal advice or opinions on a case.</li>
+<li>It does not quote fees unless your firm provides exact wording.</li>
+<li>It does not promise outcomes or say the firm will take the matter.</li>
+<li>It does not create an attorney-client relationship; your firm decides the wording it uses about that.</li>
+</ul>
+<p>Review your state bar's rules on intake and client communication before launch. We build the script around the wording your firm approves.</p>`,
+      },
+      {
+        h2: "Pricing",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th>Cost</th><th>Amount</th><th>Paid to</th></tr></thead>
+<tbody>
+<tr><td>Build</td><td>Included in the $1,999 complete suite, one-time</td><td>Funnels That Print</td></tr>
+<tr><td>Call minutes</td><td>Usually $0.10 to $0.25 per minute of talk time</td><td>The voice platform, directly</td></tr>
+<tr><td>Monthly fee from us</td><td>None</td><td>Not applicable</td></tr>
+</tbody></table></div>
+<p>Smaller builds start at $999 (design only) and $1,499 (design, copy and full build). Setup takes 5 to 10 business days. Details are in <a href="/blog/ai-receptionist-cost">how much an AI receptionist costs</a>.</p>`,
+      },
+      {
+        h2: "Legal answering service: AI or a human service?",
+        html: `<p>Human legal answering services are a good fit for firms that want a person on every call. The comparison below uses <a href="https://www.patlive.com/pricing/" rel="nofollow noopener" target="_blank">PATLive's published prices</a>, a fully human, US-based service, as listed in November 2026.</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Human answering service (PATLive)</th><th>AI answering service (our build)</th></tr></thead>
+<tbody>
+<tr><td>200 minutes a month</td><td>$349 plan</td><td>About $20 to $50 in usage</td></tr>
+<tr><td>On the call</td><td>Takes a message or follows a script</td><td>Completes intake and books the consultation</td></tr>
+<tr><td>Several calls at once</td><td>Depends on staffing</td><td>All answered at once</td></tr>
+<tr><td>Best for</td><td>Distressed callers and complex matters</td><td>First-pass intake, after-hours calls and volume</td></tr>
+</tbody></table></div>
+<p>Many firms use both: AI for first-pass intake and a person for callers who are upset or whose matter is unusual. See the full comparison on our <a href="/ai-answering-service">AI answering service</a> page.</p>`,
+      },
+    ],
+    proof: {
+      heading: "Results from our legal and service campaigns",
+      items: [
+        { value: "8,810", label: "MVA leads at $7.61 per lead for a legal lead agency", href: "/case-studies/mva-personal-injury-lead-generation" },
+        { value: "337", label: "home services appointments booked on $1,621", href: "/case-studies/home-services-337-appointments-booked" },
+        { value: "5 to 10 days", label: "typical build time from kickoff to live", href: "/services" },
+      ],
+    },
+    faqs: [
+      { q: "What is a legal intake answering service?", a: "It is a service that answers calls from potential clients, asks the firm's intake questions and passes the details to the firm, usually with a booked consultation. Ours is AI-powered and follows only the questions your firm approves." },
+      { q: "Can an AI receptionist for law firms give legal advice?", a: "No. It collects facts, books the consultation and hands off to your team. It does not assess cases, quote outcomes or advise callers." },
+      { q: "How much does an answering service for law firms cost?", a: "Ours is a one-time build in the $1,999 complete suite, with call minutes usually $0.10 to $0.25 each, paid to the voice platform. A fully human service such as PATLive lists $349 a month for 200 minutes as of November 2026." },
+      { q: "Does it answer after hours and on weekends?", a: "Yes. It answers at any hour, completes intake and books the consultation for the next available time, with urgent matters transferred to the on-call person." },
+      { q: "Can it check for conflicts of interest?", a: "It can collect the names of the other parties so your staff can run the check before the consultation. It does not run the conflict check itself." },
+      { q: "How long does setup take?", a: "Most builds are live in 5 to 10 business days: intake questions, urgency rules, calendar and CRM connection, and test calls before the firm's line is forwarded." },
+    ],
+    related: ["/ai-answering-service", "/after-hours-answering-service", "/ai-receptionist", "/ai-appointment-setter", "/speed-to-lead"],
+    parent: PILLAR,
+    updated: "2026-11-30",
   },
 ];

@@ -160,17 +160,17 @@ export const AI_NICHE_PAGES: SeoPage[] = [
   {
     path: "/ai-voice-agents/dental-clinics",
     kind: "service",
-    keyword: "ai voice agent for dental clinics",
+    keyword: "dental answering service",
     serviceType: "AI voice agent for dental practices",
-    title: "AI Voice Agent for Dental Clinics: Calls, Booking, Recall",
-    description: "An AI voice agent for dental clinics that answers missed and after-hours calls, books new patients, runs recall and reminders, and hands off insurance.",
-    eyebrow: "AI voice agents · Dental",
-    h1: "An AI voice agent for dental clinics",
+    title: "Dental Answering Service: AI Receptionist for Clinics",
+    description: "Dental answering service that answers missed and after-hours calls, books new patients, runs recall and hands clinical questions to your team.",
+    eyebrow: "Dental answering service",
+    h1: "Dental Answering Service for Bookings and Emergencies",
     intro:
-      "An <strong>AI voice agent for dental clinics</strong> answers the calls your front desk cannot get to, books new patients into open chairs, calls overdue recall patients and reminds everyone about tomorrow's appointments. It handles scheduling only. Clinical questions, treatment advice and insurance specifics go to your team, and the setup is built with patient privacy in mind from the first call.",
+      "Our <strong>dental answering service</strong> is an AI voice agent for dental clinics that answers the calls your front desk cannot get to, books new patients into open chairs, calls overdue recall patients and reminds everyone about tomorrow's appointments. It handles scheduling only. Clinical questions, treatment advice and insurance specifics go to your team, and the setup is built with patient privacy in mind from the first call.",
     quick: {
-      q: "What can an AI voice agent do for a dental clinic?",
-      a: "It answers overflow, lunch-hour and after-hours calls, books new patients and existing patients into real openings in your schedule, calls overdue recall and inactive patients, confirms appointments the day before and rebooks no-shows. It does not give clinical advice or confirm insurance coverage; those calls are handed to your front desk with a summary.",
+      q: "What is a dental answering service?",
+      a: "A dental answering service picks up the calls your front desk cannot get to. Ours is an AI receptionist for dentists: it answers overflow and after-hours calls, books new and existing patients, runs recall and reminders, and hands clinical or insurance questions to your team. The build is part of our one-time $1,999 complete suite and is usually live in 5 to 10 business days.",
     },
     sections: [
       {
@@ -207,6 +207,23 @@ export const AI_NICHE_PAGES: SeoPage[] = [
         html: `<p>Calls with patients involve protected health information, so we build on voice, telephony and CRM vendors that will sign a Business Associate Agreement with the practice, limit what the agent collects to scheduling details, and keep recordings and transcripts in access-controlled systems. Your practice remains responsible for its own HIPAA program and should review each vendor's BAA.</p>
 <p>Running costs are typically $0.10 to $0.25 per minute of talk time. Setup is included in our $1,999 complete suite and takes 5 to 10 business days. For the voice technology itself, see <a href="/ai-voice-agents">AI voice agents</a>.</p>`,
       },
+      {
+        h2: "Dental answering service: AI or a human service?",
+        html: `<p>Many searches for a dental answering service are looking for a human service, and that is a fair option. The honest comparison, using <a href="https://www.patlive.com/pricing/" rel="nofollow noopener" target="_blank">PATLive's published prices</a> for a fully human, US-based service as listed in November 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Human answering service (PATLive)</th><th>AI answering service (our build)</th></tr></thead>
+<tbody>
+<tr><td>200 minutes a month</td><td>$349 plan</td><td>About $20 to $50 in usage at $0.10 to $0.25 per minute</td></tr>
+<tr><td>Setup</td><td>Free trial, monthly plan</td><td>One-time build in the $1,999 complete suite</td></tr>
+<tr><td>On the call</td><td>Takes a message or follows a script</td><td>Books the appointment in your live calendar</td></tr>
+<tr><td>Busy periods</td><td>Depends on staffing</td><td>Every call answered at once</td></tr>
+</tbody></table></div>
+<p>Calls that need a person still transfer to your team. The full comparison is on our <a href="/ai-answering-service">AI answering service</a> page, and night and weekend coverage is covered on the <a href="/after-hours-answering-service">after hours answering service</a> page.</p>`,
+      },
+      {
+        h2: "How dental emergency calls are handled",
+        html: `<p>The service does not diagnose or give clinical advice. When a caller describes an urgent problem, such as severe pain, swelling or a knocked-out tooth, it follows the rules your clinic sets: transfer to the on-call number, book the first emergency slot, or take details and alert the dentist at once. Routine callers are offered the next open appointment. You decide what counts as urgent before launch.</p>`,
+      },
     ],
     proof: {
       heading: "Appointment-based results from med spas (we have no dental case studies yet)",
@@ -224,9 +241,11 @@ export const AI_NICHE_PAGES: SeoPage[] = [
       { q: "Will the AI give medical or dental advice?", a: "No. It is configured to decline clinical questions, including whether a symptom is serious or what treatment someone needs. It books the earliest suitable appointment, flags urgent symptoms for a same-day staff callback, and tells callers with emergencies such as heavy bleeding or facial swelling affecting breathing to call emergency services." },
       { q: "Can it book directly into our practice management software?", a: "Often, but it depends on the software. Some practice management systems offer scheduling integrations that let the agent read openings and write appointments; others need a synced booking calendar that staff confirm. We check your system before quoting so you know exactly how booking will work." },
       { q: "Will patients mind talking to an AI?", a: "Most callers want to book quickly, and a voice agent that answers on the first ring beats voicemail. The agent says it is an AI assistant at the start and offers a person whenever asked. Existing patients who prefer the front desk can always be transferred or called back." },
+      { q: "How much does a dental answering service cost?", a: "A fully human service such as PATLive lists $349 a month for 200 minutes as of November 2026. Our AI answering service is a one-time build in the $1,999 complete suite, with call minutes usually $0.10 to $0.25 each, paid to the voice platform." },
+      { q: "Can a dental answering service book appointments?", a: "Yes. It offers real openings from your schedule, books new and existing patients, sends confirmations and reminders, and rebooks no-shows." },
     ],
     related: ["/ai-voice-agents", "/funnels-for/dentists", "/case-studies/med-spa-marketing", "/templates/no-show-reminder-sequence", "/tools/no-show-cost-calculator", "/ai-appointment-setter", "/funnels-for/med-spas"],
     parent: VOICE,
-    updated: U,
+    updated: "2026-11-30",
   },
 ];

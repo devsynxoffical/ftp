@@ -112,16 +112,17 @@ export default function Hero() {
 
       <div className="box">
         <h1 className="h1 d">
-          AI receptionists and automation that book{" "}
+          The sales funnel agency for funnels and AI that book{" "}
           <span className="type" id="type" ref={typeRef}>
             more appointments.
           </span>
         </h1>
 
         <p className="lead hl" id="hlead" ref={leadRef}>
-          AI receptionists, AI appointment setters and GoHighLevel automation for
-          local service businesses. Every call answered, every lead followed up in
-          60 seconds, every job booked into your calendar.
+          Funnels That Print is a sales funnel agency for service businesses. We
+          build done-for-you funnels, AI receptionists, AI appointment setters and
+          GoHighLevel automation, so every lead is followed up in 60 seconds and
+          booked into your calendar.
         </p>
 
         <div

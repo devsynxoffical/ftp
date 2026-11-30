@@ -1,0 +1,479 @@
+ funnelsthatprint.com: Complete SEO Growth
+ Plan
+ Prepared by DEVSYNX | 30 November 2026
+
+ Data: Google Search Console (28 days), Semrush US and Ahrefs, read on 30 November 2026.
+
+
+ 1. Where the site stands
+
+  Measure                                                                Value
+
+  Google impressions, 28 days                                            668
+
+  Google clicks, 28 days                                                 4
+
+  Average position                                                       54.3
+
+  Searches showing the site                                              154
+
+  Domain Rating (Ahrefs)                                                 6
+
+  Authority Score (Semrush)                                              2
+
+  Organic traffic (Ahrefs)                                               0
+
+  Referring domains                                                      844 (Ahrefs), 2,200 (Semrush)
+
+  Referring domains rated above 20 (Semrush)                             0
+
+
+ Diagnosis
+
+  • The site is indexed and tested by Google on 154 searches, but nearly all sit between position 40
+    and 90.
+  • 99% of linking domains are rated 0 to 10, mostly .shop, .store and .site domains with link-seller
+    anchor text. They add no authority.
+  • The site targets "AI receptionist" wording, while most buyers search "answering service" wording.
+
+
+ 2. Competitors
+
+  Site                       Domain Rating   Organic traffic per month         Keywords in top 10   Referring domains
+
+  funnelsthatprint.com       6               0                                 0                    844
+
+  smith.ai                   76              8,225                             1,105                6,409
+
+  goodcall.com               72              3,552                             869                  6,891
+
+  dialzara.com               71              1,053                             150                  5,311
+
+  heyrosie.com               69              1,897                             141                  5,735
+
+
+
+
+funnelsthatprint.com SEO Growth Plan | Prepared by DEVSYNX                                                   Page 1 of 9
+  Site                       Domain Rating    Organic traffic per month        Keywords in top 10    Referring domains
+
+  myaifrontdesk.com          68               3,499                            940                   8,559
+
+  lineardesign.com           59               1,843                            703                   2,123
+
+
+ What their best pages are
+
+                                                      Monthly       Linking
+  Competitor page                                                                      Lesson
+                                                      visits        domains
+
+  smith.ai, after hours answering service             597           19                 Feature pages bring buyer traffic
+
+  myaifrontdesk.com, why calls go to voicemail        350           2                  Problem guides rank without
+                                                                                       links
+
+  smith.ai, AI receptionist pricing                   215           1,400              A clear pricing page earns the
+                                                                                       most links
+
+  smith.ai, plumbers answering service                106           16                 Industry pages work
+
+  myaifrontdesk.com, best AI phone answering          82            1                  Best-of lists rank without links
+  services
+
+  smith.ai, law firms answering service               76            71                 Industry pages also earn links
+
+
+
+
+ 3. Keyword strategy
+ Three rules decide every keyword choice:
+
+  1. Difficulty under 25 first. At Domain Rating 6, page quality can win these. Harder terms wait.
+  2. Use "answering service" wording. "plumbing answering service" has 1,900 searches. "ai
+    receptionist for plumbers" has 70.
+  3. One main keyword per page. Supporting phrases go in subheadings and FAQs on the same page.
+
+ Lane: funnels, AI receptionist and answering service, automation, GoHighLevel. Generic "lead
+ generation agency" terms belong to qualifiedleadsx.com and are not used here.
+
+
+ 4. Existing pages: what to change
+ Paths without a slash are named from earlier reports. Confirm the exact URL before editing.
+
+                            Main keyword
+  Page                      (searches,             Supporting keywords to add        Changes
+                            difficulty)
+
+  Homepage                  sales funnel agency    marketing funnel agency           Exact phrase in title, H1 and first
+                            (320, 10)              (110), sales funnel consultant    paragraph. Add a "Sales funnel
+                                                   (110), funnel agency (90)         consultant" section and FAQ
+
+  /ai-answering-service     ai answering service   ai phone answering, 24/7 call     Add pricing section, comparison
+                            (3,600, 23)            answering                         with a human answering service, 6
+                                                                                     FAQs, links to every industry page
+
+
+
+
+funnelsthatprint.com SEO Growth Plan | Prepared by DEVSYNX                                                       Page 2 of 9
+                          Main keyword
+  Page                    (searches,              Supporting keywords to add         Changes
+                          difficulty)
+
+  Speed to lead page      speed to lead           lead response time (210)           Add a definition block, a response-
+                          (2,400, 31)                                                time table from sourced data, how-
+                                                                                     it-works steps
+
+  AI appointment setter   ai appointment          ai appointment setting, ai         Exact phrase first in title and H1.
+  page                    setter (590, 15)        booking agent                      Add call examples and FAQs
+
+  Missed call text back   missed call text back   missed call text back service,     Add setup steps, example
+  page                    (590, 25)               software                           messages, FAQs
+
+  /funnels-for/           pressure washing        power washing leads (110),         Showing at 69.7. Expand, add a
+  pressure-washing        leads (320, 1)          pressure washing lead              case example and a second
+                                                  generation                         heading for "power washing leads"
+
+  /funnels-for/med-       med spa lead            medspa patient acquisition,        Showing at 82.7. Add pricing and
+  spas                    generation (260, 10)    med spa funnel                     results sections
+
+  GoHighLevel page        gohighlevel agency      gohighlevel white label (210),     One strong page covering all four
+                          (260, 27)               gohighlevel expert (210), hire     phrases as sections
+                                                  ghl expert (70)
+
+  Membership funnel       membership funnel       membership site funnel             Showing at 43.2. Add a worked
+  page                    (170, 15)                                                  example and step list
+
+  Low-ticket and SLO      slo funnel agency,      self liquidating offer (40), low   Showing at 41 to 63. Keep one
+  funnel page             low ticket funnel (20   ticket offer funnel                page for the whole group and link
+                          each)                                                      it from the homepage
+
+  Cost per lead           cost per lead           cpl calculator                     Add the formula, a worked
+  calculator              calculator (170, 12)                                       example and FAQs
+
+  Sales funnel            sales funnel            funnel conversion calculator       Same treatment
+  calculator              calculator (50, 12)
+
+  /case-studies           sales funnel case       funnel results by industry         Showing at 51.2. Add an intro using
+                          studies (30)                                               the phrase and group results by
+                                                                                     industry
+
+  AI receptionist trade   See section 5                                              Retarget to "answering service"
+  pages (plumbers and                                                                wording as described in section 5
+  others)
+
+
+
+
+ 5. New pages
+ Before creating any page, check whether a page for that trade already exists. If it does, retarget that
+ page to the keyword below instead of creating a second one.
+
+ Wave 1: highest traffic, lowest difficulty
+ Page 1: After hours answering service
+
+  • URL: /after-hours-answering-service
+  • Main keyword: after hours answering service (3,600 searches, difficulty 8)
+
+
+
+funnelsthatprint.com SEO Growth Plan | Prepared by DEVSYNX                                                       Page 3 of 9
+  • Supporting phrases: 24/7 answering service, after hours virtual receptionist, weekend answering
+    service
+  • Title: After Hours Answering Service: 24/7 AI Call Answering
+  • H1: After Hours Answering Service That Books Jobs Overnight
+  • Sections: what it is, what happens on an after-hours call, emergency routing, what it costs,
+    comparison with a human night service, which businesses use it, FAQs
+  • Links in from: homepage, /ai-answering-service, every industry page
+
+ Page 2: Plumbing answering service
+
+  • URL: /answering-service/plumbers (or retarget the existing plumbers page)
+  • Main keyword: plumbing answering service (1,900, 16)
+  • Supporting phrases: answering service for plumbers, ai receptionist for plumbers (70, 15),
+    plumber call answering
+  • Title: Plumbing Answering Service: AI That Books Jobs 24/7
+  • H1: Plumbing Answering Service for Emergency and Routine Calls
+  • Sections: emergency call handling, job booking, quote requests, after-hours coverage, pricing,
+    FAQs
+
+ Page 3: HVAC answering service
+
+  • URL: /answering-service/hvac
+  • Main keyword: hvac answering service (1,600, 12)
+  • Supporting phrases: ai receptionist for hvac (70, 11), hvac call answering, hvac after hours
+    answering
+  • Title: HVAC Answering Service: Never Miss an Emergency Call
+  • H1: HVAC Answering Service for No-Heat and No-Cool Calls
+  • Sections: seasonal call spikes, emergency triage, maintenance plan bookings, pricing, FAQs
+
+ Page 4: Real estate answering service
+
+  • URL: /answering-service/real-estate
+  • Main keyword: real estate answering service (2,400, 16)
+  • Supporting phrases: ai voice agent for real estate (390, 22), ai receptionist for real estate (70, 11)
+  • Title: Real Estate Answering Service for Agents and Teams
+  • H1: Real Estate Answering Service That Qualifies Every Lead
+  • Sections: buyer and seller call handling, showing bookings, lead qualification questions, CRM
+    handoff, pricing, FAQs
+
+ Page 5: Law firm answering service
+
+  • URL: /answering-service/law-firms
+  • Main keyword: answering service for law firms (480, 2)
+  • Supporting phrases: ai receptionist for law firms (140, 17), legal intake answering service
+  • Title: Answering Service for Law Firms: AI Legal Intake
+  • H1: Answering Service for Law Firms That Captures Every Intake
+
+
+funnelsthatprint.com SEO Growth Plan | Prepared by DEVSYNX                                        Page 4 of 9
+  • Sections: intake questions, conflict and urgency screening, after-hours coverage, handoff to staff,
+    pricing, FAQs
+  • Care: no claims about legal advice or privilege
+
+ Page 6: Dental answering service
+
+  • URL: retarget /ai-voice-agents/dental-clinics
+  • Main keyword: dental answering service (880, 15)
+  • Supporting phrases: ai receptionist for dentists (110, 16), dental office call answering
+  • Title: Dental Answering Service: AI Receptionist for Clinics
+  • H1: Dental Answering Service for Bookings and Emergencies
+  • Sections: appointment booking, emergency calls, recall reminders, pricing, FAQs
+  • Care: no privacy or compliance claims unless the service meets them
+
+ Wave 2: link earners and comparison pages
+ Page 7: Pricing
+
+  • URL: /pricing
+  • Main keywords: ai receptionist pricing (110, 24), ai receptionist cost (90, 15)
+  • Title: AI Receptionist Pricing and Funnel Packages
+  • H1: Pricing for AI Receptionist, Answering and Funnel Builds
+  • Sections: package table, what each includes, setup time, add-ons, FAQs
+  • Why: Smith.ai's pricing page has 1,400 linking domains. Use only prices that are already published
+    or approved
+
+ Page 8: Best AI receptionist
+
+  • URL: /blog/best-ai-receptionist
+  • Main keyword: best ai receptionist (590, 11)
+  • Supporting phrases: best ai receptionist for small business, ai receptionist comparison
+  • Title: Best AI Receptionist: 8 Options Compared
+  • H1: Best AI Receptionist Services Compared
+  • Sections: comparison table, one short honest review per option, how to choose, FAQs
+  • Rule: include real competitors and describe them fairly
+
+ Page 9: Answering service cost guide
+
+  • URL: /blog/answering-service-cost
+  • Main keyword: how much does an answering service cost (260, 14)
+  • Supporting phrases: answering service cost (1,900, 41), answering service pricing
+  • Title: How Much Does an Answering Service Cost?
+  • H1: How Much Does an Answering Service Cost?
+  • Sections: pricing models (per minute, per call, flat), AI vs human cost comparison, hidden fees,
+    FAQs
+  • Rule: every price quoted needs a source
+
+
+funnelsthatprint.com SEO Growth Plan | Prepared by DEVSYNX                                     Page 5 of 9
+ Page 10: Speed to lead statistics
+
+  • URL: /speed-to-lead-statistics
+  • Main keywords: lead response time (210, 30), supports "speed to lead" (2,400, 31)
+  • Title: Speed to Lead Statistics: Why Response Time Wins
+  • H1: Speed to Lead Statistics and Lead Response Time Data
+  • Sections: sourced statistics table, what they mean, how to measure your own response time
+  • Rule: only published statistics with a link to the source
+
+ Page 11: GoHighLevel vs ClickFunnels
+
+  • URL: /compare/gohighlevel-vs-clickfunnels
+  • Main keyword: gohighlevel vs clickfunnels (140, 12)
+  • Supporting phrases: clickfunnels alternatives (390, 20)
+  • Title: GoHighLevel vs ClickFunnels: Which One Fits You?
+  • H1: GoHighLevel vs ClickFunnels
+  • Sections: feature table, pricing, who each suits, verdict, FAQs
+
+ Wave 3: funnel pages and guides
+ Page 12: Funnel builder service
+
+  • URL: /funnel-builder
+  • Main keyword: funnel builder (1,900, 23)
+  • Supporting phrases: best funnel builder (260, 25), done for you funnel builder
+  • Title: Funnel Builder Service: Done-For-You Sales Funnels
+  • H1: Funnel Builder Service: We Build It, You Own It
+  • Sections: service not software, what is built, tools used, timeline, results, FAQs
+
+ Page 13: VSL funnel
+
+  • URL: /vsl-funnel
+  • Main keyword: vsl funnel (260, 17)
+  • Title: VSL Funnel: Done-For-You Video Sales Letter Funnels
+  • H1: VSL Funnel Builds That Book Calls
+  • Sections: what a VSL funnel is, page-by-page structure, what is built, FAQs
+  • Lane note: this page sells the funnel build. Video production itself belongs to sevenfigurestudio.us
+
+ Page 14: Why calls go to voicemail
+
+  • URL: /blog/business-calls-going-to-voicemail
+  • Type: problem guide. Search volume not checked
+  • Title: Why Business Calls Go to Voicemail and How to Fix It
+  • Sections: common causes, fixes, when an answering service helps
+
+
+
+
+funnelsthatprint.com SEO Growth Plan | Prepared by DEVSYNX                                     Page 6 of 9
+ Page 15: Medical office answering service
+
+  • URL: /answering-service/medical-offices
+  • Main keyword: medical answering service (3,600, 25)
+  • Supporting phrases: ai receptionist for medical office (140, 21)
+  • Title: Medical Answering Service: AI for Clinics and Offices
+  • H1: Medical Answering Service for Clinics and Practices
+  • Care: no privacy or compliance claims unless the service meets them
+
+ Wave 4: second-round keywords
+
+  New page                                                    Main keyword                Searches       Difficulty
+
+  GoHighLevel pricing guide                                   gohighlevel pricing         3,600          29
+
+  Sales funnel examples                                       sales funnel examples       880            27
+
+  Webinar funnel page                                         webinar funnel              390            22
+
+  ClickFunnels alternatives                                   clickfunnels alternatives   390            20
+
+  More trades: restaurants, chiropractors, contractors, med   ai receptionist for each    50 to 70       8 to 15
+  spa                                                         trade                       each
+
+  City pages: Houston, New York, Miami                        virtual receptionist plus   140, 110, 50   10, 6, 9
+                                                              city
+
+
+ Keywords to leave for now
+ ai receptionist (22,200, difficulty 56), ai receptionist for small business (1,900, 53), ai phone
+ answering service (1,600, 56), answering service cost as a head term (1,900, 41), best ai answering
+ service (320, 50).
+
+
+ 6. Page template
+ Every new or upgraded page has:
+
+  1. Title of 60 characters or fewer with the exact keyword.
+  2. One H1 with the exact keyword.
+  3. A direct answer of 40 to 60 words under the H1.
+  4. Who it is for and the problem it solves.
+  5. How it works, in numbered steps.
+  6. Pricing or packages, where published.
+  7. Results from published case studies, real numbers only.
+  8. Comparison with the main alternative.
+  9. 5 to 8 FAQs with matching FAQ schema.
+10. Service and breadcrumb schema, description of 155 characters or fewer.
+11. Listed in the sitemap and llms.txt, then submitted through Search Console and IndexNow.
+
+
+
+
+funnelsthatprint.com SEO Growth Plan | Prepared by DEVSYNX                                               Page 7 of 9
+ 7. Internal linking
+  • Answering service hub: /ai-answering-service links to every industry page and the after-hours
+      page. Each of those links back.
+  • Homepage: links to the hub, the funnel builder page, the pricing page and the top 3 industry
+      pages.
+  • Guides: the cost guide, the best AI receptionist list and the statistics page each link to the hub and
+      the pricing page.
+  • Case studies: each links to the service page it proves.
+  • Anchor text: the target page's main keyword or a close variation.
+
+
+ 8. Authority plan
+ Clean up
+
+  1. Cancel any running link package.
+  2. Check Manual Actions in Search Console.
+  3. Prepare a disavow file only if a link penalty shows or the links were bought on purpose. Needs
+      approval.
+
+ Foundation listings: Clutch, DesignRush, GoodFirms, Sortlist, LinkedIn company page, Crunchbase, a
+ reviews profile, GoHighLevel partner or expert listings. Needs approval to create accounts.
+
+ Monthly earned links
+
+  Method                                                                                 Per month
+
+  Guest articles on home-service, sales and marketing blogs                              2
+
+  Expert quote pitches to journalists                                                    4 to 6
+
+  Podcast guest spot                                                                     1
+
+  Partner and vendor links                                                               1
+
+  Outreach for the calculators, pricing page and statistics page                         10 emails
+
+
+ Goal: 4 to 6 new links a month from domains rated 20 or higher.
+
+ Anchor mix: brand name 50 to 60%, plain URL about 20%, partial keyword 15 to 20%, exact keyword
+ 5% or less.
+
+ Link targets: homepage 40%, pricing, statistics and calculator pages 40%, answering service hub
+ and industry pages 20%.
+
+
+ 9. Order of work
+
+  Step             Work
+
+  1                Link clean-up checks. Homepage retargeted to "sales funnel agency"
+
+
+
+
+funnelsthatprint.com SEO Growth Plan | Prepared by DEVSYNX                                        Page 8 of 9
+  Step               Work
+
+  2                  /ai-answering-service upgraded as the hub
+
+  3                  Wave 1: pages 1 to 6
+
+  4                  Existing pages in section 4 upgraded
+
+  5                  Wave 2: pages 7 to 11. Foundation listings created
+
+  6                  Wave 3: pages 12 to 15
+
+  7                  Wave 4 pages
+
+  Throughout         Monthly earned-link work. No page edited again within 7 days of its last change
+
+
+
+
+ 10. Tracking
+
+  Measure                                                                               Now
+
+  Impressions, 28 days                                                                  668
+
+  Clicks, 28 days                                                                       4
+
+  Average position                                                                      54.3
+
+  Domain Rating                                                                         6
+
+  New pages published                                                                   0 of 15
+
+  Main keywords in the top 30                                                           To be recorded
+
+  Main keywords in the top 10                                                           0
+
+  New links from domains rated 20 or higher                                             0
+
+
+
+
+funnelsthatprint.com SEO Growth Plan | Prepared by DEVSYNX                                               Page 9 of 9
+

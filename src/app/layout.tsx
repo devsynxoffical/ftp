@@ -16,12 +16,17 @@ const BASE_URL = "https://www.funnelsthatprint.com";
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "AI Receptionist and Automation Agency | Funnels That Print",
+    default: "Sales Funnel Agency and AI Automation | Funnels That Print",
     template: "%s | Funnels That Print",
   },
   description:
-    "AI receptionists, AI appointment setters and GoHighLevel funnels that book calls for you. 275+ documented results, built in 5 to 10 days, from $999.",
+    "Sales funnel agency for done-for-you funnels, AI receptionists and GoHighLevel automation. 275+ documented results, live in 5 to 10 days, from $999.",
   keywords: [
+    "sales funnel agency",
+    "marketing funnel agency",
+    "sales funnel consultant",
+    "funnel agency",
+    "AI answering service",
     "AI receptionist",
     "AI appointment setter",
     "AI lead follow up",
@@ -50,9 +55,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "AI Receptionist and Automation Agency | Funnels That Print",
+    title: "Sales Funnel Agency and AI Automation | Funnels That Print",
     description:
-      "AI receptionists, AI appointment setters and GoHighLevel funnels that book calls for you. 275+ documented results, built in 5 to 10 days, from $999.",
+      "Sales funnel agency for done-for-you funnels, AI receptionists and GoHighLevel automation. 275+ documented results, live in 5 to 10 days, from $999.",
     url: BASE_URL,
     siteName: "Funnels That Print",
     locale: "en_US",
@@ -68,9 +73,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Receptionist and Automation Agency | Funnels That Print",
+    title: "Sales Funnel Agency and AI Automation | Funnels That Print",
     description:
-      "AI receptionists, AI appointment setters and GoHighLevel funnels that book calls for you. 275+ documented results, built in 5 to 10 days, from $999.",
+      "Sales funnel agency for done-for-you funnels, AI receptionists and GoHighLevel automation. 275+ documented results, live in 5 to 10 days, from $999.",
     images: ["/img/og/funnels-that-print-og.jpg"],
     creator: "@funnelsthatprint",
   },
