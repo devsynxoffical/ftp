@@ -7,7 +7,8 @@
 - Clients in the United States, Canada, the United Kingdom, Australia and the UAE; work is remote.
 - 255 published client case studies, each with the original ad-account, CRM or dashboard proof.
 - Flagship results: $1.52M collected in 19 months from a high-ticket consulting funnel; $847,307 collected from a low-ticket self-liquidating offer funnel.
-- Focus: AI receptionists, AI appointment setters, speed to lead, GoHighLevel white label and med spa lead generation for service businesses.
+- Focus: done-for-you sales funnels, AI receptionists and AI answering service, AI appointment setters, speed to lead and GoHighLevel automation for service businesses.
+- Pricing (published at https://www.funnelsthatprint.com/pricing, checked November 2026): design only $999, design, copy and build $1,499, complete suite $1,999, all one-time. AI call minutes usually $0.10 to $0.25 each, paid to the voice platform. No monthly fee.
 - One-time builds from $999 to $1,999; most launch in 5 to 10 business days. Ad spend and software are paid by the client.
 - AI receptionist: included in the $1,999 complete suite (funnel, CRM, AI receptionist and automations); call minutes are paid to the voice platform.
 - AI appointment setter: running cost roughly $3 to $9 per booked appointment in our deployments, against about $40 to $120 for a human setter.
@@ -18,14 +19,14 @@
 ## Services
 - [Done-for-you sales funnels for offers that sell on a call or a checkout](https://www.funnelsthatprint.com/sales-funnel-agency): Done-for-you sales funnels: strategy, copy, design, build, automation and tracking in one project, live in 5 to 10 business days. 275+ documented results.
 - [AI sales funnels that qualify leads before they reach your calendar](https://www.funnelsthatprint.com/ai-sales-funnels): AI sales funnels that qualify every lead with interactive questions and AI voice or chat follow-up within 60 seconds, then book qualified calls for you.
-- [GoHighLevel agency services: setup, workflows and snapshots](https://www.funnelsthatprint.com/gohighlevel-agency): GoHighLevel agency services: account setup, funnels, pipelines, workflows, calendars, snapshots and white-label builds, done for you in 5 to 10 days.
+- [GoHighLevel agency for setup, automation and white label builds](https://www.funnelsthatprint.com/gohighlevel-agency): GoHighLevel agency for setup, automation, snapshots and white label builds. Hire a GHL expert for a fixed one-time price, live in 5 to 10 business days.
 - [A CRM automation agency for pipelines, reminders and nurture](https://www.funnelsthatprint.com/crm-automation): A CRM automation agency that builds pipelines, lead routing, reminders, nurture and reactivation workflows so no lead is forgotten and more calls show up.
 - [AI voice agents for lead qualification](https://www.funnelsthatprint.com/ai-voice-agents): AI voice agents for lead qualification that call new leads within 60 seconds, ask your criteria, handle objections and book calls into your CRM.
 - [An AI Appointment Setter That Books Qualified Calls 24/7](https://www.funnelsthatprint.com/ai-appointment-setter): AI appointment setter that replies in seconds, qualifies leads and books calls 24/7. Running cost roughly $3 to $9 per booked appointment in our builds.
 - [Speed to lead automation: every lead contacted in under a minute](https://www.funnelsthatprint.com/speed-to-lead): Speed to lead automation that texts, calls and emails new leads within 60 seconds, with missed-call text-back and a 5-day nurture for unreached leads.
-- [VSL funnels for high-ticket offers](https://www.funnelsthatprint.com/vsl-funnels): VSL funnels for high-ticket offers: the video sales letter script, page, application, booking calendar and reminders, built and connected in 5 to 10 days.
+- [VSL funnel builds that book calls for high-ticket offers](https://www.funnelsthatprint.com/vsl-funnels): VSL funnel builds that book calls: the script, VSL page, application, calendar, reminders and tracking, built for you in 5 to 10 business days. From $999.
 - [A quiz funnel agency for interactive, qualifying funnels](https://www.funnelsthatprint.com/quiz-funnels): A quiz funnel agency building interactive quizzes, estimators and diagnostics that capture more leads, qualify them and route each to the right next step.
-- [Webinar funnels that fill the room and sell after the event](https://www.funnelsthatprint.com/webinar-funnels): Webinar funnels for coaches, course creators and B2B: registration page, paid or free entry, reminders that lift attendance, replays and sales calls.
+- [Webinar funnel builds that fill the room and sell after the event](https://www.funnelsthatprint.com/webinar-funnels): Webinar funnel builds: registration page, paid or free entry, reminders that lift attendance, replay and sales follow-up. Built in 5 to 10 business days.
 - [Meta Conversions API setup for lead generation and eCommerce](https://www.funnelsthatprint.com/meta-conversions-api-setup): Meta Conversions API setup done for you: server-side events, deduplication, CRM stage events and Event Match Quality above 8, so ads find real buyers.
 - [A lead generation agency Dubai real estate and B2B teams can measure](https://www.funnelsthatprint.com/lead-generation-agency-dubai): A lead generation agency Dubai businesses use for real estate and B2B leads: funnels, 60-second follow-up, AI qualification and tracking, from $999.
 - [AI voice agent Dubai: calls every lead in under a minute](https://www.funnelsthatprint.com/ai-voice-agent-dubai): AI voice agent Dubai setup for brokers, clinics, car rental, education and B2B: English and Arabic voices, WhatsApp follow-up, from $0.10 per minute.
@@ -40,7 +41,7 @@
 - [Facebook ads agency for lead generation and eCommerce brands](https://www.funnelsthatprint.com/facebook-ads-agency): Facebook ads agency for lead generation and eCommerce: account structure, creative testing, OTP-verified forms, Conversions API and cost per booked call.
 - [A landing page design agency that builds pages to convert paid traffic](https://www.funnelsthatprint.com/landing-page-design): Landing page design agency for lead, quiz, VSL, bridge and sales pages: mobile-first, fast, written to convert and tracked. From $999 one-time.
 - [A sales funnel audit that finds where your leads and revenue leak](https://www.funnelsthatprint.com/sales-funnel-audit): Sales funnel audit of your offer, ads, pages, follow-up, show rate, CRM and tracking, with leaks ranked by revenue impact and fixed in the right order.
-- [Lead generation agency that delivers booked calls, not just leads](https://www.funnelsthatprint.com/lead-generation-agency): Lead generation agency for service businesses: Meta ads, funnels, OTP-verified forms and 60-second follow-up, judged on booked calls, not cheap leads.
+- [Lead generation funnel that delivers booked calls, not just leads](https://www.funnelsthatprint.com/lead-generation-agency): Lead generation funnel for service businesses: offer, page or verified form, CRM and 60-second follow-up, judged on booked calls. Live in 5 to 10 days.
 - [GoHighLevel White Label Setup, Done for Your Agency](https://www.funnelsthatprint.com/gohighlevel-white-label): Done-for-you GoHighLevel white label setup: your brand, domain, snapshots and SaaS pricing, ready to sell. Agency results: $15,900 closed in 10 days.
 - [HVAC Answering Service for No-Heat and No-Cool Calls](https://www.funnelsthatprint.com/ai-receptionist/hvac): HVAC answering service that answers every call 24/7, triages no-heat and no-cool emergencies, books service windows and texts back missed callers.
 - [Plumbing Answering Service for Emergency and Routine Calls](https://www.funnelsthatprint.com/ai-receptionist/plumbers): Plumbing answering service that answers every call 24/7, triages burst pipes and backups, books the job and texts back missed callers within seconds.
@@ -49,6 +50,9 @@
 - [An AI answering service that books the call, not just the message](https://www.funnelsthatprint.com/ai-answering-service): AI answering service that picks up every call 24/7, answers questions and books the appointment instead of taking a message. Built in 5 to 10 days.
 - [After Hours Answering Service That Books Jobs Overnight](https://www.funnelsthatprint.com/after-hours-answering-service): After hours answering service that picks up nights, weekends and holidays, books jobs into your calendar and routes emergencies to the on-call person.
 - [Answering Service for Law Firms That Captures Every Intake](https://www.funnelsthatprint.com/answering-service/law-firms): Answering service for law firms that answers every call 24/7, runs your intake questions, screens urgency and books the consult with your team.
+- [Pricing for AI Receptionist, Answering and Funnel Builds](https://www.funnelsthatprint.com/pricing): AI receptionist pricing and funnel packages: one-time builds at $999, $1,499 and $1,999, usage from $0.10 a minute and no monthly fee from us.
+- [Funnel Builder Service: We Build It, You Own It](https://www.funnelsthatprint.com/funnel-builder): Funnel builder service, not software: we plan, write, design and build your sales funnel in ClickFunnels or GoHighLevel in 5 to 10 days. From $999.
+- [Medical Answering Service for Clinics and Practices](https://www.funnelsthatprint.com/answering-service/medical-offices): Medical answering service that picks up every call, books and reschedules appointments, routes urgent calls to staff and covers nights and weekends.
 
 ## Funnels by industry
 - [A roofing lead generation funnel built to fill the inspection calendar](https://www.funnelsthatprint.com/funnels-for/roofing): A roofing lead generation funnel with a storm-damage quiz, OTP-verified phones and 60-second follow-up. Real cases from $4.27 to $24 per lead.
@@ -67,7 +71,7 @@
 - [A gym membership funnel that turns trial passes into paying members](https://www.funnelsthatprint.com/funnels-for/gyms): A gym membership funnel built on a trial offer, booked visits and show-up reminders. Proof comes from fitness brands and online membership funnels.
 - [A SaaS demo funnel that routes qualified buyers straight to a calendar](https://www.funnelsthatprint.com/funnels-for/saas): A SaaS demo funnel with firmographic qualification, instant routing and demo reminders. Real cases include $71,934 in 24 days for an AI SaaS product.
 - [Car dealership lead generation that books test drives, not just form fills](https://www.funnelsthatprint.com/funnels-for/car-dealerships): Car dealership lead generation with trade-in and financing quizzes, test-drive booking and sub-minute follow-up. Our one dealership case, shown honestly.
-- [Pressure washing lead generation that turns quote requests into booked jobs](https://www.funnelsthatprint.com/funnels-for/pressure-washing): Pressure washing leads from instant-quote funnels, fast follow-up and rebook reminders. Our real case: 142 leads at $11.24 each for a Texas company.
+- [Pressure washing leads that turn quote requests into booked jobs](https://www.funnelsthatprint.com/funnels-for/pressure-washing): Pressure washing leads from instant-quote funnels, fast follow-up and rebook reminders. Our real case: 142 leads at $11.24 each for a Texas company.
 - [Marketing agency lead generation that fills your own sales calendar](https://www.funnelsthatprint.com/funnels-for/marketing-agencies): Marketing agency lead generation with webinar, VSL and audit funnels plus AI qualification. Cases: 235 clients signed and $15,900 closed in 10 days.
 - [A sales funnel for online courses that pays for its own traffic](https://www.funnelsthatprint.com/funnels-for/course-creators): A sales funnel for online courses: low-ticket entry offer, order bump, upsell and webinar paths. Cases include 166 courses sold in one day and $847K.
 - [Facebook ads for skincare brands that scale past the first winning ad](https://www.funnelsthatprint.com/funnels-for/skincare-brands): Facebook ads for skincare brands: creative testing, skin-type quizzes, routine bundles and Conversions API tracking. Cases include $340K at 5.4x ROAS.
@@ -124,6 +128,554 @@
 - [What is cost per lead? Formula, benchmarks and examples](https://www.funnelsthatprint.com/glossary/cost-per-lead): What is cost per lead? The CPL formula, real benchmarks from $4.27 roofing leads to $24 at volume, and why the cheapest lead is not always the best lead.
 - [What is GoHighLevel? The GHL CRM explained simply](https://www.funnelsthatprint.com/glossary/gohighlevel): What is GoHighLevel? The all-in-one CRM and marketing platform explained: features, the GHL CRM pipeline, pricing, who uses it, pros and cons.
 
+## Page summaries (direct answers and FAQs)
+
+### AI Receptionist Pricing and Funnel Packages
+URL: https://www.funnelsthatprint.com/pricing
+Last updated: 2026-11-30
+How much does an AI receptionist cost with Funnels That Print? The AI receptionist is part of the $1,999 complete suite, a one-time price that also covers the funnel, CRM pipeline and follow-up automations. Call minutes usually cost $0.10 to $0.25 each, paid to the voice platform. There is no monthly fee from us, and most builds are live in 5 to 10 business days.
+Q: Is there a monthly fee for the AI receptionist?
+A: Not from us. The build is a one-time price inside the $1,999 complete suite. After launch you pay the voice platform for talk time, usually $0.10 to $0.25 per minute, plus any texts and phone numbers at the platform's rates. Your CRM software plan is also billed to you directly by the software company.
+Q: What is included in the $1,999 complete suite?
+A: The complete suite includes the funnel design, direct-response copy, the full build, CRM pipelines, email and SMS workflows, booking and reminders, the AI voice booking agent, conversion tracking and 30 days of support. It is one project with one price, so the funnel, the follow-up and the AI receptionist are built to work together.
+Q: Can I buy the AI receptionist on its own?
+A: The published packages are $999, $1,499 and $1,999, and the AI receptionist is part of the $1,999 complete suite. We do not publish a separate price for the receptionist alone. If you already have a funnel and CRM, book a call and we will scope what you need and give you a fixed price.
+Q: How much do AI call minutes cost?
+A: Voice platforms usually charge $0.10 to $0.25 per minute of talk time. A two to three minute booking call therefore costs roughly $0.20 to $0.75. A business with 80 calls a month uses about 200 minutes, which is $20 to $50 in usage. You pay this to the platform, not to us.
+
+### Sales Funnel and Automation Services | Funnels That Print
+URL: https://www.funnelsthatprint.com/services
+Last updated: 2026-11-30
+What sales funnel and automation services does Funnels That Print offer? We build done-for-you sales funnels (VSL, quiz, webinar and low-ticket), set up GoHighLevel and CRM automation, deploy AI voice agents and AI appointment setters, install 60-second speed-to-lead follow-up, and configure Meta Conversions API tracking. Builds take 5 to 10 business days and start at $999 for design only.
+Q: Do you only build funnels, or the systems around them too?
+A: Both. A funnel captures the lead, but the follow-up, qualification, CRM pipeline and tracking decide whether that lead becomes revenue. Most clients take the full suite, which includes the funnel, GoHighLevel or CRM automation, reminders, an AI voice booking agent and Meta Conversions API tracking.
+Q: How much do your services cost?
+A: Funnel builds are one-time fees: $999 for design only, $1,499 for design plus copy and a full build, and $1,999 for the complete suite with CRM, automation, AI booking and tracking. Ad spend, software subscriptions and AI calling minutes are paid directly by you, so you keep full ownership.
+Q: How long does a build take?
+A: Most builds launch in 5 to 10 business days. Larger projects with several funnels, custom integrations or multiple CRMs can take longer, and the timeline is agreed before work starts. You receive staging links to review pages and workflows before anything goes live to paid traffic.
+Q: Which platforms do you build on?
+A: Most lead generation builds run on GoHighLevel because the CRM, SMS, email, calendar and automation live in one account. Product funnels with order bumps and upsells often use ClickFunnels for checkout. We also integrate HubSpot, Shopify, Calendly and custom code when the business already depends on them.
+
+### Funnel Builder Service: Done-For-You Sales Funnels
+URL: https://www.funnelsthatprint.com/funnel-builder
+Last updated: 2026-11-30
+What is a funnel builder service? A funnel builder service is a team that builds your sales funnel for you, instead of software you learn and build in yourself. Ours covers strategy, copy, design, the build in ClickFunnels or GoHighLevel, follow-up automation and tracking. Packages cost $999 to $1,999 one-time, and most funnels are live in 5 to 10 business days.
+Q: What is the best funnel builder?
+A: There is no single best funnel builder. It depends on where the funnel ends. For booked-call offers we pick GoHighLevel, because the CRM, SMS, calendar and automation share one account. For low-ticket product funnels with order bumps and upsells, ClickFunnels has the stronger checkout. Our comparison of six platforms explains the choice in detail.
+Q: Is a funnel builder service worth it compared with building it myself?
+A: It is worth it when your time is better spent selling, or when a funnel you built is not converting. A service brings strategy, copy, design and build skills in one project at a fixed price. If you enjoy building and have time to test, the software alone may be enough for a first version.
+Q: How long does it take to build a funnel?
+A: Most of our funnels are live in 5 to 10 business days after the kickoff call. That covers the plan, copy, design, build, automation and testing. A simple lead funnel is at the short end. A funnel with a checkout, upsells, a CRM pipeline and an AI booking agent is at the long end.
+Q: Do I own the funnel after it is built?
+A: Yes. We build inside your own ClickFunnels or GoHighLevel account, so the pages, copy, workflows, contacts and data are yours. There is no lock-in and no license fee to us. If you later move to another team or manage it yourself, nothing needs to be transferred or bought back.
+
+### Done-For-You Sales Funnels: Built in 5 to 10 Days
+URL: https://www.funnelsthatprint.com/sales-funnel-agency
+Last updated: 2026-11-30
+What is a done-for-you sales funnel? A done-for-you sales funnel is one an agency plans, writes, designs, builds and connects for you: the landing page or quiz, the offer and copy, the checkout or booking calendar, follow-up emails and texts, and conversion tracking. You approve each stage and own every asset, but you do not build any of it yourself.
+Q: How much does a sales funnel agency cost?
+A: Our builds are one-time fees from $999 for design only to $1,999 for the full suite with CRM, automation, AI booking and tracking. Other agencies range from a few hundred dollars for a template to $10,000 or more for custom work with retainers. Our breakdown of sales funnel cost compares the options in detail.
+Q: What results can I expect from a new funnel?
+A: It depends on the offer, traffic and follow-up. Our documented results include $5 to $27 per verified lead in home services and legal, and 4x to 5x ROAS on eCommerce. Every case on the site shows its real numbers, so you can find one close to your business before committing.
+Q: Do you write the copy?
+A: Yes. The $1,499 and $1,999 packages include direct-response copy for every page: headlines, body, calls to action, the VSL script or outline, emails and texts. Copy is written for your specific buyer and offer, then tested once real traffic arrives so the weakest page gets rewritten first.
+Q: Which funnel builder do you use?
+A: GoHighLevel for most lead generation, because the CRM and automation live in the same account as the funnel. ClickFunnels for product checkouts with order bumps and upsells. Custom-coded pages when speed or design demands it. We recommend the platform after seeing your offer, not before.
+
+### AI Answering Service That Books Calls | Funnels That Print
+URL: https://www.funnelsthatprint.com/ai-answering-service
+Last updated: 2026-11-30
+What is an AI answering service? An AI answering service is a voice agent that answers your business phone 24/7, handles common questions, qualifies the caller and books an appointment in your live calendar, then texts your team a summary. Unlike a human message service, it never puts callers on hold and books the job during the call. Our build is included in the $1,999 complete suite and goes live in 5 to 10 business days.
+Q: How much does an AI answering service cost?
+A: Our AI answering service is included in the $1,999 complete suite, a one-time build that also covers the funnel, CRM and automations. After launch you pay the voice platform directly for call minutes. A live service such as PATLive lists $99 a month for 50 minutes as of November 2026.
+Q: Is an AI answering service better than a live answering service?
+A: It is better for volume, after-hours calls and calls that should end in a booking, because it answers every call at once and books during the call. A live service is better for sensitive or complex conversations. Many businesses route routine calls to the AI and transfer the rest to a person.
+Q: Can callers tell it is AI?
+A: We set the agent to introduce itself as an AI assistant for your business. Callers mostly care that they get a fast answer and a booked time, and anyone who asks for a person is transferred or offered a callback.
+Q: Do I keep my business phone number?
+A: Yes. Most clients keep their number and forward unanswered or after-hours calls to the AI answering service. Forwarding rules can change by time of day, so your staff still take calls during business hours.
+
+### After Hours Answering Service: 24/7 AI Call Answering
+URL: https://www.funnelsthatprint.com/after-hours-answering-service
+Last updated: 2026-11-30
+What is an after hours answering service? An after hours answering service answers your calls when your team is off: nights, weekends and holidays. Ours is AI-powered, so it answers every call at once, books appointments into your calendar and routes emergencies to the on-call person. The build is part of our one-time $1,999 complete suite and goes live in 5 to 10 business days.
+Q: How much does an after hours answering service cost?
+A: Our AI after hours answering is a one-time build in the $1,999 complete suite, with call minutes usually $0.10 to $0.25 each, paid to the voice platform. A fully human service such as PATLive lists $189 a month for 100 minutes as of November 2026.
+Q: Can an after hours answering service book appointments?
+A: Ours can. It checks your live calendar, offers open times, books the job and sends a text confirmation, so night and weekend callers do not wait until morning.
+Q: What is a 24/7 answering service?
+A: It is a service that answers your business calls at any hour, including nights, weekends and holidays. With AI there is no shift pattern: the same assistant answers at 3 pm and 3 am.
+Q: How are emergencies handled after hours?
+A: You set the rules. Calls that match them are transferred to the on-call phone, then a backup number. If nobody answers, the AI takes full details and alerts your team by text.
+
+### AI Receptionist: Answer Every Call 24/7 and Book Jobs
+URL: https://www.funnelsthatprint.com/ai-receptionist
+Last updated: 2026-11-29
+What does an AI receptionist do? In short: an AI receptionist answers your phone 24/7 in a natural voice, answers common questions, takes job details, books appointments and texts your team a summary. It is part of our $1,999 complete suite, with call minutes paid to the voice platform, and goes live in 5 to 10 business days.
+Q: How much does an AI receptionist cost for a small business?
+A: Our build is included in the $1,999 complete suite. After that you pay only the voice platform's usage for call minutes.
+Q: Can an AI receptionist book appointments?
+A: Yes. It checks your live calendar, offers open times and books the job, then sends confirmations.
+Q: Does it work for medical or med spa offices?
+A: Yes, for booking and common questions. It should not give medical advice, and HIPAA-sensitive details need a compliant setup, which we discuss before building.
+Q: Can callers reach a real person?
+A: Yes. You choose when calls transfer to your team, for example emergencies or existing clients.
+
+### AI Appointment Setter: Book Qualified Calls 24/7 | FTP
+URL: https://www.funnelsthatprint.com/ai-appointment-setter
+Last updated: 2026-11-29
+What is an AI appointment setter? An AI appointment setter is software that talks to your leads by SMS, WhatsApp, Instagram DM or phone, asks your qualification questions and books qualified people into your calendar, around the clock. Builds start at $999, go live in 5 to 10 days, and run at roughly $3 to $9 per booked appointment in our deployments.
+Q: Can AI really set appointments?
+A: Yes. It handles the repetitive part: replying instantly, asking qualification questions and booking a time. Your team takes the actual sales call.
+Q: How much does an AI appointment setter cost?
+A: Our builds start at $999. Running costs in our deployments are roughly $3 to $9 per booked appointment.
+Q: Does an AI appointment setter work for insurance agents?
+A: Yes. It can qualify by age, coverage type and state and then book a call with a licensed agent.
+Q: Will leads know they are talking to AI?
+A: We recommend being transparent. The setter can introduce itself as an assistant and hand over to a person whenever the lead asks.
+
+### Speed to Lead Automation: Contact Every Lead in 60s
+URL: https://www.funnelsthatprint.com/speed-to-lead
+Last updated: 2026-11-29
+What is speed to lead automation? Speed to lead automation contacts every new lead within about 60 seconds by text, call and email, then retries and nurtures anyone who does not answer. It suits any business that sells through a call. Builds start at $999 and go live in 5 to 10 days; in our campaigns, first-minute contact rate was 84% against 27% after an hour.
+Q: How fast should I respond to a new lead?
+A: Within 60 seconds whenever possible. Leads who submitted a form are usually still on their phone and often contacting several companies. In our campaigns contact rate falls from 84% in the first minute to 27% after an hour, so the first company to respond usually wins the appointment.
+Q: Does speed to lead need a human or AI?
+A: Either works if it is fast. During business hours a rep can take the call the automation triggers; outside hours, or at high volume, an AI voice agent covers the call. Most of our builds combine both: AI for instant coverage, people for the conversations that need them.
+Q: Which CRM do I need?
+A: Any CRM that can send texts and trigger calls in real time from a form. We build most speed-to-lead systems in GoHighLevel because SMS, calling, email, calendar and pipeline are in one account, but HubSpot and other CRMs can work with the right integrations.
+Q: What if the lead does not answer?
+A: The workflow retries the call at 10 minutes and 2 hours, keeps the SMS thread open, then moves the lead into a 5-day sequence of texts and emails with a booking link. Any reply stops the sequence and alerts a rep immediately.
+
+### GoHighLevel Agency: Setup, White Label and Experts
+URL: https://www.funnelsthatprint.com/gohighlevel-agency
+Last updated: 2026-11-30
+What does a GoHighLevel agency do? A GoHighLevel agency sets up and automates your HighLevel account: funnels and forms, the CRM pipeline, calendars, SMS and email workflows, missed-call text-back, AI calling and reporting. For other agencies it also builds snapshots and white label setups. Our builds cost $999 to $1,999 one-time and are usually live in 5 to 10 business days.
+Q: Do I need my own GoHighLevel account?
+A: Yes. We build inside your account so you own every funnel, workflow and contact. If you do not have one yet, we help you choose the right plan: a single-business plan for one company, or the agency plan if you want sub-accounts and snapshots for your own clients.
+Q: What is a GoHighLevel snapshot?
+A: A snapshot is a saved copy of an account's setup, including funnels, pipelines, workflows, calendars and templates, that can be loaded into another sub-account in one step. Agencies use snapshots to launch new clients in hours instead of rebuilding the same system every time.
+Q: Can you migrate me from another CRM?
+A: Yes. We export contacts, tags and pipeline stages from your current CRM, rebuild forms and workflows in GoHighLevel, and test every automation before switching your ads over. Historical email and SMS conversations usually stay in the old system for reference rather than being migrated.
+Q: How long does a GoHighLevel setup take?
+A: A standard business setup with funnel, pipeline, calendar, speed-to-lead and reminder workflows takes 5 to 10 business days. Agency snapshots with several funnels and niche variations take longer and are scoped on a strategy call before work starts. You review everything on staging links before launch.
+
+### GoHighLevel Expert and Consultant for Setup and Automation
+URL: https://www.funnelsthatprint.com/gohighlevel-expert
+Last updated: 2026-11-20
+What does a GoHighLevel expert do? A GoHighLevel expert sets up and automates your HighLevel account: funnels and forms, pipelines, calendars, SMS and email workflows, AI replies, snapshots and integrations. A good one starts with your sales process, builds inside your account so you keep ownership, documents every workflow and tests every path before real leads arrive.
+Q: Do you offer GoHighLevel support after the build?
+A: Yes. Our complete suite includes 30 days of support after launch, covering fixes, small workflow changes and questions from your team. After that, ongoing support, new automations or marketing work for your GoHighLevel account are scoped on a strategy call, so you pay for what you need rather than a fixed retainer you may not use.
+Q: How much does it cost to hire a GoHighLevel expert?
+A: Freelancers often charge hourly, from small task fees to several thousand dollars for a full build. Our packages are fixed one-time fees: $999 for design, $1,499 for design, copy and full build, and $1,999 for the complete suite with automation, AI booking and tracking. Your GoHighLevel subscription is paid directly to the platform.
+Q: How long does a GoHighLevel build take?
+A: Most of our builds go live in 5 to 10 business days. A single workflow fix can take a day; a multi-location account with several funnels, custom integrations and AI agents can take longer. The timeline is agreed before work starts, and you review staging links before anything goes live.
+Q: Can you work in my existing GoHighLevel account?
+A: Yes, and we prefer it. We build inside your account or sub-account, so you keep ownership of every funnel, workflow and contact. If the account already has messy automations, we audit them first, turn off anything that conflicts, and document what stays so your team understands the final setup.
+
+### GoHighLevel White Label Setup for Agencies (Done for You)
+URL: https://www.funnelsthatprint.com/gohighlevel-white-label
+Last updated: 2026-11-29
+What is GoHighLevel white label? GoHighLevel white label lets you resell the platform under your own brand, domain and app, so clients log into your software, not GoHighLevel. Full white labeling with SaaS mode needs the $497 a month plan at the time of writing. Our done-for-you setup is live in 5 to 10 business days.
+Q: How much does GoHighLevel white label cost?
+A: Full white labeling with SaaS mode requires the $497 a month agency plan at the time of writing. Our done-for-you setup is quoted on top.
+Q: Can I white label the GoHighLevel mobile app?
+A: GoHighLevel offers branded app options for agencies; check their current terms. We handle the setup request and branding assets for you.
+Q: What is GoHighLevel SaaS mode?
+A: SaaS mode lets you sell your branded software as subscriptions, with automatic sub-account creation and Stripe billing.
+Q: Do I need a GoHighLevel expert to set up white label?
+A: You can do it yourself, but DNS, snapshots, Stripe and email deliverability are easy to get wrong. A done-for-you setup gets you selling in days.
+
+### Plumbing Answering Service: AI That Books Jobs 24/7
+URL: https://www.funnelsthatprint.com/ai-receptionist/plumbers
+Last updated: 2026-11-30
+What is a plumbing answering service? A plumbing answering service picks up your calls when you cannot. Ours is an AI receptionist for plumbers: it answers 24/7, flags emergencies such as burst pipes, books the job into your calendar and transfers urgent calls to the on-call plumber. The build is part of our one-time $1,999 complete suite and is usually live in 5 to 10 business days.
+Q: Can an AI receptionist handle a burst pipe call?
+A: It handles the first minute: it recognises the emergency, tells the caller how to shut off the main water valve using your approved wording, and transfers the call to your on-call plumber. If nobody answers, it books the earliest emergency slot and texts you the details.
+Q: Do I need an office manager to use it?
+A: No. Many of our home service clients are owner-operators. The receptionist answers, books and logs calls on its own, and you get a text summary of each call, so you can stay on the job and still know exactly who called and why.
+Q: Will customers mind talking to an AI?
+A: Most care far more about getting through and getting a time booked than about who answers. The receptionist says it is an AI assistant for your business, and anyone who wants a person is transferred or promised a callback.
+Q: Can it take a deposit or card payment?
+A: We do not set receptionists up to take card details by voice. If you take deposits, the receptionist can text a secure payment link from your existing payment provider after the booking.
+
+### HVAC Answering Service: Never Miss an Emergency Call
+URL: https://www.funnelsthatprint.com/ai-receptionist/hvac
+Last updated: 2026-11-30
+What is an HVAC answering service? An HVAC answering service picks up your calls when your dispatcher cannot. Ours is an AI receptionist for HVAC: it answers 24/7, flags no-heat, no-cool and safety calls, books repair and maintenance visits and transfers emergencies to the on-call tech. The build is part of our one-time $1,999 complete suite and is usually live in 5 to 10 business days.
+Q: Can an AI receptionist really handle HVAC emergency calls?
+A: It handles the first minute: it recognises emergency keywords, gives approved safety steps, and transfers the call to your on-call technician. It does not diagnose equipment or troubleshoot gas or electrical problems. If nobody answers the transfer, it books the earliest emergency slot and alerts your team by text.
+Q: Will customers know they are talking to AI?
+A: Yes. The greeting says it is your company's AI assistant. Callers mostly care that someone answers, understands the problem and books a time. Anyone who asks for a person is transferred or promised a callback straight away.
+Q: Can it book into ServiceTitan or Housecall Pro?
+A: In most cases the receptionist books into a GoHighLevel or Google calendar and passes the job and call summary to your field service software through an integration or webhook. We confirm what your account supports before the build, so your dispatcher sees new jobs where they already work.
+Q: What happens during peak season when hundreds of people call?
+A: The AI receptionist answers many calls at the same time, so callers are not left on hold. You set how many emergency slots it can book per day, and once those are full it books the next available window or takes details for a callback.
+
+### Real Estate Answering Service for Agents and Teams
+URL: https://www.funnelsthatprint.com/ai-receptionist/real-estate
+Last updated: 2026-11-30
+What is a real estate answering service? A real estate answering service picks up listing and sign calls when you are at a showing or a closing. Ours is an AI voice agent for real estate: it answers 24/7, qualifies buyers and sellers, books showings and logs each lead in your CRM. The build is part of our one-time $1,999 complete suite and is usually live in 5 to 10 business days.
+Q: Can an AI receptionist answer questions about my listings?
+A: Yes, from the listing details you approve: price, bedrooms, bathrooms, square footage, HOA, school district names and open house times. If a caller asks something that is not in the details, it says it will check with the agent and books a callback.
+Q: Can it book showings?
+A: Yes. It offers showing slots from the listing agent's calendar, respects any showing instructions you set, and texts the buyer a confirmation and reminder. You can require pre-approval before it books a private showing.
+Q: Is an AI receptionist the same as an AI appointment setter?
+A: No. The receptionist answers people who call you. An AI appointment setter calls or texts new web and portal leads within a minute of them coming in. Many real estate teams use both, and they share the same calendar and CRM.
+Q: Will it work for a whole brokerage?
+A: Yes. Calls can be routed by listing, by area or by round-robin across agents, with separate calendars and an office line for everything else. Brokers see a summary of every call across the team.
+
+### AI Receptionist for Contractors: Book More Estimates 24/7
+URL: https://www.funnelsthatprint.com/ai-receptionist/contractors
+Last updated: 2026-11-20
+What does an AI receptionist for contractors do? It answers every inbound call 24/7, finds out what project the caller wants, checks the address against your service area, asks about timeline and budget, books an on-site estimate into your calendar, transfers urgent or large jobs to you, and texts back missed callers. Each call is summarised in your CRM with the project details.
+Q: Can an AI receptionist book on-site estimates for contractors?
+A: Yes. It checks the address against your service area, asks about the project, and offers estimate slots from your calendar sized for that type of job. The homeowner gets a text confirmation and a reminder before the visit.
+Q: Will it tell homeowners a price?
+A: Only ranges or fees you approve, such as a trip charge or a typical price range for a standard job. For anything custom it explains that the price is set after the on-site estimate and books the visit.
+Q: Can it handle insurance claim calls for roofing?
+A: It can collect the basic claim details, such as the date of the storm, the insurer and whether an adjuster has visited, and book an inspection. It does not give insurance advice, and complex claim questions are transferred to you.
+Q: What if I only want it after hours?
+A: That is common. Calls ring your phone or office first during the day and forward to the AI receptionist when unanswered, after hours and at weekends. You can change the rules at any time.
+
+### Answering Service for Law Firms: AI Legal Intake
+URL: https://www.funnelsthatprint.com/answering-service/law-firms
+Last updated: 2026-11-30
+What does an answering service for law firms do? It answers every call to the firm 24/7, asks your approved intake questions, flags urgent matters, books a consultation with your intake team and logs the call in your CRM. It never gives legal advice. Ours is AI-powered, part of a one-time $1,999 complete suite, and usually live in 5 to 10 business days.
+Q: What is a legal intake answering service?
+A: It is a service that answers calls from potential clients, asks the firm's intake questions and passes the details to the firm, usually with a booked consultation. Ours is AI-powered and follows only the questions your firm approves.
+Q: Can an AI receptionist for law firms give legal advice?
+A: No. It collects facts, books the consultation and hands off to your team. It does not assess cases, quote outcomes or advise callers.
+Q: How much does an answering service for law firms cost?
+A: Ours is a one-time build in the $1,999 complete suite, with call minutes usually $0.10 to $0.25 each, paid to the voice platform. A fully human service such as PATLive lists $349 a month for 200 minutes as of November 2026.
+Q: Does it answer after hours and on weekends?
+A: Yes. It answers at any hour, completes intake and books the consultation for the next available time, with urgent matters transferred to the on-call person.
+
+### Medical Answering Service: AI for Clinics and Offices
+URL: https://www.funnelsthatprint.com/answering-service/medical-offices
+Last updated: 2026-11-30
+What does a medical answering service do? A medical answering service answers patient calls when the front desk is busy or closed. Ours is AI-powered: it books and reschedules appointments, answers practical questions, and routes urgent or clinical calls to your staff. It gives no medical advice. The build is part of a one-time $1,999 suite and goes live in 5 to 10 business days.
+Q: Can a medical answering service book appointments?
+A: Ours can. It reads real openings from your calendar, books new and existing patients, moves or cancels appointments, and sends a text confirmation. Appointment types, lengths and which providers can be booked are set by your practice before launch, so the assistant only offers slots you want filled.
+Q: Does the AI give medical advice?
+A: No. It does not triage symptoms, discuss diagnoses or advise on treatment. When a caller asks a clinical question, it explains that a member of staff will help and transfers the call or takes a message, following the rules your practice sets. Callers who describe an emergency are directed to emergency services.
+Q: How much does a medical answering service cost?
+A: Ours is a one-time build inside the $1,999 complete suite, with call minutes usually $0.10 to $0.25 each, paid to the voice platform. A fully human service such as PATLive lists $349 a month for 200 minutes as of November 2026. We charge no monthly fee for the receptionist.
+Q: Is the service compliant with medical privacy rules?
+A: We make no compliance claim on this page. Privacy requirements differ by practice and by what is collected on a call. Raise your requirements on the first call. We will agree the call flow, the data collected and the tools used with your compliance lead before anything is built or connected.
+
+### Dental Answering Service: AI Receptionist for Clinics
+URL: https://www.funnelsthatprint.com/ai-voice-agents/dental-clinics
+Last updated: 2026-11-30
+What is a dental answering service? A dental answering service picks up the calls your front desk cannot get to. Ours is an AI receptionist for dentists: it answers overflow and after-hours calls, books new and existing patients, runs recall and reminders, and hands clinical or insurance questions to your team. The build is part of our one-time $1,999 complete suite and is usually live in 5 to 10 business days.
+Q: Do you have dental case studies?
+A: Not yet, and we will not pretend otherwise. The closest documented results we have come from med spas, which also sell booked appointments to local patients and depend on reminders and rebooking. Those campaigns are shown above. We are happy to scope a dental pilot with clear metrics agreed before launch.
+Q: Is the AI voice agent HIPAA compliant?
+A: HIPAA compliance belongs to the practice and its vendors together, not to a single tool. We use voice and CRM vendors that sign Business Associate Agreements, collect only scheduling information and restrict access to recordings. Your practice should review those agreements and include the agent in its own privacy policies and risk assessment.
+Q: Will the AI give medical or dental advice?
+A: No. It is configured to decline clinical questions, including whether a symptom is serious or what treatment someone needs. It books the earliest suitable appointment, flags urgent symptoms for a same-day staff callback, and tells callers with emergencies such as heavy bleeding or facial swelling affecting breathing to call emergency services.
+Q: Can it book directly into our practice management software?
+A: Often, but it depends on the software. Some practice management systems offer scheduling integrations that let the agent read openings and write appointments; others need a synced booking calendar that staff confirm. We check your system before quoting so you know exactly how booking will work.
+
+### AI Answering Service in Houston, TX | Funnels That Print
+URL: https://www.funnelsthatprint.com/ai-answering-service/houston-tx
+Last updated: 2026-11-25
+What does an AI answering service cost for a Houston business? For a Houston business, our AI answering service is included in the one-time $1,999 complete suite, which also covers the CRM and automations; call minutes are paid to the voice platform. It answers every call 24/7 in Central time, books jobs into your calendar and is usually live in 5 to 10 business days.
+Q: Is there an answering service in Houston that books appointments?
+A: Yes. Our AI answering service answers Houston calls 24/7 and books the appointment in your live calendar during the call, then texts you a summary. Traditional message services pass on a message that someone still has to return.
+Q: Does the AI work in Central time and after hours?
+A: Yes. It follows your Houston business hours and booking rules in Central time, and after hours it keeps answering and booking, or routes true emergencies to your on-call phone.
+Q: Can it handle calls in Spanish?
+A: Houston callers speak many languages, so we plan for it in the script. Tell us which languages your customers use on the kickoff call and we will confirm what the voice platform supports for your setup before launch.
+Q: Do I need a Houston phone number for it?
+A: No. You keep your existing 713, 281, 832 or other number and forward unanswered or after-hours calls to the AI. If you want a separate number for ads or tracking, we can add one.
+
+### AI Answering Service in New York, NY | Funnels That Print
+URL: https://www.funnelsthatprint.com/ai-answering-service/new-york-ny
+Last updated: 2026-11-25
+How does an AI answering service work for a New York business? It answers your New York line 24/7 in Eastern time, answers common questions, books the caller into your live calendar and texts your team a summary, transferring anything sensitive to a person. The build is part of our one-time $1,999 complete suite, with call minutes paid to the voice platform, and goes live in 5 to 10 business days.
+Q: Is an AI answering service a good fit for a New York med spa?
+A: Yes, for booking and common questions. It books consults, answers questions about intro offers and sends reminders. It does not give medical advice, and anything clinical transfers to your staff. HIPAA-sensitive details need a compliant setup, which we discuss before building.
+Q: Can it route calls by borough?
+A: Yes. The agent asks where the caller is or where the job is, then books the right location, agent or crew. Multi-location clinics can have a separate calendar for each site.
+Q: Does it answer in Eastern time and on weekends?
+A: Yes. It follows your New York hours and booking rules in Eastern time and keeps answering nights, weekends and holidays, when many New Yorkers finally have time to call.
+Q: Can I keep my 212 or 718 number?
+A: Yes. You keep your existing number and forward unanswered or after-hours calls to the AI. Your staff can still answer during the day, and the AI picks up whatever they miss.
+
+### VSL Funnel: Done-For-You Video Sales Letter Funnels
+URL: https://www.funnelsthatprint.com/vsl-funnels
+Last updated: 2026-11-30
+What is a VSL funnel? A VSL funnel is a sales funnel built around a video sales letter: a 5 to 20 minute video that presents the problem, the mechanism, proof and the offer. Viewers who are convinced apply or book a call, so salespeople speak to prospects who already understand the offer and have pre-qualified themselves.
+Q: How long should a VSL be?
+A: For a VSL placed before the booking calendar, 8 to 12 minutes is the range we see convert best on paid traffic. Bridge videos after a quiz work at 4 to 6 minutes. Longer 20 to 45 minute VSLs can still work for warm audiences who already know the brand.
+Q: Do you write the VSL script?
+A: Yes. Our $1,499 and $1,999 packages include the VSL script or a detailed outline, written around your offer, proof and buyer. You record it yourself or with a videographer, and we place it on the page, connect the application and booking flow, and track drop-off.
+Q: Are VSL funnels still effective in 2026?
+A: Yes, when the VSL is placed after some qualification rather than as a locked wall for cold traffic. A short quiz first, then a focused video on the results page, captures far more leads while keeping the authority and pre-selling that make VSLs close well.
+Q: What should a VSL funnel include besides the video?
+A: A strong headline above the video, proof below it, an application with qualifying questions, a booking calendar, confirmation and reminders, a pre-call video, and tracking of booked, attended and closed calls. The follow-up after booking often decides more revenue than the video itself.
+
+### Webinar Funnel: Done-For-You Registration to Sales
+URL: https://www.funnelsthatprint.com/webinar-funnels
+Last updated: 2026-11-30
+What is a webinar funnel? A webinar funnel is a sequence that turns ad traffic into webinar registrants, attendees and buyers: a registration page, confirmation and reminder messages, the webinar itself with an offer, then replay and follow-up emails, texts and calls. Its key numbers are cost per registration, show-up rate and sales per attendee.
+Q: Live or automated webinar?
+A: Start live: you learn which parts of the presentation land, handle real questions and close more. Once the presentation converts consistently, an automated or hybrid version scales it without you presenting every time. Many clients run live monthly and automated in between.
+Q: How do you increase webinar show-up rates?
+A: Short time between registration and the event, a confirmation that asks registrants to add it to their calendar, reminders by email and SMS at 24 hours, 1 hour and 5 minutes, and a reason to attend live, such as a bonus or live Q&A. Paid registration also lifts attendance.
+Q: What should a webinar registration page include?
+A: One clear promise, the date and time in the visitor's time zone, who it is for, what they will learn in three bullets, a short form and proof of the presenter. Everything else lowers conversion. Keep it short enough to read without scrolling on a phone.
+Q: What is a good cost per webinar registration?
+A: Our campaigns range from about $4.57 for paid registrations to $7.48 for a large online summit. It depends heavily on niche and offer. The more useful number is revenue per registrant, which tells you how much you can pay for each registration.
+
+### Quiz Funnel Agency: Interactive Funnels That Qualify
+URL: https://www.funnelsthatprint.com/quiz-funnels
+Last updated: 2026-11-05
+What is a quiz funnel? A quiz funnel is a lead funnel that asks four to six questions, one per screen, before collecting contact details. Each small answer builds commitment, so more visitors finish, and the answers qualify and segment the lead. Qualified leads go to a booking calendar or offer; others go to a lower-priced path or nurture.
+Q: How many questions should a quiz funnel have?
+A: Four to six. Fewer than four does not build enough commitment or collect enough qualifying data; more than seven starts to feel like an application and completion falls. Put the easiest, most engaging question first and the contact details last.
+Q: Do quiz funnels lower lead quality?
+A: Not when the questions do real qualification work. Asking about budget, timeline and situation lets you route unqualified respondents to a lower-cost path instead of the sales calendar, which usually raises the quality of booked calls rather than lowering it.
+Q: Which platform do you build quizzes on?
+A: GoHighLevel's multi-step forms and surveys handle most quiz funnels and connect directly to the CRM. For high-traffic or design-heavy quizzes we build custom server-rendered pages with client-side steps, so there is no page load between questions. Either way, every answer is saved to the contact record and can trigger different follow-up.
+Q: Can a quiz funnel work for eCommerce?
+A: Yes. Product finder quizzes recommend the right product, bundle or routine based on the answers, which lifts conversion and average order value, especially in skincare, supplements and apparel where buyers are unsure what fits them. The answers also segment email and SMS follow-up by need.
+
+### AI Voice Agents for Lead Qualification: Setup and Scripts
+URL: https://www.funnelsthatprint.com/ai-voice-agents
+Last updated: 2026-11-05
+What does an AI voice agent do for lead qualification? It phones each new lead seconds after they submit a form, confirms who they are, discloses it is an AI assistant, asks two to four qualifying questions such as budget, timeline and situation, answers common questions, then books qualified leads into an open slot and logs the outcome and a call summary in your CRM.
+Q: How quickly does the AI agent call a new lead?
+A: Within about 60 seconds of the form submission during allowed calling hours, at the same moment an SMS goes out. Outside allowed hours the text is sent immediately and the call is queued for the morning. Unanswered calls retry after 10 minutes and again after two hours.
+Q: What does an AI voice agent cost?
+A: Platform, telephony and speech costs together usually run $0.10 to $0.25 per minute of talk time. A qualifying call averages two to four minutes, which at typical contact and booking rates works out to about $3 to $9 per booked appointment, plus the one-time build.
+Q: Can the AI handle objections?
+A: Yes, within limits. Each common objection, such as price, timing or 'just looking', gets a short approved answer that acknowledges it, responds from the knowledge base and returns to booking. Anything outside the knowledge base triggers the handoff rule rather than an improvised answer.
+Q: Do I need to tell people they are speaking to an AI?
+A: We always disclose it in the first lines of the call. It is the honest approach, many jurisdictions require it, and in our experience clear disclosure followed by a quick, useful conversation keeps more prospects on the line than trying to pass as human.
+
+### CRM Automation Agency: Pipelines, Reminders and Nurture
+URL: https://www.funnelsthatprint.com/crm-automation
+Last updated: 2026-11-05
+What does CRM automation include? CRM automation covers the rules that act on leads without someone remembering to: instant follow-up after a form, assigning leads to reps, moving deals between pipeline stages, appointment confirmations and reminders, nurture emails and texts for leads not ready to buy, no-show recovery, and reactivation campaigns for old contacts.
+Q: Which CRMs do you automate?
+A: Mostly GoHighLevel, because the CRM, SMS, email, calendar and workflows live in one account. We also automate HubSpot, Pipedrive and other CRMs with native workflows or tools like Zapier and Make, and we connect calendars, payment systems and ad platforms to whichever CRM you use.
+Q: How much does CRM automation cost?
+A: CRM pipelines, email and SMS workflows, booking and reminders are part of our $1,999 full suite, which also includes the funnel, an AI booking agent and tracking. Standalone automation projects for existing funnels are scoped on a strategy call based on how many workflows and integrations you need.
+Q: Will automated messages feel robotic?
+A: Not when they are written as one person texting another, sent from a real name, and short. We write every message for your business, branch on replies so the sequence stops when a lead responds, and keep templates plain rather than salesy, which also improves reply rates.
+Q: Can automation work with my sales team?
+A: Yes. Automation handles the repetitive steps, such as first contact, reminders and chasing no-shows, and hands leads to people at the right moment. Reps get tasks and notifications when a lead replies or books, so they spend their time on conversations instead of admin.
+
+### AI Sales Funnels: AI-Qualified Leads and Booked Calls
+URL: https://www.funnelsthatprint.com/ai-sales-funnels
+Last updated: 2026-11-05
+What is an AI sales funnel? An AI sales funnel is a lead funnel where AI handles the first conversation. The visitor answers a few qualifying questions, then an AI voice or SMS agent contacts them within about 60 seconds, answers common questions, checks fit and books qualified leads directly onto a salesperson's calendar, writing everything back to the CRM.
+Q: Do AI sales funnels replace salespeople?
+A: No. AI handles the first contact, qualification and booking, the work most sales teams struggle to do within a minute and around the clock. The sales conversation itself stays with your closer, who now spends time only on leads that already match the criteria you set.
+Q: What does an AI sales funnel cost to run?
+A: Beyond the build, the main running cost is AI calling, typically $0.10 to $0.25 per minute of talk time. With normal contact and booking rates that works out to roughly $3 to $9 per booked appointment, far below the $40 to $120 per booking we see from human setters.
+Q: Will prospects hang up on an AI?
+A: Fewer than expected, when the agent discloses it is an AI assistant in the first sentence, replies in under a second and gets straight to booking. Hang-ups rise with slow, robotic voices and agents that cannot answer simple questions, so latency and the knowledge base matter most.
+Q: Which CRM does it connect to?
+A: Any CRM with webhooks or an API. We build most on GoHighLevel because the form trigger, calendar and pipeline sit in one account, but we also connect HubSpot and other CRMs. The AI writes the call outcome, answers and booked slot back to the contact record.
+
+### Lead Generation Funnel: Built, Automated and Tracked
+URL: https://www.funnelsthatprint.com/lead-generation-agency
+Last updated: 2026-11-30
+What is a lead generation funnel? A lead generation funnel is the path that turns a stranger into a booked call: an ad, a landing page or form that captures and verifies contact details, instant follow-up by text and phone, and a calendar booking. We build the whole path for a one-time $999 to $1,999, usually live in 5 to 10 business days.
+Q: How much does a lead generation funnel cost?
+A: It depends on the model. Pay-per-lead vendors charge per lead, often from a few dollars to over a hundred depending on the industry. Retainer agencies charge a monthly management fee. Our funnel builds start at $999, ads management is quoted after we see your account, and your ad spend goes straight to Meta from your own account.
+Q: Do you sell shared or exclusive leads?
+A: Exclusive. We do not sell lead lists. Every lead comes from ads running in your own ad account to your own funnel, so it belongs to you and no competitor receives the same contact. That is the main reason exclusive leads usually close at a much higher rate than bought, shared leads.
+Q: How fast will I get leads?
+A: Most lead campaigns produce first leads within days of launch once ads are approved. A Texas roofing client received 686 leads at $5.31 each in the first eight days. Reaching a stable cost per booked call usually takes several weeks of creative and offer testing, and we report on it weekly.
+Q: Which industries do you work with?
+A: Mostly service businesses that sell through a call or appointment: roofing, HVAC, solar, mortgage, insurance, personal injury, med spas, real estate, coaching, consulting and agencies. We also run eCommerce campaigns. If your sale needs a conversation, our system of instant follow-up and booking is built for you.
+
+### Meta Conversions API Setup for Lead Gen and eCommerce
+URL: https://www.funnelsthatprint.com/meta-conversions-api-setup
+Last updated: 2026-11-05
+What does a Meta Conversions API setup involve? It connects your website and CRM to Meta's servers: events such as Lead, QualifiedLead, Schedule and Purchase are sent server-side with hashed email and phone, deduplicated against the pixel with a shared event ID, and checked for Event Match Quality. Ads can then optimize for real outcomes instead of form fills.
+Q: Do I still need the Meta pixel with the Conversions API?
+A: Yes. Meta recommends running both: the pixel captures browser events in real time, the Conversions API sends the same events from the server plus events that never happen in a browser, such as a signed contract. A shared event ID deduplicates them so nothing is counted twice.
+Q: What is Event Match Quality?
+A: Event Match Quality is Meta's score, from 0 to 10, for how well an event can be matched to a Meta account, based on the customer information sent with it. Hashed email, phone, click ID and IP raise it. We aim for 8 or higher, which improves attribution and optimization.
+Q: Can my CRM send events to Meta?
+A: Yes. GoHighLevel workflows can send pipeline stage changes, such as qualified, booked, attended and won, to Meta as server events through a webhook or native integration. HubSpot and other CRMs can do the same through integrations or a server-side tag manager.
+Q: How long until results improve?
+A: Allow about 14 days of learning after the new events start flowing, longer at low volume. In our lead generation accounts, cost per qualified lead fell 37% after 21 days of offline events, but the first week can look worse as the campaign re-optimizes.
+
+### Med Spa Lead Generation Funnel That Books Consults | FTP
+URL: https://www.funnelsthatprint.com/funnels-for/med-spas
+Last updated: 2026-11-29
+What should a med spa funnel include? An intro offer page, a short qualification form, instant SMS follow-up, online booking with a deposit, and reminders before the appointment. Each step protects your show rate. Builds start at $999 and go live in 5 to 10 days; published results include $639,000 from 178 clients and $11,700 from $590 in ad spend.
+Q: How do med spas get more clients?
+A: Paid ads with a clear intro offer, fast follow-up and online booking with deposits bring the most predictable flow of new clients.
+Q: What are good med spa marketing ideas?
+A: Seasonal treatment offers, before-and-after content with consent, referral rewards, and reactivation messages to past clients.
+Q: How much does med spa lead generation cost?
+A: Our funnel builds start at $999, plus your ad spend. Cost per lead and per booking depend on your treatment and city.
+Q: How do I reduce no-shows at my med spa?
+A: Take a small deposit at booking and send SMS reminders the day before and on the day.
+
+### Pressure Washing Leads: Funnels That Book Jobs
+URL: https://www.funnelsthatprint.com/funnels-for/pressure-washing
+Last updated: 2026-11-30
+What is the best way to get pressure washing leads? Run local Meta ads with real before-and-after footage, send clicks to a short quote quiz asking surface, approximate size and timing, verify the phone number and reply within a minute. Then book the job or an on-site quote, and put every customer on a rebook reminder for the next season.
+Q: How much do pressure washing leads cost?
+A: Our one documented pressure washing campaign produced 142 leads at $11.24 each on $1,596 of spend in Texas. Related home services campaigns have landed between about $13 and $24 per lead. Your cost depends on market, season, offer and how strictly the funnel filters, so judge it by cost per booked job.
+Q: Should I use Facebook ads or Google for pressure washing?
+A: Both, for different jobs. Facebook and Instagram ads create demand with visual before-and-after footage and suit residential house and driveway washing. Google search captures people already looking, which suits urgent and commercial work. Many owners start on Meta because the visuals sell the service, then add search for high-intent terms.
+Q: Can I show prices in the funnel?
+A: Often, yes. If your pricing follows square footage or surface type, the funnel can show a range based on the answers, which keeps shoppers engaged. Final prices still depend on condition and access, so we frame it as an estimate and book an on-site check for roofs, large commercial jobs or anything unusual.
+Q: How do I get repeat pressure washing customers?
+A: Tag every customer in the CRM by service and date, send a review request after the job, and schedule a rebook reminder for the following season. Offer a maintenance plan on the thank-you page or at the end of the job. Repeat customers cost almost nothing to win back and carry the best margin.
+
+### Marketing Agency Lead Generation That Signs Clients
+URL: https://www.funnelsthatprint.com/funnels-for/marketing-agencies
+Last updated: 2026-11-30
+How do marketing agencies generate leads for themselves? The most predictable route is a paid acquisition funnel: an ad offering something useful to the ideal client, such as a free audit, a training or a case-study breakdown, then a short application, a qualified booked call and reminders. Referrals and outreach still help, but a funnel gives the agency a pipeline it controls.
+Q: What is the best lead magnet for a marketing agency?
+A: One that shows your thinking applied to the prospect's own business: a free audit, a teardown of their ads or funnel, or a short training on a specific problem in their niche. Generic ebooks attract students and competitors. The best lead magnets make the sales call feel like the natural next step.
+Q: Should an agency use a webinar or a VSL?
+A: A webinar suits offers that need education, such as a new channel or a complex service, and gives prospects time with you. A VSL suits a clear, productized offer for prospects who already know the problem. We have agency cases on both, including 1,261 registrations for $5,900 in ad spend.
+Q: How much should agency leads cost?
+A: In our agency cases, one campaign produced 1,890 leads at $6.72 each and event registrations ran as low as $5.76. Cost per lead matters less than cost per signed client, though, because one retainer can cover months of ad spend. Track booked calls, shows and closes, not just form fills.
+Q: Can AI qualify prospects for an agency?
+A: Yes. An AI agent can call or text new applicants, confirm budget, decision-maker and timeline, book qualified prospects on your calendar and send poor fits to a nurture sequence. It saves founder hours. AI calling typically runs about $0.10 to $0.25 per minute, well below the cost of a human setter.
+
+### Home Services Funnel That Books Estimates Fast
+URL: https://www.funnelsthatprint.com/funnels-for/home-services
+Last updated: 2026-11-05
+What makes a home services funnel convert? A job-specific offer, a short quiz on job type, scope, timeline and zip code, a verified phone number, then an instant call or text that books an estimate. Speed decides most jobs, because homeowners often contact three companies. Reviews, license details and clear service areas build the trust that closes.
+Q: How much does a home services lead cost?
+A: Our documented home services campaigns ranged from $5.10 to $23.82 per lead. Smaller repair and maintenance jobs cost less; remodeling, windows and larger projects cost more but carry higher ticket values. Cost per booked estimate and close rate tell you far more than cost per lead alone.
+Q: Which trades does this funnel work for?
+A: Plumbing, electrical, windows and doors, gutters, painting, flooring, remodeling, pest control, landscaping and similar local services. Each trade gets its own questions and offer. Roofing, HVAC and solar have dedicated pages because their buying patterns and qualification are distinct enough to need separate builds.
+Q: Should home service companies use AI to call leads?
+A: If the office cannot call every lead within a minute, yes. An AI agent calls immediately, confirms the job, address and timeline, and books an estimate slot. AI calling typically costs about $3 to $9 per booked appointment, compared with $40 to $120 for human setters.
+Q: How long should we follow up with a home services lead?
+A: At least 14 days with a mix of calls and texts, then a monthly or seasonal check-in. Many homeowners are collecting quotes or waiting on budget. A lead that went cold in spring often books in the fall when the follow-up references their original request.
+
+### Cost Per Lead Calculator: CPL and Break-Even CPL
+URL: https://www.funnelsthatprint.com/tools/cost-per-lead-calculator
+Last updated: 2026-11-30
+How do you calculate cost per lead? Cost per lead is ad spend divided by the number of leads. $5,000 spent for 250 leads is a $20 cost per lead. To know if that is good, multiply revenue per customer by gross margin and by your lead-to-customer rate. That is your break-even cost per lead, here $100.
+Q: What is the average cost per lead by industry?
+A: In our published campaigns, the median cost per lead was $14.21 for MVA and personal injury, $8.95 for roofing, $13.03 for solar and home services, $7.75 for agency, SaaS and B2B. Ranges are wide inside every industry because offer, market, season and qualification change the price. Compare any average with your own break-even cost per lead before deciding a lead is expensive.
+Q: What is a good cost per lead?
+A: A good cost per lead is any figure comfortably below your break-even cost per lead. For a business with a 5% close rate, $4,000 customers and 50% margin, that ceiling is $100. Industry averages are a rough guide only, because offer, market and lead quality change what each lead is worth.
+Q: Should I use first-sale value or lifetime value?
+A: Use first-sale value if you need ads to pay back quickly or cash is tight. Use lifetime value only when you have at least a year of retention data. Many businesses run both: first-sale break-even sets the safe limit, and lifetime break-even sets how aggressive scaling can get.
+Q: Why is my cost per lead low but sales are poor?
+A: The ad platform is optimizing for form fills, so it finds people who fill forms rather than people who buy. Add verification and qualification, then send booked calls or sales back through the Conversions API so the algorithm learns which leads matter. Cost per lead may rise while cost per sale falls.
+
+### Sales Funnel Calculator: Conversion Rate, Revenue and ROAS
+URL: https://www.funnelsthatprint.com/tools/funnel-conversion-calculator
+Last updated: 2026-11-23
+How do you calculate funnel conversion rate? Multiply the rate at each stage. Leads equal visitors times opt-in rate, booked calls equal leads times booking rate, attended calls equal booked times show rate, and sales equal attended times close rate. Visitor-to-sale conversion is sales divided by visitors. With 8%, 30%, 70% and 20%, that is 0.34%.
+Q: What is a good sales funnel conversion rate?
+A: There is no single number, because it depends on offer price and traffic temperature. For a high-ticket call funnel, visitor-to-sale rates under 1% are normal and can be very profitable. Judge the funnel by cost per sale against gross profit per sale rather than by the conversion percentage alone.
+Q: Should I use ad clicks or landing page visitors?
+A: Landing page visitors. Ad platforms count link clicks, and many of those never load the page, especially on mobile. Using clicks makes your opt-in rate look worse than it is. Pull sessions from your analytics or funnel builder for the same date range as your ad spend.
+Q: How do I use it for a checkout funnel with no calls?
+A: Set the booking rate and show rate to 100% so every lead passes straight through, then enter checkout conversion as the close rate and average order value as the deal value. The ROAS calculator is a simpler option if you already know revenue and spend.
+Q: Which stage should I fix first?
+A: Fix the stage furthest below its benchmark that sits closest to revenue. A 15-point gain in show rate or close rate usually beats a similar gain at the top, because it applies to leads you already paid for. Change one input at a time in the calculator to compare the revenue impact.
+
+### ROAS Calculator With Break-Even ROAS by Margin
+URL: https://www.funnelsthatprint.com/tools/roas-calculator
+Last updated: 2026-11-09
+How do you calculate ROAS? ROAS is revenue attributed to ads divided by ad spend. $42,000 of revenue on $10,000 of spend is a 4.2x ROAS. Break-even ROAS is 1 divided by gross margin, so a 40% margin needs 2.5x to cover ad spend. Above that line, every extra dollar of spend returns profit.
+Q: How do I calculate break-even ROAS?
+A: Divide 1 by your gross margin as a decimal. A 40% margin gives a break-even ROAS of 2.5x, a 25% margin needs 4x and a 60% margin needs about 1.67x. Below break-even, every sale from ads loses money after product costs, so fix margin, average order value or conversion before adding budget.
+Q: What is a good ROAS?
+A: A good ROAS is one above your break-even ROAS with room to scale. For a 40% margin business that means comfortably above 2.5x. For a 70% margin service, anything above about 1.4x covers spend. Our Shopify clients commonly run 4.2x to 5.1x, but their margins set what that means in profit.
+Q: What is the difference between ROAS and ROI?
+A: ROAS divides revenue by ad spend only. ROI divides profit by total investment, including product cost, staff, software and the funnel build. ROAS is faster to measure and good for daily decisions, while ROI tells you whether the whole acquisition system makes money. This calculator bridges them with profit after ad spend.
+Q: Why does my ad platform ROAS differ from my store?
+A: Platforms use their own attribution windows and lose events to browser privacy settings and ad blockers. Your store counts every order but cannot tell which ad caused it. Server-side tracking narrows the gap. Use store revenue for profit decisions and platform ROAS to compare campaigns against each other.
+
+### GoHighLevel vs HubSpot: Pricing, CRM and Who Wins (2026)
+URL: https://www.funnelsthatprint.com/compare/gohighlevel-vs-hubspot
+Last updated: 2026-11-05
+Is GoHighLevel or HubSpot better? For small and mid-sized businesses selling through booked calls, GoHighLevel is better value: funnels, SMS, calendars and automation in one flat-priced account. HubSpot wins for larger sales teams that need cleaner reporting, deal management, forecasting and enterprise integrations, and it costs considerably more once you move past the Starter tier.
+Q: Is GoHighLevel cheaper than HubSpot?
+A: Usually, yes, once you need more than the free or Starter tier. As of November 2026 GoHighLevel Starter is $97 a month with SMS and email usage billed separately, while HubSpot Marketing Hub Professional runs around $890 a month with three seats plus an onboarding fee. HubSpot Starter is cheap for a small team, but per-seat costs grow with headcount.
+Q: Can GoHighLevel replace HubSpot?
+A: For most small lead generation businesses, yes. It covers contacts, pipelines, email, SMS, calendars and automation. It is a weaker replacement for teams that rely on HubSpot's forecasting, detailed attribution reporting, quotes or enterprise integrations. In those cases we usually keep HubSpot as the record and add GoHighLevel or custom automation for follow-up.
+Q: Can I use GoHighLevel and HubSpot together?
+A: Yes. A common setup runs the funnel, SMS follow-up and booking reminders in GoHighLevel and syncs qualified contacts and booked appointments into HubSpot, where the sales team manages deals. The sync needs clear rules about which system owns each field, otherwise duplicates and overwritten data appear within weeks.
+Q: Which is easier to learn?
+A: HubSpot. Its interface is cleaner and new reps pick it up quickly. GoHighLevel has more features in one place but a steeper learning curve and a less polished interface, which is why many businesses hire a specialist for the initial setup and then train the team on the few screens they use daily.
+
+### Funnel Agency vs Freelancer: Cost, Risk and Who to Hire
+URL: https://www.funnelsthatprint.com/compare/funnel-agency-vs-freelancer
+Last updated: 2026-11-23
+Should I hire a funnel agency or a freelancer? Hire a freelancer when the job is narrow and you can manage it yourself: one landing page, a design refresh or a single workflow. Hire an agency when results depend on several skills working together, such as copy, build, CRM automation, AI follow-up and tracking, and you want one team accountable for the outcome.
+Q: How much does a sales funnel freelancer cost compared to an agency?
+A: Freelancer rates vary widely with experience and location, from budget template work to senior specialists who charge agency-level fees. Our agency builds are one-time fees of $999, $1,499 or $1,999 depending on scope. Compare the total cost of hiring every skill you need, not just the price of one page.
+Q: Are agencies just reselling freelancers?
+A: Some are, and it is worth asking. Ask who will write the copy, who builds the automations and who answers when something breaks. A good agency can name the people, show work they did themselves and explain how the pieces are tested together before launch. We use freelancers only for narrow tasks such as specialist video editing.
+Q: What should I ask before hiring either?
+A: Ask for case studies with real numbers in your industry, who owns the pages and accounts, how long the build takes, what happens after launch and how success is measured. Be wary of anyone who promises results without seeing your offer, or who measures success by pages delivered rather than cost per booked call or sale.
+Q: Can I start with a freelancer and switch to an agency later?
+A: Yes, and many businesses do. The main risk is ownership: make sure pages, domains, CRM data and ad accounts are in your name from day one, so switching does not mean rebuilding from scratch. An agency taking over usually begins with an audit of what already works before changing anything.
+
+### AI Voice Agent vs Human Setter: Cost, Speed, Results
+URL: https://www.funnelsthatprint.com/compare/ai-voice-agent-vs-human-setter
+Last updated: 2026-11-05
+Is an AI voice agent better than a human appointment setter? For first contact, qualification and booking, usually yes: an AI voice agent calls within seconds, works nights and weekends and costs roughly $3 to $9 per booked appointment versus $40 to $120 for human setters. Humans still win on complex, emotional or very high-value conversations, so most businesses do best combining both.
+Q: How much does an AI voice agent cost compared to a setter?
+A: AI calling typically runs about $0.10 to $0.25 per minute, which in our deployments works out to roughly $3 to $9 per booked appointment. Human setters usually cost $40 to $120 per booked appointment once salary or commission, management and turnover are included. Setup, scripting and CRM integration are a separate one-time cost.
+Q: Will prospects hang up on an AI caller?
+A: Some will, and that is the main trade-off. Most hang-ups happen in the first few seconds, so a clear, honest opening that says who is calling and why matters more than a lifelike voice. Leads who just filled out a form expect a call, which is why AI performs best on fresh inbound leads rather than cold lists.
+Q: Can an AI voice agent transfer calls to a human?
+A: Yes. A good setup qualifies the lead, then warm-transfers hot prospects to a closer or setter in real time, or books them onto a calendar if nobody is available. The AI passes a call summary into the CRM so the person picking up knows the answers already given and does not repeat the qualification questions.
+Q: Is AI calling legal?
+A: AI calling is regulated. In the United States the FCC treats AI-generated voices as artificial voices under the TCPA, so you need prior express consent before calling, clear disclosure and working opt-outs. We build consent capture into the form and log it in the CRM, but you should confirm requirements for your state and industry with counsel.
+
+### What Is a Sales Funnel? Meaning, Stages and Examples
+URL: https://www.funnelsthatprint.com/glossary/sales-funnel
+Last updated: 2026-11-09
+What is a sales funnel? A sales funnel is the sequence of steps that turns attention into revenue: an ad or post brings a visitor, a page captures them as a lead, follow-up qualifies and books them, and a sales call or checkout converts them. It is called a funnel because fewer people remain at each step.
+Q: What are the stages of a sales funnel?
+A: Most funnels have five stages: traffic, capture, nurture and qualification, conversion, and expansion. Marketers sometimes call the first three awareness, interest and consideration. The labels matter less than measuring how many people move from each stage to the next, so you know which step to fix first.
+Q: Is a sales funnel the same as a landing page?
+A: No. A landing page is one step inside a funnel. The funnel also includes the ad that sends traffic, the follow-up texts and calls, the booking or checkout, and any upsells afterward. A strong landing page with weak follow-up still loses most of the leads it captures.
+Q: What type of sales funnel should I use?
+A: It depends on price and complexity. Local services usually do best with a short quiz or estimator. High-ticket coaching and consulting often use a VSL or webinar before the call. Products and courses use a low-ticket checkout with an order bump and upsells. Start from how your buyer decides.
+Q: How much does it cost to build a sales funnel?
+A: Our builds are one-time fees: $999 for design only, $1,499 for design, copy and full build, and $1,999 for the complete suite with CRM, automation, AI booking agent and tracking. Ad spend and software subscriptions are separate. Our guide to sales funnel cost compares other options.
+
+### What Is Speed to Lead? Definition, Benchmarks, Examples
+URL: https://www.funnelsthatprint.com/glossary/speed-to-lead
+Last updated: 2026-11-05
+What is speed to lead? Speed to lead is the elapsed time from the moment a lead converts to the moment a real person or AI agent first contacts them by phone or text. Faster is better: across our 60+ deployments, contacting leads inside a minute lifted lead-to-booking rates 2.4x compared with the same ads before automation.
+Q: What is a good speed to lead time?
+A: Under 60 seconds for paid leads. Our median across 60+ deployments is 38 seconds, with 84% of leads reached inside the first minute. Anything over five minutes is slow for inbound leads, and leads contacted hours later answer far less often, especially in competitive industries such as legal and home services.
+Q: Why does speed to lead matter so much?
+A: Because interest fades fast and competitors call too. A lead who filled in a form is thinking about the problem right now. Calling while they are still on their phone means they answer, remember you and book. A few hours later, many will not pick up an unknown number.
+Q: Can speed to lead be automated?
+A: Yes. A CRM workflow can text the lead instantly and start a call within seconds, either connecting a salesperson by round-robin or using an AI voice agent to qualify and book. Automation also covers nights and weekends, when human teams usually cannot respond.
+Q: Does speed to lead matter for low-ticket offers?
+A: Less so. For a $27 product, the purchase usually happens on the page and follow-up is by email. Speed to lead matters most where the lead must speak to someone before buying: local services, legal, mortgage, insurance, high-ticket coaching and B2B services.
+
+### What Is GoHighLevel? GHL CRM Explained Simply
+URL: https://www.funnelsthatprint.com/glossary/gohighlevel
+Last updated: 2026-11-19
+What is GoHighLevel used for? GoHighLevel is used to capture, follow up and convert leads in one place. Businesses build funnels and forms, store contacts in the GHL CRM, send automated SMS and email, book appointments into calendars and track deals in a pipeline. Agencies use it to run many client accounts and resell it under their own brand.
+Q: Is GoHighLevel a CRM?
+A: Yes. GoHighLevel includes a full CRM with contacts, tags, custom fields, pipelines and opportunities. Unlike a CRM-only tool, it also includes funnels, websites, SMS, email, calendars, calling and automation, which is why people often call it an all-in-one marketing platform rather than just a CRM.
+Q: What is the difference between GoHighLevel and HighLevel?
+A: None. HighLevel is the company and product name, and GoHighLevel comes from its original domain. GHL is the common abbreviation. The GHL CRM, HighLevel CRM and GoHighLevel CRM all refer to the same platform.
+Q: How much does GoHighLevel cost?
+A: As listed in November 2026, Starter is $97 a month, Unlimited is $297 a month and the agency plan with SaaS mode is $497 a month. Usage for SMS, calls, email and AI is billed on top, and some features such as a branded mobile app are paid add-ons.
+Q: Is GoHighLevel good for small businesses?
+A: Yes, for small businesses that sell through calls or appointments, such as local services, clinics and coaches. It replaces several tools and makes instant follow-up simple. It is less suited to businesses that only need email marketing or a simple website, where cheaper tools are enough.
+
 ## Journal
 - [AI Lead Qualification: Voice Agents and Speed-to-Lead](https://www.funnelsthatprint.com/blog/ai-sales-funnels-voice-lead-qualification-2026): How 2026 AI sales funnels pair interactive front ends with sub-second voice agents, 60-second follow-up and Meta CAPI to cut cost per booked call by 42%.
 - [High-Ticket VSL vs Quiz Funnel: Which Converts Better?](https://www.funnelsthatprint.com/blog/high-ticket-vsl-vs-interactive-quiz-funnel-2026): VSL or quiz funnel for your high-ticket offer? Conversion data from 275+ split-tested funnels, the psychology behind each, and the hybrid stack that wins.
@@ -156,6 +708,10 @@
 - [Med Spa Patient Acquisition Funnel: Guide With Real Numbers](https://www.funnelsthatprint.com/blog/med-spa-patient-acquisition): How a med spa patient acquisition funnel works stage by stage, the cost-per-patient math, and results: 1,011 leads at $4.65 and $639K from 178 clients.
 - [How Much Does an AI Receptionist Cost? 2026 Pricing](https://www.funnelsthatprint.com/blog/ai-receptionist-cost): AI receptionist cost explained: build price, per-minute usage and a comparison with a human answering service, with worked examples for small businesses.
 - [AI Receptionist vs Virtual Receptionist: Which Is Better?](https://www.funnelsthatprint.com/blog/ai-receptionist-vs-virtual-receptionist): AI receptionist vs virtual receptionist compared on cost, hours, booking and call quality, with real prices and a simple rule for choosing between them.
+- [How Much Does an Answering Service Cost?](https://www.funnelsthatprint.com/blog/answering-service-cost): How much does an answering service cost? Per-minute, per-call and flat pricing explained, with published human prices, AI usage costs and fees to check.
+- [Why Business Calls Go to Voicemail and How to Fix It](https://www.funnelsthatprint.com/blog/business-calls-going-to-voicemail): Why business calls go to voicemail: seven common causes, from call forwarding and ring time to busy lines and closed hours, with a fix for each one.
+- [GoHighLevel Pricing: Plans and Real Costs Explained](https://www.funnelsthatprint.com/blog/gohighlevel-pricing): GoHighLevel pricing explained: Starter at $97, Unlimited at $297 and Agency Pro at $497 a month, the usage fees on top, and which plan fits which business.
+- [How to Choose an Answering Service: 8 Checks](https://www.funnelsthatprint.com/blog/how-to-choose-an-answering-service): How to choose an answering service: eight checks on who answers, booking, hours, pricing, transfers, reporting and contract terms, with questions to ask.
 
 ## Case study hubs
 - [$1.52M high-ticket consulting funnel](https://www.funnelsthatprint.com/milliondollarcasestudy)

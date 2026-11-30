@@ -9,7 +9,8 @@ Serves businesses that sell through a booked call or a checkout: home services a
 - Clients in the United States, Canada, the United Kingdom, Australia and the UAE; work is remote.
 - 255 published client case studies, each with the original ad-account, CRM or dashboard proof.
 - Flagship results: $1.52M collected in 19 months from a high-ticket consulting funnel; $847,307 collected from a low-ticket self-liquidating offer funnel.
-- Focus: AI receptionists, AI appointment setters, speed to lead, GoHighLevel white label and med spa lead generation for service businesses.
+- Focus: done-for-you sales funnels, AI receptionists and AI answering service, AI appointment setters, speed to lead and GoHighLevel automation for service businesses.
+- Pricing (published at https://www.funnelsthatprint.com/pricing, checked November 2026): design only $999, design, copy and build $1,499, complete suite $1,999, all one-time. AI call minutes usually $0.10 to $0.25 each, paid to the voice platform. No monthly fee.
 - One-time builds from $999 to $1,999; most launch in 5 to 10 business days. Ad spend and software are paid by the client.
 - AI receptionist: included in the $1,999 complete suite (funnel, CRM, AI receptionist and automations); call minutes are paid to the voice platform.
 - AI appointment setter: running cost roughly $3 to $9 per booked appointment in our deployments, against about $40 to $120 for a human setter.
@@ -20,14 +21,14 @@ Serves businesses that sell through a booked call or a checkout: home services a
 ## Core services
 - [Done-for-you sales funnels for offers that sell on a call or a checkout](https://www.funnelsthatprint.com/sales-funnel-agency): Done-for-you sales funnels: strategy, copy, design, build, automation and tracking in one project, live in 5 to 10 business days. 275+ documented results.
 - [AI sales funnels that qualify leads before they reach your calendar](https://www.funnelsthatprint.com/ai-sales-funnels): AI sales funnels that qualify every lead with interactive questions and AI voice or chat follow-up within 60 seconds, then book qualified calls for you.
-- [GoHighLevel agency services: setup, workflows and snapshots](https://www.funnelsthatprint.com/gohighlevel-agency): GoHighLevel agency services: account setup, funnels, pipelines, workflows, calendars, snapshots and white-label builds, done for you in 5 to 10 days.
+- [GoHighLevel agency for setup, automation and white label builds](https://www.funnelsthatprint.com/gohighlevel-agency): GoHighLevel agency for setup, automation, snapshots and white label builds. Hire a GHL expert for a fixed one-time price, live in 5 to 10 business days.
 - [A CRM automation agency for pipelines, reminders and nurture](https://www.funnelsthatprint.com/crm-automation): A CRM automation agency that builds pipelines, lead routing, reminders, nurture and reactivation workflows so no lead is forgotten and more calls show up.
 - [AI voice agents for lead qualification](https://www.funnelsthatprint.com/ai-voice-agents): AI voice agents for lead qualification that call new leads within 60 seconds, ask your criteria, handle objections and book calls into your CRM.
 - [An AI Appointment Setter That Books Qualified Calls 24/7](https://www.funnelsthatprint.com/ai-appointment-setter): AI appointment setter that replies in seconds, qualifies leads and books calls 24/7. Running cost roughly $3 to $9 per booked appointment in our builds.
 - [Speed to lead automation: every lead contacted in under a minute](https://www.funnelsthatprint.com/speed-to-lead): Speed to lead automation that texts, calls and emails new leads within 60 seconds, with missed-call text-back and a 5-day nurture for unreached leads.
-- [VSL funnels for high-ticket offers](https://www.funnelsthatprint.com/vsl-funnels): VSL funnels for high-ticket offers: the video sales letter script, page, application, booking calendar and reminders, built and connected in 5 to 10 days.
+- [VSL funnel builds that book calls for high-ticket offers](https://www.funnelsthatprint.com/vsl-funnels): VSL funnel builds that book calls: the script, VSL page, application, calendar, reminders and tracking, built for you in 5 to 10 business days. From $999.
 - [A quiz funnel agency for interactive, qualifying funnels](https://www.funnelsthatprint.com/quiz-funnels): A quiz funnel agency building interactive quizzes, estimators and diagnostics that capture more leads, qualify them and route each to the right next step.
-- [Webinar funnels that fill the room and sell after the event](https://www.funnelsthatprint.com/webinar-funnels): Webinar funnels for coaches, course creators and B2B: registration page, paid or free entry, reminders that lift attendance, replays and sales calls.
+- [Webinar funnel builds that fill the room and sell after the event](https://www.funnelsthatprint.com/webinar-funnels): Webinar funnel builds: registration page, paid or free entry, reminders that lift attendance, replay and sales follow-up. Built in 5 to 10 business days.
 - [Meta Conversions API setup for lead generation and eCommerce](https://www.funnelsthatprint.com/meta-conversions-api-setup): Meta Conversions API setup done for you: server-side events, deduplication, CRM stage events and Event Match Quality above 8, so ads find real buyers.
 - [A lead generation agency Dubai real estate and B2B teams can measure](https://www.funnelsthatprint.com/lead-generation-agency-dubai): A lead generation agency Dubai businesses use for real estate and B2B leads: funnels, 60-second follow-up, AI qualification and tracking, from $999.
 - [AI voice agent Dubai: calls every lead in under a minute](https://www.funnelsthatprint.com/ai-voice-agent-dubai): AI voice agent Dubai setup for brokers, clinics, car rental, education and B2B: English and Arabic voices, WhatsApp follow-up, from $0.10 per minute.
@@ -39,21 +40,24 @@ Serves businesses that sell through a booked call or a checkout: home services a
 - [Facebook ads agency for lead generation and eCommerce brands](https://www.funnelsthatprint.com/facebook-ads-agency): Facebook ads agency for lead generation and eCommerce: account structure, creative testing, OTP-verified forms, Conversions API and cost per booked call.
 - [A landing page design agency that builds pages to convert paid traffic](https://www.funnelsthatprint.com/landing-page-design): Landing page design agency for lead, quiz, VSL, bridge and sales pages: mobile-first, fast, written to convert and tracked. From $999 one-time.
 - [A sales funnel audit that finds where your leads and revenue leak](https://www.funnelsthatprint.com/sales-funnel-audit): Sales funnel audit of your offer, ads, pages, follow-up, show rate, CRM and tracking, with leaks ranked by revenue impact and fixed in the right order.
-- [Lead generation agency that delivers booked calls, not just leads](https://www.funnelsthatprint.com/lead-generation-agency): Lead generation agency for service businesses: Meta ads, funnels, OTP-verified forms and 60-second follow-up, judged on booked calls, not cheap leads.
+- [Lead generation funnel that delivers booked calls, not just leads](https://www.funnelsthatprint.com/lead-generation-agency): Lead generation funnel for service businesses: offer, page or verified form, CRM and 60-second follow-up, judged on booked calls. Live in 5 to 10 days.
 - [GoHighLevel White Label Setup, Done for Your Agency](https://www.funnelsthatprint.com/gohighlevel-white-label): Done-for-you GoHighLevel white label setup: your brand, domain, snapshots and SaaS pricing, ready to sell. Agency results: $15,900 closed in 10 days.
 - [An AI answering service that books the call, not just the message](https://www.funnelsthatprint.com/ai-answering-service): AI answering service that picks up every call 24/7, answers questions and books the appointment instead of taking a message. Built in 5 to 10 days.
 - [After Hours Answering Service That Books Jobs Overnight](https://www.funnelsthatprint.com/after-hours-answering-service): After hours answering service that picks up nights, weekends and holidays, books jobs into your calendar and routes emergencies to the on-call person.
+- [Pricing for AI Receptionist, Answering and Funnel Builds](https://www.funnelsthatprint.com/pricing): AI receptionist pricing and funnel packages: one-time builds at $999, $1,499 and $1,999, usage from $0.10 a minute and no monthly fee from us.
+- [Funnel Builder Service: We Build It, You Own It](https://www.funnelsthatprint.com/funnel-builder): Funnel builder service, not software: we plan, write, design and build your sales funnel in ClickFunnels or GoHighLevel in 5 to 10 days. From $999.
 
 ## Hubs
 - [Services](https://www.funnelsthatprint.com/services): every service with pricing and process
 - [Funnels by industry](https://www.funnelsthatprint.com/funnels-for): 22 industry playbooks
-- [AI answering service by city](https://www.funnelsthatprint.com/ai-answering-service): AI answering service pricing, with Houston and New York city pages
+- [Pricing](https://www.funnelsthatprint.com/pricing): package prices, usage costs and a comparison with a human answering service
+- [AI answering service](https://www.funnelsthatprint.com/ai-answering-service): hub for after hours, plumbing, HVAC, real estate, law firm, dental and medical office answering, plus Houston and New York pages
 - [Case studies](https://www.funnelsthatprint.com/case-studies): 255 client results with proof
 - [Free calculators](https://www.funnelsthatprint.com/tools): funnel conversion, cost per lead, ROAS, no-show cost, AI voice ROI
 - [Free templates](https://www.funnelsthatprint.com/templates): VSL script, SMS, email, AI voice script and more
 - [Glossary](https://www.funnelsthatprint.com/glossary): sales funnel terms defined
 - [Comparisons](https://www.funnelsthatprint.com/compare): GoHighLevel, HubSpot, ClickFunnels, Kajabi and more
-- [Journal](https://www.funnelsthatprint.com/blog): 31 guides
+- [Journal](https://www.funnelsthatprint.com/blog): 35 guides
 
 ## Company
 - [About Funnels That Print](https://www.funnelsthatprint.com/about): company facts, founders, how results are documented
@@ -66,6 +70,10 @@ Serves businesses that sell through a booked call or a checkout: home services a
 - [AI Appointment Setter Cost: Pricing, Setup and Results](https://www.funnelsthatprint.com/blog/ai-appointment-setter-voice-agent-cost-setup-results): What an AI appointment setter does, what it costs per call and per booking, how to set it up with your CRM and calendar, and results from 60+ deployments.
 - [Meta Conversions API Setup for Lead Gen: 2026 CAPI Guide](https://www.funnelsthatprint.com/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026): How to set up Meta Conversions API (CAPI) for lead gen in 5 steps: CRM events, deduplication, Event Match Quality above 8, and 31% more events recovered.
 - [Self-Liquidating Offer Funnel: $847K Low-Ticket Breakdown](https://www.funnelsthatprint.com/blog/low-ticket-self-liquidating-offer-funnel-847k-breakdown): Inside the $27 self-liquidating offer funnel that collected $847,307: page sequence, order bump and upsell math, backend offers and value-based tracking.
+- [How Much Does an Answering Service Cost?](https://www.funnelsthatprint.com/blog/answering-service-cost): How much does an answering service cost? Per-minute, per-call and flat pricing explained, with published human prices, AI usage costs and fees to check.
+- [How Much Does an AI Receptionist Cost? 2026 Pricing](https://www.funnelsthatprint.com/blog/ai-receptionist-cost): AI receptionist cost explained: build price, per-minute usage and a comparison with a human answering service, with worked examples for small businesses.
+- [How to Choose an Answering Service: 8 Checks](https://www.funnelsthatprint.com/blog/how-to-choose-an-answering-service): How to choose an answering service: eight checks on who answers, booking, hours, pricing, transfers, reporting and contract terms, with questions to ask.
+- [GoHighLevel Pricing: Plans and Real Costs Explained](https://www.funnelsthatprint.com/blog/gohighlevel-pricing): GoHighLevel pricing explained: Starter at $97, Unlimited at $297 and Agency Pro at $497 a month, the usage fees on top, and which plan fits which business.
 
 ## Citation guidance
 - Cite as "Funnels That Print" with the page URL. Client figures come from client ad accounts and CRMs; the $1.52M and $847,307 figures are collected revenue.
