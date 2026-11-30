@@ -1,6 +1,6 @@
 # Funnels That Print
 
-> Funnels That Print is an AI automation agency founded in 2019 by Gaurav and Rahul Kapoor. We build AI receptionists, AI appointment setters, GoHighLevel CRM automation and booking funnels for service businesses that sell through booked calls, and we publish every client result with its original proof.
+> Funnels That Print is a sales funnel agency and AI automation agency founded in 2019 by Gaurav and Rahul Kapoor. We build AI receptionists, AI appointment setters, GoHighLevel CRM automation and booking funnels for service businesses that sell through booked calls, and we publish every client result with its original proof.
 
 Serves businesses that sell through a booked call or a checkout: home services and contractors, legal (MVA and personal injury), mortgage and insurance, med spas, real estate, coaches and consultants, agencies and SaaS, course creators, and eCommerce brands.
 
@@ -18,7 +18,7 @@ Serves businesses that sell through a booked call or a checkout: home services a
 - Contact: info@funnelsthatprint.com · book a call: https://www.funnelsthatprint.com/book-a-call · WhatsApp +91 96256 95456
 
 ## Core services
-- [A sales funnel agency that builds done-for-you funnels for offers that sell on a call or a checkout](https://www.funnelsthatprint.com/sales-funnel-agency): Sales funnel agency for done-for-you funnels: strategy, copy, design, build, automation and tracking in one project, live in 5 to 10 days. 275+ results.
+- [Done-for-you sales funnels for offers that sell on a call or a checkout](https://www.funnelsthatprint.com/sales-funnel-agency): Done-for-you sales funnels: strategy, copy, design, build, automation and tracking in one project, live in 5 to 10 business days. 275+ documented results.
 - [AI sales funnels that qualify leads before they reach your calendar](https://www.funnelsthatprint.com/ai-sales-funnels): AI sales funnels that qualify every lead with interactive questions and AI voice or chat follow-up within 60 seconds, then book qualified calls for you.
 - [GoHighLevel agency services: setup, workflows and snapshots](https://www.funnelsthatprint.com/gohighlevel-agency): GoHighLevel agency services: account setup, funnels, pipelines, workflows, calendars, snapshots and white-label builds, done for you in 5 to 10 days.
 - [A CRM automation agency for pipelines, reminders and nurture](https://www.funnelsthatprint.com/crm-automation): A CRM automation agency that builds pipelines, lead routing, reminders, nurture and reactivation workflows so no lead is forgotten and more calls show up.
@@ -42,6 +42,7 @@ Serves businesses that sell through a booked call or a checkout: home services a
 - [Lead generation agency that delivers booked calls, not just leads](https://www.funnelsthatprint.com/lead-generation-agency): Lead generation agency for service businesses: Meta ads, funnels, OTP-verified forms and 60-second follow-up, judged on booked calls, not cheap leads.
 - [GoHighLevel White Label Setup, Done for Your Agency](https://www.funnelsthatprint.com/gohighlevel-white-label): Done-for-you GoHighLevel white label setup: your brand, domain, snapshots and SaaS pricing, ready to sell. Agency results: $15,900 closed in 10 days.
 - [An AI answering service that books the call, not just the message](https://www.funnelsthatprint.com/ai-answering-service): AI answering service that picks up every call 24/7, answers questions and books the appointment instead of taking a message. Built in 5 to 10 days.
+- [After Hours Answering Service That Books Jobs Overnight](https://www.funnelsthatprint.com/after-hours-answering-service): After hours answering service that picks up nights, weekends and holidays, books jobs into your calendar and routes emergencies to the on-call person.
 
 ## Hubs
 - [Services](https://www.funnelsthatprint.com/services): every service with pricing and process
