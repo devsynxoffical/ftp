@@ -52,7 +52,7 @@ Serves businesses that sell through a booked call or a checkout: home services a
 - [Free templates](https://www.funnelsthatprint.com/templates): VSL script, SMS, email, AI voice script and more
 - [Glossary](https://www.funnelsthatprint.com/glossary): sales funnel terms defined
 - [Comparisons](https://www.funnelsthatprint.com/compare): GoHighLevel, HubSpot, ClickFunnels, Kajabi and more
-- [Journal](https://www.funnelsthatprint.com/blog): 30 guides
+- [Journal](https://www.funnelsthatprint.com/blog): 31 guides
 
 ## Company
 - [About Funnels That Print](https://www.funnelsthatprint.com/about): company facts, founders, how results are documented
