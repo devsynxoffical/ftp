@@ -23,7 +23,7 @@ export const SERVICE_PAGES: SeoPage[] = [
         h2: "How the services fit together",
         html: `<p>A funnel on its own only converts a click into a form fill. What turns that form fill into revenue is everything around it, which is why the services are built to connect:</p>
 <ol>
-<li><strong>Capture.</strong> A <a href="/sales-funnel-agency">done-for-you sales funnel</a>, built as a <a href="/vsl-funnels">VSL funnel</a>, a <a href="/quiz-funnels">quiz funnel</a>, a <a href="/webinar-funnels">webinar funnel</a> or a <a href="/scalelowticket">low-ticket funnel</a>, depending on how the offer sells.</li>
+<li><strong>Capture.</strong> A <a href="/funnel-builder">done-for-you sales funnel</a>, built as a <a href="/vsl-funnels">VSL funnel</a>, a <a href="/quiz-funnels">quiz funnel</a>, a <a href="/webinar-funnels">webinar funnel</a> or a <a href="/scalelowticket">low-ticket funnel</a>, depending on how the offer sells.</li>
 <li><strong>Respond.</strong> <a href="/speed-to-lead">Speed-to-lead automation</a> texts and calls every lead within 60 seconds, and an <a href="/ai-appointment-setter">AI appointment setter</a> covers nights and weekends.</li>
 <li><strong>Manage.</strong> <a href="/gohighlevel-agency">GoHighLevel setup</a> and <a href="/crm-automation">CRM automation</a> move every lead through a pipeline with reminders, nurture and reactivation.</li>
 <li><strong>Qualify.</strong> <a href="/ai-voice-agents">AI voice agents</a> and <a href="/ai-sales-funnels">AI sales funnels</a> screen leads before they reach a closer.</li>
@@ -65,80 +65,8 @@ export const SERVICE_PAGES: SeoPage[] = [
       { q: "Which platforms do you build on?", a: "Most lead generation builds run on GoHighLevel because the CRM, SMS, email, calendar and automation live in one account. Product funnels with order bumps and upsells often use ClickFunnels for checkout. We also integrate HubSpot, Shopify, Calendly and custom code when the business already depends on them." },
       { q: "Do you run the ads as well?", a: "The core services are the funnel, automation, AI and tracking. Many case studies on this site include ad management and done-with-you sessions where we work inside the client's ad account. On a strategy call we confirm whether you need ads managed or only the system the ads send traffic to." },
     ],
-    related: ["/funnels-for", "/case-studies", "/tools/funnel-conversion-calculator", "/compare/funnel-agency-vs-freelancer", "/lead-generation-agency-dubai", "/gohighlevel-expert", "/blog/how-much-does-a-sales-funnel-cost", "/pricing", "/funnel-builder", "/answering-service/medical-offices"],
+    related: ["/funnels-for", "/case-studies", "/tools/funnel-conversion-calculator", "/compare/funnel-agency-vs-freelancer", "/lead-generation-agency-dubai", "/gohighlevel-agency", "/blog/how-much-does-a-sales-funnel-cost", "/pricing", "/funnel-builder", "/answering-service/medical-offices"],
     parent: { name: "Home", path: "/" },
-    updated: "2026-11-30",
-  },
-  {
-    path: "/sales-funnel-agency",
-    kind: "service",
-    keyword: "done for you sales funnels",
-    serviceType: "Done-for-you sales funnel design and build",
-    title: "Done-For-You Sales Funnels: Built in 5 to 10 Days",
-    description: "Done-for-you sales funnels: strategy, copy, design, build, automation and tracking in one project, live in 5 to 10 business days. 275+ documented results.",
-    eyebrow: "Done-for-you funnels",
-    h1: "Done-for-you sales funnels for offers that sell on a call or a checkout",
-    intro:
-      "Funnels That Print builds <strong>done-for-you sales funnels</strong>: strategy, copy, design, build, automation and tracking delivered as one project, so you are not stitching together a copywriter, a designer and a CRM freelancer. We have documented 275+ client results since 2019, including a $1.52M high-ticket consulting funnel and an $847K low-ticket front end, and most builds go live in 5 to 10 business days.",
-    quick: {
-      q: "What is a done-for-you sales funnel?",
-      a: "A done-for-you sales funnel is one an agency plans, writes, designs, builds and connects for you: the landing page or quiz, the offer and copy, the checkout or booking calendar, follow-up emails and texts, and conversion tracking. You approve each stage and own every asset, but you do not build any of it yourself.",
-    },
-    gallery: { heading: "Funnels and campaigns from real", slugs: ["coaching-116k-revenue-on-2214-ad-spend", "roofing-686-leads-at-5-31-cpl", "agency-15900-closed-in-10-days", "shopify-store-2-3m-in-sales-at-11-6x-roas"] },
-    sections: [
-      {
-        h2: "What we build",
-        html: `<p>The funnel type follows the offer, not our preference:</p>
-<ul>
-<li><strong>High-ticket offers sold on a call</strong> get a <a href="/vsl-funnels">VSL funnel</a> or a <a href="/quiz-funnels">diagnostic quiz funnel</a> with an application and booking calendar.</li>
-<li><strong>Local services</strong> such as roofing, HVAC and solar get a short quote estimator, which converts two to three times better than a contact form on cold traffic.</li>
-<li><strong>Courses, communities and products</strong> get a <a href="/scalelowticket">low-ticket front-end funnel</a> with an order bump and one-click upsell.</li>
-<li><strong>Launches and education-heavy offers</strong> get a <a href="/webinar-funnels">webinar funnel</a> with reminders and replay follow-up.</li>
-</ul>`,
-      },
-      {
-        h2: "What makes a funnel convert",
-        html: `<p>Across our builds, four things move results more than design polish:</p>
-<ol>
-<li><strong>The offer.</strong> A clear promise for a specific buyer. A weak offer on a beautiful page still fails.</li>
-<li><strong>Micro-commitments.</strong> Asking easy questions before contact details, which is why quizzes and estimators beat long forms.</li>
-<li><strong>Speed.</strong> Contacting the lead in under a minute. Our <a href="/speed-to-lead">speed-to-lead automation</a> lifted lead-to-booking 2.4x on the same ads across 60+ deployments.</li>
-<li><strong>Feedback to the ad platform.</strong> Sending booked calls and sales back through the <a href="/meta-conversions-api-setup">Conversions API</a> so the algorithm finds buyers rather than form fillers.</li>
-</ol>`,
-      },
-      {
-        h2: "Our process",
-        html: `<p><strong>Discover</strong> the offer, buyer and current numbers. <strong>Strategize</strong> the funnel type, pages and automations. <strong>Build</strong> the pages, copy and workflows. <strong>Connect</strong> the CRM, calendar, payment and tracking. <strong>Test</strong> every path on desktop and mobile. <strong>Launch</strong> and optimize from real data. You get staging links at each stage and keep ownership of everything we build.</p>`,
-      },
-      {
-        h2: "Agency, freelancer or in-house?",
-        html: `<p>A freelancer is cheaper for a single page; an agency is better when the result depends on copy, build, automation and tracking working together. We compare the trade-offs honestly in <a href="/compare/funnel-agency-vs-freelancer">funnel agency vs freelancer</a>. If you are choosing software first, read <a href="/blog/gohighlevel-vs-clickfunnels-lead-generation-2026">GoHighLevel vs ClickFunnels</a>.</p>
-<p>We build for <a href="/funnels-for/roofing">roofing companies</a>, <a href="/funnels-for/coaches">coaches</a>, <a href="/funnels-for/mortgage">mortgage brokers</a> and a dozen other industries listed on <a href="/funnels-for">funnels by industry</a>.</p>`,
-      },
-      {
-        h2: "Pricing",
-        html: `<p>Funnel builds are one-time fees: <strong>$999</strong> for design only, <strong>$1,499</strong> for design, copy and a full build, and <strong>$1,999</strong> for the complete suite with CRM, automations, AI booking agent and tracking. Model the return first with the <a href="/tools/funnel-conversion-calculator">funnel conversion calculator</a>.</p>`,
-      },
-    ],
-    proof: {
-      items: [
-        { value: "$1.52M", label: "High-ticket consulting funnel in 19 months", href: "/milliondollarcasestudy" },
-        { value: "$847K", label: "Collected from a $27 front-end funnel", href: "/scalelowticket" },
-        { value: "$680K", label: "Coaching revenue on $15,483 ad spend", href: "/case-studies/coaching-680k-revenue-on-15k-ad-spend" },
-        { value: "686", label: "Roofing leads at $5.31 in 8 days", href: "/case-studies/roofing-686-leads-at-5-31-cpl" },
-      ],
-      more: { label: "See 275+ results", href: "/case-studies" },
-    },
-    faqs: [
-      { q: "How much does a sales funnel agency cost?", a: "Our builds are one-time fees from $999 for design only to $1,999 for the full suite with CRM, automation, AI booking and tracking. Other agencies range from a few hundred dollars for a template to $10,000 or more for custom work with retainers. Our breakdown of sales funnel cost compares the options in detail." },
-      { q: "What results can I expect from a new funnel?", a: "It depends on the offer, traffic and follow-up. Our documented results include $5 to $27 per verified lead in home services and legal, and 4x to 5x ROAS on eCommerce. Every case on the site shows its real numbers, so you can find one close to your business before committing." },
-      { q: "Do you write the copy?", a: "Yes. The $1,499 and $1,999 packages include direct-response copy for every page: headlines, body, calls to action, the VSL script or outline, emails and texts. Copy is written for your specific buyer and offer, then tested once real traffic arrives so the weakest page gets rewritten first." },
-      { q: "Which funnel builder do you use?", a: "GoHighLevel for most lead generation, because the CRM and automation live in the same account as the funnel. ClickFunnels for product checkouts with order bumps and upsells. Custom-coded pages when speed or design demands it. We recommend the platform after seeing your offer, not before." },
-      { q: "Can you fix my existing funnel instead of rebuilding it?", a: "Often, yes. We audit the pages, follow-up, booking flow and tracking, then fix the biggest leak first. Many funnels lose most of their value after the form, through slow follow-up or no reminders, so the fix is frequently automation rather than new pages." },
-      { q: "Do I own the funnel?", a: "Yes. Pages, copy, workflows, CRM data and ad accounts stay in your accounts. We build inside your software subscriptions, so if you stop working with us everything keeps running and nothing has to be migrated or rebuilt. You also receive logins and a handover video." },
-    ],
-    related: ["/funnels-for/roofing", "/funnels-for/coaches", "/funnels-for/mortgage", "/compare/funnel-agency-vs-freelancer", "/tools/funnel-conversion-calculator", "/blog/how-much-does-a-sales-funnel-cost", "/landing-page-design", "/sales-funnel-audit", "/lead-generation-agency"],
-    parent: HUB,
     updated: "2026-11-30",
   },
   {
@@ -204,17 +132,17 @@ export const SERVICE_PAGES: SeoPage[] = [
   {
     path: "/gohighlevel-agency",
     kind: "service",
-    keyword: "gohighlevel agency",
-    serviceType: "GoHighLevel setup and automation",
-    title: "GoHighLevel Agency: Setup, White Label and Experts",
-    description: "GoHighLevel agency for setup, automation, snapshots and white label builds. Hire a GHL expert for a fixed one-time price, live in 5 to 10 business days.",
-    eyebrow: "GoHighLevel agency",
-    h1: "GoHighLevel agency for setup, automation and white label builds",
+    keyword: "gohighlevel support",
+    serviceType: "GoHighLevel support, setup and automation",
+    title: "GoHighLevel Support: Setup, Fixes and Automation Help",
+    description: "GoHighLevel support from a done-for-you team: account setup, broken workflow fixes, automation, snapshots and white label, at a fixed one-time price.",
+    eyebrow: "GoHighLevel support",
+    h1: "GoHighLevel support for setup, fixes and automation",
     intro:
-      "As a <strong>GoHighLevel agency</strong>, we set up and automate HighLevel accounts for businesses and for other agencies: funnels and forms, pipelines, calendars, SMS and email workflows, AI calling and reporting. Most of the lead generation results on this site run on GoHighLevel, and a typical build is live in 5 to 10 business days.",
+      "Need <strong>GoHighLevel support</strong> that goes beyond the help desk? We set up, fix and automate HighLevel accounts for businesses and agencies: funnels and forms, pipelines, calendars, SMS and email workflows, AI calling and reporting. We are an independent GoHighLevel agency, not GoHighLevel itself, so for billing or a platform outage contact GoHighLevel directly. A typical build is live in 5 to 10 business days.",
     quick: {
-      q: "What does a GoHighLevel agency do?",
-      a: "A GoHighLevel agency sets up and automates your HighLevel account: funnels and forms, the CRM pipeline, calendars, SMS and email workflows, missed-call text-back, AI calling and reporting. For other agencies it also builds snapshots and white label setups. Our builds cost $999 to $1,999 one-time and are usually live in 5 to 10 business days.",
+      q: "What GoHighLevel support do you offer?",
+      a: "We set up new HighLevel accounts, fix broken workflows, build automations, snapshots and white label setups, and support your team after launch. We are an independent agency, not GoHighLevel, so billing and outages go to GoHighLevel's own support. Builds cost $999 to $1,999 one-time and include 14 days of QA or 30 days of support.",
     },
     gallery: { heading: "GoHighLevel systems in real", slugs: ["agency-15900-closed-in-10-days", "agency-14k-revenue-on-2824-ad-spend", "coaching-116k-revenue-on-2214-ad-spend", "roofing-686-leads-at-5-31-cpl"] },
     features: {
@@ -232,6 +160,18 @@ export const SERVICE_PAGES: SeoPage[] = [
     },
     planner: { sell: "b2b" },
     sections: [
+      {
+        h2: "Official GoHighLevel support or a GoHighLevel agency?",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th>You need help with</th><th>Contact</th></tr></thead>
+<tbody>
+<tr><td>Billing, your subscription or account access</td><td>GoHighLevel's own support team</td></tr>
+<tr><td>A platform outage or a bug in GoHighLevel itself</td><td>GoHighLevel's own support team</td></tr>
+<tr><td>Setting up funnels, pipelines, calendars and workflows</td><td>A GoHighLevel agency such as us</td></tr>
+<tr><td>Fixing workflows that misfire, double-send or stop</td><td>A GoHighLevel agency such as us</td></tr>
+<tr><td>AI follow-up, snapshots and white label setups</td><td>A GoHighLevel agency such as us</td></tr>
+</tbody></table></div>`,
+      },
       {
         h2: "What we build in GoHighLevel",
         html: `<ul>
@@ -290,7 +230,31 @@ export const SERVICE_PAGES: SeoPage[] = [
 <tr><td>Price</td><td>Usually hourly</td><td>Fixed one-time price, $999 to $1,999 with us</td></tr>
 <tr><td>Timeline</td><td>Depends on availability</td><td>Usually 5 to 10 business days</td></tr>
 </tbody></table></div>
-<p>If you already have an account and need audits, fixes or single automations, see our <a href="/gohighlevel-expert">GoHighLevel expert</a> page. It is the right place to hire a GHL expert for a defined job.</p>`,
+<p>If you already have an account and need audits, fixes or single automations, see our <a href="/gohighlevel-agency">GoHighLevel expert</a> page. It is the right place to hire a GHL expert for a defined job.</p>`,
+      },
+      {
+        h2: "Which GoHighLevel automations should you set up first?",
+        html: `<p>Start with the automations that touch revenue directly, in this order:</p>
+<ol>
+<li><strong>Speed to lead:</strong> every new lead gets a text and a call within 60 seconds. See <a href="/speed-to-lead">speed to lead</a>.</li>
+<li><strong>Missed-call text-back:</strong> anyone who calls and is not answered gets a text straight away, or an <a href="/ai-receptionist">answering service for small business</a> answers for you.</li>
+<li><strong>Booking and reminders:</strong> calendar confirmations plus reminders by SMS and email, which cut no-shows.</li>
+<li><strong>Pipeline stage automation:</strong> deals move automatically when a call is booked, attended or missed. See <a href="/crm-automation">GoHighLevel CRM</a>.</li>
+<li><strong>Nurture and reactivation:</strong> long-term follow-up for leads who are not ready, and <a href="/lead-reactivation">database reactivation</a> for old contacts.</li>
+<li><strong>AI follow-up:</strong> an <a href="/ai-appointment-setter">AI appointment setter</a> that qualifies and books by SMS or voice.</li>
+</ol>`,
+      },
+      {
+        h2: "Questions to ask before you hire a GoHighLevel expert",
+        html: `<ol>
+<li>Can you show a live account or snapshot you built, and what it produced?</li>
+<li>Will you build in my account, and who owns the work when we finish?</li>
+<li>How do you document workflows so my team can maintain them?</li>
+<li>How do you handle SMS registration (A2P 10DLC in the US) and consent?</li>
+<li>How will you test every path before real leads arrive?</li>
+<li>What is fixed price, and what counts as a change request?</li>
+</ol>
+<p>Red flags: no questions about your offer or sales process, insisting the build lives in their account, dozens of overlapping workflows with no naming system, results promised with no case studies, and no test plan or handover. Our <a href="/blog/gohighlevel-review">GoHighLevel review</a> covers where the platform is strong and where it needs working around.</p>`,
       },
     ],
     proof: {
@@ -304,17 +268,17 @@ export const SERVICE_PAGES: SeoPage[] = [
     },
     faqs: [
       { q: "Do I need my own GoHighLevel account?", a: "Yes. We build inside your account so you own every funnel, workflow and contact. If you do not have one yet, we help you choose the right plan: a single-business plan for one company, or the agency plan if you want sub-accounts and snapshots for your own clients." },
-      { q: "What is a GoHighLevel snapshot?", a: "A snapshot is a saved copy of an account's setup, including funnels, pipelines, workflows, calendars and templates, that can be loaded into another sub-account in one step. Agencies use snapshots to launch new clients in hours instead of rebuilding the same system every time." },
-      { q: "Can you migrate me from another CRM?", a: "Yes. We export contacts, tags and pipeline stages from your current CRM, rebuild forms and workflows in GoHighLevel, and test every automation before switching your ads over. Historical email and SMS conversations usually stay in the old system for reference rather than being migrated." },
       { q: "How long does a GoHighLevel setup take?", a: "A standard business setup with funnel, pipeline, calendar, speed-to-lead and reminder workflows takes 5 to 10 business days. Agency snapshots with several funnels and niche variations take longer and are scoped on a strategy call before work starts. You review everything on staging links before launch." },
       { q: "Does GoHighLevel include AI calling?", a: "GoHighLevel has native conversation AI for SMS and voice, which handles confirmations and simple questions well. For full qualification calls we connect a dedicated AI voice agent by webhook, which writes outcomes and booked slots back into the GoHighLevel pipeline and triggers the right reminders." },
       { q: "How much does a GoHighLevel agency charge?", a: "Our GoHighLevel builds are fixed one-time prices: $999 for design only, $1,499 for design, copy and the full build, and $1,999 for the complete suite with pipelines, workflows, booking, the AI voice booking agent and tracking. Your GoHighLevel subscription and usage are paid to GoHighLevel directly." },
       { q: "Can you white label GoHighLevel for my agency?", a: "Yes. We set up your branding and domain, SaaS mode plans, a snapshot that loads your funnels and workflows into each client account, and onboarding automation. Full white labeling with SaaS mode needs the $497 a month agency plan at the time of writing. Details are on our GoHighLevel white label page." },
       { q: "What is the difference between a GoHighLevel expert and a GoHighLevel agency?", a: "A GoHighLevel expert is usually one specialist hired for a defined job, such as fixing a workflow or auditing an account. A GoHighLevel agency delivers the whole system, including strategy, copy, design, the build and tracking. We offer both: fixed-price builds here and expert help for existing accounts." },
+      { q: "Do you offer GoHighLevel support after the build?", a: "Yes. Our complete suite includes 30 days of support after launch, covering fixes, small workflow changes and questions from your team. After that, ongoing support, new automations or marketing work for your GoHighLevel account are scoped on a strategy call, so you pay for what you need rather than a fixed retainer you may not use." },
+      { q: "Is this the official GoHighLevel support team?", a: "No. We are an independent agency that builds and fixes GoHighLevel accounts. For billing, account access or a platform outage, contact GoHighLevel's own support team. For help designing, fixing or automating what is inside your account, such as funnels, workflows, calendars and AI follow-up, we are the right call." },
     ],
-    related: ["/crm-automation", "/funnels-for/hvac", "/funnels-for/real-estate", "/funnels-for/med-spas", "/compare/gohighlevel-vs-hubspot", "/glossary/gohighlevel-snapshot", "/tools/cost-per-lead-calculator", "/gohighlevel-expert", "/funnels-for/marketing-agencies", "/ai-chat-agent", "/gohighlevel-white-label", "/glossary/gohighlevel", "/pricing", "/blog/gohighlevel-pricing", "/funnel-builder"],
+    related: ["/crm-automation", "/funnels-for/hvac", "/funnels-for/real-estate", "/funnels-for/med-spas", "/compare/gohighlevel-vs-hubspot", "/glossary/gohighlevel-snapshot", "/tools/cost-per-lead-calculator", "/funnels-for/marketing-agencies", "/ai-chat-agent", "/gohighlevel-white-label", "/glossary/gohighlevel", "/pricing", "/blog/gohighlevel-pricing", "/funnel-builder"],
     parent: HUB,
-    updated: "2026-11-30",
+    updated: "2026-12-01",
   },
   {
     path: "/crm-automation",
@@ -433,7 +397,7 @@ export const SERVICE_PAGES: SeoPage[] = [
       { q: "Is GoHighLevel a good CRM?", a: "For businesses that book appointments, yes. The CRM, calendar, SMS, email, forms and workflows share one account, so a form submission can trigger a text, a call, a booking and a pipeline move without connecting separate tools. Teams that need deep reporting for a large B2B sales department may prefer HubSpot." },
       { q: "How long does a GoHighLevel CRM setup take?", a: "Most setups are live in 5 to 10 business days. That covers the pipeline stages, lead routing, calendars, reminder and nurture workflows, the phone and email connection, and testing with real numbers before any lead goes through it. If you are moving contacts from another CRM, we confirm the timing before we start." },
     ],
-    related: ["/gohighlevel-agency", "/speed-to-lead", "/funnels-for/med-spas", "/funnels-for/dentists", "/funnels-for/insurance", "/compare/gohighlevel-vs-hubspot", "/tools/no-show-cost-calculator", "/gohighlevel-expert", "/blog/lead-nurturing-strategies", "/lead-reactivation", "/blog/gohighlevel-pricing", "/pricing"],
+    related: ["/gohighlevel-agency", "/speed-to-lead", "/funnels-for/med-spas", "/funnels-for/dentists", "/funnels-for/insurance", "/compare/gohighlevel-vs-hubspot", "/tools/no-show-cost-calculator", "/blog/lead-nurturing-strategies", "/lead-reactivation", "/blog/gohighlevel-pricing", "/pricing"],
     parent: HUB,
     updated: "2026-12-01",
   },
@@ -544,7 +508,7 @@ export const SERVICE_PAGES: SeoPage[] = [
     eyebrow: "AI appointment setter",
     h1: "An AI Appointment Setter That Books Qualified Calls 24/7",
     intro:
-      "An <strong>AI appointment setter</strong> does the job of a setter around the clock: it contacts every new lead by call and text within seconds, checks fit, books the appointment, confirms it, reminds the prospect and rebooks anyone who misses. We build the whole booking loop, not just the first call, so more booked calls turn into attended calls.",
+      "An <strong>AI appointment setter</strong> for your business does the job of a human setter around the clock: it contacts every new lead by call and text within seconds, checks fit, books the appointment, confirms it, reminds the prospect and rebooks anyone who misses. We build the whole booking loop, not just the first call, so more booked calls turn into attended calls.",
     quick: {
       q: "What is an AI appointment setter?",
       a: "An AI appointment setter is software that talks to your leads by SMS, WhatsApp, Instagram DM or phone, asks your qualification questions and books qualified people into your calendar, around the clock. Builds start at $999, go live in 5 to 10 days, and run at roughly $3 to $9 per booked appointment in our deployments.",
@@ -574,7 +538,7 @@ export const SERVICE_PAGES: SeoPage[] = [
 <li><strong>Persistence:</strong> leads who do not reply get a short, polite sequence over the next days instead of being forgotten.</li>
 <li><strong>Hand-off:</strong> anything the AI cannot handle goes to a person with the full conversation attached.</li>
 </ul>
-<p>Inbound phone calls are handled the same way by an <a href="/ai-receptionist">AI receptionist</a>, and both run inside your <a href="/gohighlevel-expert">GoHighLevel</a> account.</p>`,
+<p>Inbound phone calls are handled the same way by an <a href="/ai-receptionist">AI receptionist</a>, and both run inside your <a href="/gohighlevel-agency">GoHighLevel</a> account.</p>`,
       },
       {
         h2: "The full booking loop",
@@ -634,6 +598,26 @@ export const SERVICE_PAGES: SeoPage[] = [
         h2: "When an AI appointment setter is not the right fit",
         html: `<p>An AI setter multiplies a lead flow that already exists. It is not the right first step if you get only a handful of leads a month, if your offer is not yet proven, or if every sale needs a long, technical conversation before a meeting makes sense. In those cases fix the offer and the lead source first. If you run outbound instead of inbound, read <a href="/blog/ai-calling-for-lead-generation">AI calling for lead generation</a> for the consent rules before you start.</p>`,
       },
+      {
+        h2: "AI appointment setter call examples",
+        html: `<p>Two short examples of how a booking conversation runs. They are written examples of the script structure, not recordings of client calls.</p>
+<p><strong>New form lead, called within a minute</strong></p>
+<ol>
+<li><strong>Agent:</strong> "Hi, is this Dana? This is the scheduling assistant for Summit Roofing, an AI assistant. You asked about a roof inspection a minute ago. Do you have two minutes to find a time?"</li>
+<li><strong>Lead:</strong> "Sure."</li>
+<li><strong>Agent:</strong> "Is the property at 14 Oak Street, and is this for a leak or a full replacement?"</li>
+<li><strong>Lead:</strong> "A leak, same address."</li>
+<li><strong>Agent:</strong> "Thanks. I have Thursday at 10 or Friday at 2 for an inspection. Which suits you?"</li>
+<li><strong>Lead:</strong> "Friday at 2." The agent books it, texts a confirmation and logs the call.</li>
+</ol>
+<p><strong>Old lead, reached by text</strong></p>
+<ol>
+<li><strong>Agent:</strong> "Hi Sam, it is the team at Bright Smile Dental. You asked about whitening in the spring. Are you still interested?"</li>
+<li><strong>Lead:</strong> "Yes, how much is it?"</li>
+<li><strong>Agent:</strong> answers with the price wording the clinic approved, then offers two consultation times and books the one Sam picks.</li>
+</ol>
+<p>The script template we start from is our <a href="/templates/ai-voice-agent-script">AI voice agent script</a>. The calling side is covered on <a href="/ai-voice-agents">AI outbound calling</a>.</p>`,
+      },
     ],
     proof: {
       items: [
@@ -645,18 +629,18 @@ export const SERVICE_PAGES: SeoPage[] = [
       more: { label: "See coaching and webinar results", href: "/case-studies/coaching-consulting-funnels" },
     },
     faqs: [
-      { q: "Can AI really set appointments?", a: "Yes. It handles the repetitive part: replying instantly, asking qualification questions and booking a time. Your team takes the actual sales call." },
-      { q: "How much does an AI appointment setter cost?", a: "Our builds start at $999. Running costs in our deployments are roughly $3 to $9 per booked appointment." },
-      { q: "Does an AI appointment setter work for insurance agents?", a: "Yes. It can qualify by age, coverage type and state and then book a call with a licensed agent." },
-      { q: "Will leads know they are talking to AI?", a: "We recommend being transparent. The setter can introduce itself as an assistant and hand over to a person whenever the lead asks." },
-      { q: "Which channels can the AI setter use?", a: "SMS, WhatsApp, email, Instagram and Facebook DMs, website chat and phone calls." },
+      { q: "Can AI really set appointments?", a: "Yes. It handles the repetitive part of setting: replying within seconds, asking your qualification questions, offering open times and booking the one the lead picks. It also confirms, reminds and rebooks no-shows. Your team still takes the actual sales call, so the AI fills the calendar and people close." },
+      { q: "How much does an AI appointment setter cost?", a: "Our builds start at $999, and the AI appointment setter is part of the $1,999 complete suite with the CRM, booking and tracking. Running costs in our deployments are roughly $3 to $9 per booked appointment, against about $40 to $120 for a human setter, with usage billed by the platforms." },
+      { q: "Does an AI appointment setter work for insurance agents?", a: "Yes. It can qualify by age, coverage type, state and timing, then book a call with a licensed agent on the right calendar. It does not give coverage advice or quote premiums. Our AI appointment setter for insurance page covers the questions and the booking rules in more detail." },
+      { q: "Will leads know they are talking to AI?", a: "Yes. We recommend being open about it, and our setters introduce themselves as an AI assistant in the first message or the first lines of a call. In our experience, clear disclosure followed by a quick, useful conversation keeps more people engaged, and the setter hands over to a person whenever asked." },
+      { q: "Which channels can the AI setter use?", a: "SMS, WhatsApp, email, Instagram and Facebook DMs, website chat and phone calls. Most builds start with a call and a text within a minute of a new lead, then follow up by text and email. Every channel writes to the same contact record, so the conversation continues wherever the lead replies." },
       { q: "What is the difference between an AI appointment setter and a chatbot?", a: "A chatbot waits on your website and answers questions. An AI appointment setter starts the conversation with every new lead by text or call, qualifies them, books a time in your calendar and follows up until they book or opt out." },
-      { q: "How fast can an AI appointment setter be set up?", a: "Most builds are live in 5 to 10 business days, including the script, the knowledge base, the calendar and CRM connection, and test conversations before it talks to real leads." },
-      { q: "Does an AI appointment setter work with GoHighLevel?", a: "Yes. Most of our builds run inside GoHighLevel, connected to your calendar, phone numbers and ad accounts, so every conversation and booking is logged on the contact." },
+      { q: "How fast can an AI appointment setter be set up?", a: "Most builds are live in 5 to 10 business days. That includes the script, the knowledge base, the calendar and CRM connection, and test conversations before it talks to real leads. You approve the script and hear test calls before launch, and the setter starts with new leads first, then old ones." },
+      { q: "Does an AI appointment setter work with GoHighLevel?", a: "Yes. Most of our builds run inside GoHighLevel, connected to your calendar, phone numbers and ad accounts, so every conversation and booking is logged on the contact. It can also connect to other CRMs that accept bookings and notes, which we confirm on the first call before building." },
     ],
     related: ["/ai-voice-agents", "/crm-automation", "/funnels-for/med-spas", "/funnels-for/dentists", "/funnels-for/gyms", "/compare/ai-voice-agent-vs-human-setter", "/tools/no-show-cost-calculator", "/ai-sales-funnels", "/blog/ai-calling-for-lead-generation", "/ai-appointment-setter/real-estate", "/ai-appointment-setter/insurance", "/ai-voice-agent-dubai", "/ai-agents", "/ai-chat-agent"],
     parent: HUB,
-    updated: "2026-11-29",
+    updated: "2026-12-01",
   },
   {
     path: "/speed-to-lead",
@@ -933,7 +917,7 @@ export const SERVICE_PAGES: SeoPage[] = [
       { q: "How do I track where people drop off?", a: "We fire an event at each step, so you can see the exact question where visitors abandon. The weakest step gets rewritten or removed first, and the final submission is sent to the ad platform as the conversion event. Qualified completions can be sent as a separate event so ads optimize for fit, not volume." },
       { q: "How much does a quiz funnel cost?", a: "Quiz funnels are built inside our standard packages: $1,499 for design, copy and a full build, or $1,999 with CRM automation, an AI booking agent and Conversions API tracking. Ad spend and software subscriptions are paid directly by you. Most quizzes launch within 5 to 10 business days." },
     ],
-    related: ["/vsl-funnels", "/sales-funnel-agency", "/funnels-for/roofing", "/funnels-for/mortgage", "/funnels-for/personal-injury-lawyers", "/blog/high-ticket-vsl-vs-interactive-quiz-funnel-2026", "/tools/cost-per-lead-calculator", "/blog/quiz-funnel-examples", "/landing-page-design", "/funnel-builder", "/pricing"],
+    related: ["/vsl-funnels", "/funnel-builder", "/funnels-for/roofing", "/funnels-for/mortgage", "/funnels-for/personal-injury-lawyers", "/blog/high-ticket-vsl-vs-interactive-quiz-funnel-2026", "/tools/cost-per-lead-calculator", "/blog/quiz-funnel-examples", "/landing-page-design", "/pricing"],
     parent: HUB,
     updated: U,
   },

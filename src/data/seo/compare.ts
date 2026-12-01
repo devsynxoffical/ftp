@@ -398,7 +398,7 @@ export const COMPARE_PAGES: SeoPage[] = [
 <li><strong>You need the full system and have no marketing team:</strong> agency.</li>
 <li><strong>You are unsure:</strong> audit the current funnel first and fix the biggest leak.</li>
 </ul>
-<p>Whoever you hire, ask for case studies with real numbers in your industry, confirm you will own every page and account, and agree on what success means (cost per booked call or cost per sale, not page count). See our <a href="/sales-funnel-agency">sales funnel agency service</a>, model the return with the <a href="/tools/funnel-conversion-calculator">funnel conversion calculator</a>, and read <a href="/blog/how-much-does-a-sales-funnel-cost">how much a sales funnel costs</a>.</p>`,
+<p>Whoever you hire, ask for case studies with real numbers in your industry, confirm you will own every page and account, and agree on what success means (cost per booked call or cost per sale, not page count). See our <a href="/">sales funnel agency service</a>, model the return with the <a href="/tools/funnel-conversion-calculator">funnel conversion calculator</a>, and read <a href="/blog/how-much-does-a-sales-funnel-cost">how much a sales funnel costs</a>.</p>`,
       },
     ],
     proof: {
@@ -416,7 +416,7 @@ export const COMPARE_PAGES: SeoPage[] = [
       { q: "Can I start with a freelancer and switch to an agency later?", a: "Yes, and many businesses do. The main risk is ownership: make sure pages, domains, CRM data and ad accounts are in your name from day one, so switching does not mean rebuilding from scratch. An agency taking over usually begins with an audit of what already works before changing anything." },
       { q: "Is a freelancer faster than an agency?", a: "For a single page, often yes, because there is less process. For a complete funnel with copy, CRM, follow-up automation and tracking, an agency is usually faster because the work runs in parallel. Our builds go live in 5 to 10 business days, which is hard to match when you coordinate several freelancers yourself." },
     ],
-    related: ["/sales-funnel-agency", "/services", "/blog/how-much-does-a-sales-funnel-cost", "/tools/funnel-conversion-calculator", "/case-studies", "/compare", "/funnels-for/marketing-agencies", "/sales-funnel-audit"],
+    related: ["/funnel-builder", "/services", "/blog/how-much-does-a-sales-funnel-cost", "/tools/funnel-conversion-calculator", "/case-studies", "/compare", "/funnels-for/marketing-agencies", "/sales-funnel-audit"],
     parent: HUB,
     updated: "2026-11-23",
   },

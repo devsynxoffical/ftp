@@ -35,7 +35,7 @@ function plan(sell: PlannerSell, spend: string, problem: Problem): Plan {
     coaching: { href: "/vsl-funnels", label: "VSL funnels" },
     ecom: { href: "/funnels-for/ecommerce", label: "eCommerce funnels" },
     b2b: { href: "/funnels-for/saas", label: "SaaS demo funnels" },
-    other: { href: "/sales-funnel-agency", label: "Done-for-you funnels" },
+    other: { href: "/funnel-builder", label: "Funnel builder" },
   };
   if (problem === "booking")
     return {

@@ -380,7 +380,7 @@ FINAL CHECK
 <li><strong>Missing consent language.</strong> Without it you cannot legally follow up by text, which is where <a href="/speed-to-lead">speed-to-lead</a> wins most bookings.</li>
 <li><strong>Dead thank-you pages.</strong> Use it to confirm the call and show a pre-call video.</li>
 </ul>
-<p>Measure the result with the <a href="/tools/funnel-conversion-calculator">funnel conversion calculator</a>, or have our <a href="/sales-funnel-agency">sales funnel agency</a> write and build it for you.</p>`,
+<p>Measure the result with the <a href="/tools/funnel-conversion-calculator">funnel conversion calculator</a>, or have our <a href="/">sales funnel agency</a> write and build it for you.</p>`,
       },
     ],
     proof: {
@@ -398,7 +398,7 @@ FINAL CHECK
       { q: "Do I need consent language on my form?", a: "If you plan to call or text leads, yes. State that they agree to receive calls and texts, including automated or AI-assisted ones, that consent is not a condition of purchase, and how to opt out. Requirements vary by location, so confirm wording with counsel." },
       { q: "How do I test which copy works best?", a: "Change one element at a time, starting with the headline, then the offer framing, then the button. Run each version until it has at least 100 leads or a clear difference in opt-in rate. Judge by booked calls or sales, not just opt-ins, because cheap leads can hide a worse page." },
     ],
-    related: ["/templates", "/sales-funnel-agency", "/quiz-funnels", "/glossary/lead-magnet", "/tools/funnel-conversion-calculator", "/blog/sales-funnel-examples", "/compare/clickfunnels-vs-kajabi", "/landing-page-design"],
+    related: ["/templates", "/funnel-builder", "/quiz-funnels", "/glossary/lead-magnet", "/tools/funnel-conversion-calculator", "/blog/sales-funnel-examples", "/compare/clickfunnels-vs-kajabi", "/landing-page-design"],
     parent: HUB,
     updated: U,
   },

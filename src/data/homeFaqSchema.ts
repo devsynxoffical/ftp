@@ -10,6 +10,14 @@ export const HOME_FAQ_SCHEMA = {
   mainEntity: [
     {
       "@type": "Question",
+      name: "Is Funnels That Print a sales funnel builder or software?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "We are a done-for-you sales funnel builder: a team, not software. We plan, write, design and build your funnel inside ClickFunnels or GoHighLevel, connect the follow-up and tracking, and hand it over in your own account in 5 to 10 days.",
+      },
+    },
+    {
+      "@type": "Question",
       name: "What does a sales funnel agency do?",
       acceptedAnswer: {
         "@type": "Answer",

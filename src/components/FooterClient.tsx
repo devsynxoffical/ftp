@@ -256,17 +256,17 @@ export default function FooterClient({
           <span className="fdh">Services</span>
           <ul>
             {[
-              ["/sales-funnel-agency", "Done-for-you funnels"],
-              ["/gohighlevel-agency", "GoHighLevel agency"],
-              ["/ai-agents", "AI agents"],
-              ["/ai-voice-agents", "AI voice agents"],
-              ["/ai-receptionist", "AI receptionist"],
+              ["/funnel-builder", "Funnel builder"],
+              ["/gohighlevel-agency", "GoHighLevel support"],
+              ["/ai-agents", "AI sales tools"],
+              ["/ai-voice-agents", "AI outbound calling"],
+              ["/ai-receptionist", "Answering service"],
               ["/facebook-ads-agency", "Facebook ads"],
               ["/ai-appointment-setter", "AI appointment setter"],
               ["/speed-to-lead", "Speed to lead"],
               ["/vsl-funnels", "VSL funnels"],
               ["/meta-conversions-api-setup", "Meta CAPI setup"],
-              ["/gohighlevel-expert", "GoHighLevel expert"],
+              ["/gohighlevel-white-label", "White label software"],
               ["/lead-generation-agency-dubai", "Lead generation in Dubai"],
               ["/services", "All services"],
             ].map(([href, label]) => (

@@ -28,7 +28,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
 <li><a href="/glossary/lead-magnet"><strong>Lead magnet</strong></a>: the free resource, quiz result or estimate you trade for contact details.</li>
 <li><a href="/glossary/vsl"><strong>VSL (video sales letter)</strong></a>: a scripted video that sells the offer or the call before the prospect books.</li>
 </ul>
-<p>If you want a funnel built rather than defined, start with our <a href="/sales-funnel-agency">sales funnel agency</a> page or the <a href="/blog/sales-funnel-stages">guide to sales funnel stages</a>.</p>`,
+<p>If you want a funnel built rather than defined, start with our <a href="/">sales funnel agency</a> page or the <a href="/blog/sales-funnel-stages">guide to sales funnel stages</a>.</p>`,
       },
       {
         h2: "Offers and order value",
@@ -84,7 +84,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
       { q: "Which terms matter most for selling products online?", a: "For product and course funnels, focus on tripwire offer, order bump, upsell and downsell, and self-liquidating offer. Together they describe how a low-priced front end raises average order value enough to pay for its own ads, which is how our $847K funnel recovered 112% of ad spend on day zero." },
       { q: "Do I need to know all these terms to work with you?", a: "No. We explain everything on a strategy call and in the build plan. The glossary is here so you can check our reasoning, compare agencies on equal terms and read your own dashboard with confidence. Knowing what a good show rate or cost per lead looks like helps you spot problems early." },
     ],
-    related: ["/sales-funnel-agency", "/services", "/case-studies", "/tools", "/templates", "/blog/sales-funnel-stages"],
+    related: ["/funnel-builder", "/services", "/case-studies", "/tools", "/templates", "/blog/sales-funnel-stages"],
     parent: HOME,
     updated: U,
   },
@@ -147,7 +147,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
 <li><strong>Tracking only the lead.</strong> If Meta only sees form fills, it optimizes for form fillers. Send booked calls and sales back too.</li>
 <li><strong>Copying a funnel type that does not fit.</strong> A webinar suits a complex offer; a quiz suits a local service. Match the format to the buyer.</li>
 </ul>
-<p>Our <a href="/sales-funnel-agency">sales funnel agency</a> builds the full system, from page to pipeline, in 5 to 10 business days.</p>`,
+<p>Our <a href="/">sales funnel agency</a> builds the full system, from page to pipeline, in 5 to 10 business days.</p>`,
       },
       {
         h2: "Related terms",
@@ -170,7 +170,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
       { q: "How much does it cost to build a sales funnel?", a: "Our builds are one-time fees: $999 for design only, $1,499 for design, copy and full build, and $1,999 for the complete suite with CRM, automation, AI booking agent and tracking. Ad spend and software subscriptions are separate. Our guide to sales funnel cost compares other options." },
       { q: "How long until a sales funnel shows results?", a: "A built funnel goes live in 5 to 10 business days, and lead generation funnels usually show a clear cost per lead within the first week of ads. Sales results take longer for high-ticket offers because calls and decisions take time. Expect a few weeks of data before major changes." },
     ],
-    related: ["/sales-funnel-agency", "/glossary/lead-magnet", "/glossary/tripwire-offer", "/glossary/crm-pipeline", "/blog/sales-funnel-examples", "/blog/how-much-does-a-sales-funnel-cost", "/blog/sales-funnel-stages", "/sales-funnel-audit", "/landing-page-design"],
+    related: ["/funnel-builder", "/glossary/lead-magnet", "/glossary/tripwire-offer", "/glossary/crm-pipeline", "/blog/sales-funnel-examples", "/blog/how-much-does-a-sales-funnel-cost", "/blog/sales-funnel-stages", "/sales-funnel-audit", "/landing-page-design"],
     parent: G,
     updated: "2026-11-09",
   },
@@ -236,7 +236,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
 <li><strong>Underpriced into irrelevance.</strong> A $1 offer attracts buyers who will never pay $500. Price low, but high enough to qualify.</li>
 <li><strong>No follow-up after purchase.</strong> New buyers need onboarding emails and a next step, or the relationship stops at $27.</li>
 </ul>
-<p>Our <a href="/sales-funnel-agency">sales funnel agency</a> plans the full offer stack before building the checkout. The <a href="/blog/low-ticket-funnel-guide">low-ticket funnel guide</a> covers pricing in depth.</p>`,
+<p>Our <a href="/">sales funnel agency</a> plans the full offer stack before building the checkout. The <a href="/blog/low-ticket-funnel-guide">low-ticket funnel guide</a> covers pricing in depth.</p>`,
       },
       {
         h2: "Related terms",
@@ -259,7 +259,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
       { q: "What makes a good tripwire product?", a: "A good tripwire solves one narrow, urgent problem fast: a template, a short course, a swipe file, a starter kit or a single session. It should deliver a quick win so the buyer trusts you with the next purchase. Avoid anything that takes weeks before the buyer sees a result." },
       { q: "Do tripwire offers work for service businesses?", a: "Sometimes. A paid audit, a low-cost first session or a discounted inspection works as a service tripwire. It works best when the paid first step leads naturally to the full service. For many local services, a free estimate funnel with fast follow-up still converts better." },
     ],
-    related: ["/scalelowticket", "/sales-funnel-agency", "/glossary/self-liquidating-offer", "/glossary/order-bump", "/glossary/upsell-and-downsell", "/blog/low-ticket-funnel-guide", "/blog/membership-funnel"],
+    related: ["/scalelowticket", "/funnel-builder", "/glossary/self-liquidating-offer", "/glossary/order-bump", "/glossary/upsell-and-downsell", "/blog/low-ticket-funnel-guide", "/blog/membership-funnel"],
     parent: G,
     updated: "2026-11-09",
   },
@@ -309,7 +309,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
 <li><strong>No back end.</strong> Breaking even is only useful if buyers can move on to something profitable.</li>
 <li><strong>Scaling before the numbers hold.</strong> Liquidation rates usually drop as budgets rise, so scale in steps.</li>
 </ul>
-<p>We plan the offer stack and build the checkout through our <a href="/sales-funnel-agency">sales funnel agency</a>.</p>`,
+<p>We plan the offer stack and build the checkout through our <a href="/">sales funnel agency</a>.</p>`,
       },
       {
         h2: "Related terms",
@@ -332,7 +332,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
       { q: "How do I raise average order value in an SLO?", a: "Add an order bump that completes the main product, then an upsell that speeds up the result and a downsell for people who decline. Test the bump offer first, because it is seen by every buyer and usually has the largest effect on average order value." },
       { q: "When should I scale a self-liquidating offer?", a: "Scale once liquidation has held at or near 100% for at least a week on stable spend and refunds are known. Raise budgets in steps of 20 to 30% and watch day-zero revenue per buyer, since costs usually rise as the audience widens and liquidation can slip." },
     ],
-    related: ["/scalelowticket", "/sales-funnel-agency", "/glossary/tripwire-offer", "/glossary/order-bump", "/glossary/upsell-and-downsell", "/blog/low-ticket-self-liquidating-offer-funnel-847k-breakdown", "/funnels-for/course-creators", "/blog/membership-funnel"],
+    related: ["/scalelowticket", "/funnel-builder", "/glossary/tripwire-offer", "/glossary/order-bump", "/glossary/upsell-and-downsell", "/blog/low-ticket-self-liquidating-offer-funnel-847k-breakdown", "/funnels-for/course-creators", "/blog/membership-funnel"],
     parent: G,
     updated: "2026-11-10",
   },
@@ -387,7 +387,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
 <li><strong>Pricing it above the main product.</strong> High-priced add-ons belong in the upsell.</li>
 <li><strong>Weak copy.</strong> The bump box needs its own headline and a single specific benefit.</li>
 </ul>
-<p>We write and build checkouts, bumps and upsells as part of our <a href="/sales-funnel-agency">sales funnel agency</a> service. See more checkout results in <a href="/case-studies/low-ticket-funnels">low-ticket funnels</a>.</p>`,
+<p>We write and build checkouts, bumps and upsells as part of our <a href="/">sales funnel agency</a> service. See more checkout results in <a href="/case-studies/low-ticket-funnels">low-ticket funnels</a>.</p>`,
       },
       {
         h2: "Related terms",
@@ -409,7 +409,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
       { q: "Do order bumps hurt checkout conversion?", a: "A single, relevant bump rarely lowers checkout conversion in our experience, because it does not add a page or a decision before the payment button. Several bumps, a confusing layout or a bump that looks pre-ticked can hurt trust and conversion, so keep it simple and opt-in." },
       { q: "What makes a good order bump offer?", a: "The best bumps complete the main product: templates for a course, a done-for-you version of a worksheet, a fast-start video or an extra use case. Buyers should read it and think it makes their purchase work better. Avoid unrelated bonuses or generic memberships." },
     ],
-    related: ["/scalelowticket", "/sales-funnel-agency", "/glossary/tripwire-offer", "/glossary/upsell-and-downsell", "/glossary/self-liquidating-offer", "/blog/membership-funnel"],
+    related: ["/scalelowticket", "/funnel-builder", "/glossary/tripwire-offer", "/glossary/upsell-and-downsell", "/glossary/self-liquidating-offer", "/blog/membership-funnel"],
     parent: G,
     updated: U,
   },
@@ -463,7 +463,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
 <li><strong>Too many steps.</strong> More than two upsells usually frustrates buyers and raises refunds.</li>
 <li><strong>Not tracking each page.</strong> Measure take rate per offer so you know which one to fix.</li>
 </ul>
-<p>We plan and build upsell paths in our <a href="/sales-funnel-agency">sales funnel agency</a> service.</p>`,
+<p>We plan and build upsell paths in our <a href="/">sales funnel agency</a> service.</p>`,
       },
       {
         h2: "Related terms",
@@ -485,7 +485,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
       { q: "Do upsells work for service businesses?", a: "Yes, in a different form. After a booking or deposit, a service business can offer a premium package, a maintenance plan or an add-on service. The principle is the same: present the next logical step right after the customer has said yes once." },
       { q: "How many upsells should a funnel have?", a: "One or two upsells, each with an optional downsell, is enough for most low-ticket funnels. Beyond that, take rates fall and buyers feel trapped, which raises refunds and support requests. Add a new upsell only when the existing ones are tracked and performing." },
     ],
-    related: ["/scalelowticket", "/sales-funnel-agency", "/glossary/order-bump", "/glossary/tripwire-offer", "/glossary/self-liquidating-offer", "/blog/low-ticket-funnel-guide"],
+    related: ["/scalelowticket", "/funnel-builder", "/glossary/order-bump", "/glossary/tripwire-offer", "/glossary/self-liquidating-offer", "/blog/low-ticket-funnel-guide"],
     parent: G,
     updated: U,
   },
@@ -621,7 +621,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
 <li><strong>Email-only follow-up for services.</strong> Local and high-ticket leads respond far better to a call or text in the first minute.</li>
 <li><strong>Asking for too much up front.</strong> Put the contact fields last, after easy questions.</li>
 </ul>
-<p>Our <a href="/sales-funnel-agency">sales funnel agency</a> builds lead magnets, landing pages and the follow-up behind them.</p>`,
+<p>Our <a href="/">sales funnel agency</a> builds lead magnets, landing pages and the follow-up behind them.</p>`,
       },
       {
         h2: "Related terms",
@@ -643,7 +643,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
       { q: "How do I know if my lead magnet is working?", a: "Track opt-in rate on the landing page, cost per lead from ads, and, most importantly, how many leads book a call or buy within 30 days. A cheap lead magnet that never converts to sales is worse than a pricier one that brings buyers." },
       { q: "Is a quiz a lead magnet?", a: "Yes. A quiz is an interactive lead magnet: the visitor answers questions and receives a personalized result after entering contact details. Quizzes often convert better than downloads because the questions feel easy and the result feels tailored, and the answers help qualify the lead for sales." },
     ],
-    related: ["/sales-funnel-agency", "/quiz-funnels", "/glossary/sales-funnel", "/glossary/tripwire-offer", "/glossary/cost-per-lead", "/blog/how-to-reduce-cost-per-lead", "/blog/quiz-funnel-examples"],
+    related: ["/funnel-builder", "/quiz-funnels", "/glossary/sales-funnel", "/glossary/tripwire-offer", "/glossary/cost-per-lead", "/blog/how-to-reduce-cost-per-lead", "/blog/quiz-funnel-examples"],
     parent: G,
     updated: U,
   },
@@ -1215,7 +1215,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
 <li><strong>Integrations to reconnect.</strong> Phone numbers, calendars, payment and ad accounts never transfer, so list what needs connecting after import.</li>
 <li><strong>Compliance text.</strong> Consent wording, opt-out handling and quiet hours must match your client's market.</li>
 </ul>
-<p>We build custom snapshots for agencies as part of our <a href="/gohighlevel-agency">GoHighLevel agency</a> service, or you can <a href="/gohighlevel-expert">hire a GoHighLevel expert</a> to audit one you already bought.</p>`,
+<p>We build custom snapshots for agencies as part of our <a href="/gohighlevel-agency">GoHighLevel agency</a> service, or you can <a href="/gohighlevel-agency">hire a GoHighLevel expert</a> to audit one you already bought.</p>`,
       },
       {
         h2: "Example from our cases",
@@ -1303,7 +1303,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
 <li><strong>Ignoring follow-up.</strong> A slow response wastes leads you already paid for.</li>
 <li><strong>Judging on two days of data.</strong> Let campaigns exit learning before cutting them.</li>
 </ul>
-<p>Our <a href="/sales-funnel-agency">sales funnel agency</a> optimizes for cost per booked call and sale, not just CPL. More tactics are in <a href="/blog/how-to-reduce-cost-per-lead">how to reduce cost per lead</a>.</p>`,
+<p>Our <a href="/">sales funnel agency</a> optimizes for cost per booked call and sale, not just CPL. More tactics are in <a href="/blog/how-to-reduce-cost-per-lead">how to reduce cost per lead</a>.</p>`,
       },
       {
         h2: "Related terms",
@@ -1326,7 +1326,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
       { q: "Is a lower cost per lead always better?", a: "No. A lower CPL can come from looser targeting, unverified forms or incentives that attract people who never buy. Judge campaigns on cost per booked call and cost per customer. A $25 lead that books and closes often beats a $5 lead that never answers the phone." },
       { q: "How can I reduce cost per lead?", a: "Improve the offer and page first: a clearer promise, a quiz or estimator instead of a long form, and fast-loading mobile pages. Then refresh creative, send deeper conversion events through the Conversions API, and test broader audiences. Our guide on reducing cost per lead covers each step." },
     ],
-    related: ["/tools/cost-per-lead-calculator", "/sales-funnel-agency", "/glossary/lead-magnet", "/glossary/meta-pixel", "/glossary/conversions-api", "/blog/how-to-reduce-cost-per-lead", "/blog/facebook-lead-ads-vs-funnels", "/facebook-ads-agency", "/blog/facebook-ads-cost-per-lead-benchmarks"],
+    related: ["/tools/cost-per-lead-calculator", "/funnel-builder", "/glossary/lead-magnet", "/glossary/meta-pixel", "/glossary/conversions-api", "/blog/how-to-reduce-cost-per-lead", "/blog/facebook-lead-ads-vs-funnels", "/facebook-ads-agency", "/blog/facebook-ads-cost-per-lead-benchmarks"],
     parent: G,
     updated: U,
   },

@@ -16,12 +16,13 @@ const BASE_URL = "https://www.funnelsthatprint.com";
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "Sales Funnel Agency and AI Automation | Funnels That Print",
+    default: "Sales Funnel Builder and AI Automation | Funnels That Print",
     template: "%s | Funnels That Print",
   },
   description:
-    "Sales funnel agency for done-for-you funnels, AI receptionists and GoHighLevel automation. 275+ documented results, live in 5 to 10 days, from $999.",
+    "Sales funnel builder and agency for done-for-you funnels, AI receptionists and GoHighLevel automation. 275+ documented results, live in 5 to 10 days.",
   keywords: [
+    "sales funnel builder",
     "sales funnel agency",
     "marketing funnel agency",
     "sales funnel consultant",
@@ -55,9 +56,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Sales Funnel Agency and AI Automation | Funnels That Print",
+    title: "Sales Funnel Builder and AI Automation | Funnels That Print",
     description:
-      "Sales funnel agency for done-for-you funnels, AI receptionists and GoHighLevel automation. 275+ documented results, live in 5 to 10 days, from $999.",
+      "Sales funnel builder and agency for done-for-you funnels, AI receptionists and GoHighLevel automation. 275+ documented results, live in 5 to 10 days.",
     url: BASE_URL,
     siteName: "Funnels That Print",
     locale: "en_US",
@@ -73,9 +74,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sales Funnel Agency and AI Automation | Funnels That Print",
+    title: "Sales Funnel Builder and AI Automation | Funnels That Print",
     description:
-      "Sales funnel agency for done-for-you funnels, AI receptionists and GoHighLevel automation. 275+ documented results, live in 5 to 10 days, from $999.",
+      "Sales funnel builder and agency for done-for-you funnels, AI receptionists and GoHighLevel automation. 275+ documented results, live in 5 to 10 days.",
     images: ["/img/og/funnels-that-print-og.jpg"],
     creator: "@funnelsthatprint",
   },

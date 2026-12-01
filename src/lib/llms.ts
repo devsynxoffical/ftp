@@ -21,8 +21,8 @@ const KEY_GUIDES = [
 
 /** Pages whose direct answer and FAQs are printed as clean text in llms-full.txt. */
 const FULL_TEXT_PATHS = [
-  "/pricing", "/services", "/funnel-builder", "/sales-funnel-agency", "/ai-answering-service", "/after-hours-answering-service",
-  "/ai-receptionist", "/ai-appointment-setter", "/speed-to-lead", "/gohighlevel-agency", "/gohighlevel-expert", "/gohighlevel-white-label",
+  "/pricing", "/services", "/funnel-builder", "/ai-answering-service", "/after-hours-answering-service",
+  "/ai-receptionist", "/ai-appointment-setter", "/speed-to-lead", "/gohighlevel-agency", "/gohighlevel-white-label",
   "/ai-receptionist/plumbers", "/ai-receptionist/hvac", "/ai-receptionist/real-estate", "/ai-receptionist/contractors",
   "/answering-service/law-firms", "/answering-service/medical-offices", "/ai-voice-agents/dental-clinics",
   "/ai-answering-service/houston-tx", "/ai-answering-service/new-york-ny", "/vsl-funnels", "/webinar-funnels", "/quiz-funnels",

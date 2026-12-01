@@ -1,7 +1,7 @@
 /**
  * Keyword flip plan (1 Dec 2026): each supporting page links to the closest
  * target page, with that page's main keyword as the link text. Pages edited in
- * the last 7 days are added once their rest period ends.
+ * the last 7 days were added on 1 Dec at the owner's request.
  */
 export const TARGET_LINKS: Record<string, { href: string; anchor: string }> = {
   "/funnels-for": { href: "/funnel-builder", anchor: "funnel builder" },
@@ -62,9 +62,17 @@ export const TARGET_LINKS: Record<string, { href: string; anchor: string }> = {
   "/sales-funnel-audit": { href: "/funnel-builder", anchor: "funnel builder" },
   "/lead-reactivation": { href: "/ai-agents", anchor: "AI sales tools" },
   "/ai-sales-funnels": { href: "/ai-agents", anchor: "AI sales tools" },
+  "/meta-conversions-api-setup": { href: "/glossary/meta-pixel", anchor: "Meta Pixel" },
   "/ai-appointment-setter/real-estate": { href: "/ai-appointment-setter", anchor: "AI appointment setter" },
   "/ai-appointment-setter/insurance": { href: "/ai-appointment-setter", anchor: "AI appointment setter" },
   "/ai-voice-agent-dubai": { href: "/ai-voice-agents", anchor: "AI outbound calling" },
+  "/ai-answering-service/houston-tx": { href: "/ai-answering-service", anchor: "AI answering service" },
+  "/ai-answering-service/new-york-ny": { href: "/ai-answering-service", anchor: "AI answering service" },
+  "/vsl-funnels": { href: "/glossary/vsl", anchor: "what is a VSL" },
+  "/webinar-funnels": { href: "/funnel-builder", anchor: "funnel builder" },
+  "/tools/cost-per-lead-calculator": { href: "/lead-generation-agency", anchor: "lead generation funnel" },
+  "/tools": { href: "/funnel-builder", anchor: "funnel builder" },
+  "/funnels-for/med-spas": { href: "/ai-chat-agent", anchor: "AI customer service" },
   "/blog/ai-sales-funnels-voice-lead-qualification-2026": { href: "/ai-agents", anchor: "AI sales tools" },
   "/blog/high-ticket-vsl-vs-interactive-quiz-funnel-2026": { href: "/funnel-builder", anchor: "funnel builder" },
   "/blog/speed-to-lead-automation-gohighlevel-60-second-follow-up": { href: "/speed-to-lead", anchor: "speed to lead" },
@@ -89,4 +97,7 @@ export const TARGET_LINKS: Record<string, { href: string; anchor: string }> = {
   "/blog/vsl-funnel-examples": { href: "/glossary/vsl", anchor: "what is a VSL" },
   "/blog/facebook-ads-cost-per-lead-benchmarks": { href: "/lead-generation-agency", anchor: "lead generation funnel" },
   "/blog/membership-funnel": { href: "/funnel-builder", anchor: "funnel builder" },
+  "/blog/speed-to-lead-statistics": { href: "/speed-to-lead", anchor: "speed to lead" },
+  "/blog/gohighlevel-vs-clickfunnels-lead-generation-2026": { href: "/blog/gohighlevel-pricing", anchor: "GoHighLevel pricing" },
+  "/blog/best-funnel-builder-2026": { href: "/funnel-builder", anchor: "funnel builder" },
 };

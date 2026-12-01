@@ -13,13 +13,13 @@ const GROUPS: { title: string; hub: L; links: L[] }[] = [
     title: "Services",
     hub: { href: "/services", label: "All services" },
     links: [
-      { href: "/ai-receptionist", label: "AI receptionist" },
-      { href: "/gohighlevel-agency", label: "GoHighLevel agency" },
+      { href: "/ai-receptionist", label: "Answering service for small business" },
       { href: "/ai-answering-service", label: "AI answering service" },
-      { href: "/gohighlevel-expert", label: "GoHighLevel expert" },
+      { href: "/funnel-builder", label: "Funnel builder" },
+      { href: "/pricing", label: "Pricing" },
       { href: "/ai-appointment-setter", label: "AI appointment setter" },
-      { href: "/speed-to-lead", label: "Speed to lead automation" },
-      { href: "/gohighlevel-white-label", label: "GoHighLevel white label" },
+      { href: "/speed-to-lead", label: "Speed to lead" },
+      { href: "/gohighlevel-agency", label: "GoHighLevel support" },
       { href: "/scalelowticket", label: "Low ticket funnel agency" },
     ],
   },
@@ -65,26 +65,27 @@ const GROUPS: { title: string; hub: L; links: L[] }[] = [
 
 /** Every core service page, linked from the home page with its search phrase as the anchor. */
 const ALL_SERVICES: L[] = [
-  { href: "/ai-receptionist", label: "AI receptionist" },
+  { href: "/ai-receptionist", label: "Answering service for small business" },
   { href: "/ai-answering-service", label: "AI answering service" },
   { href: "/after-hours-answering-service", label: "After hours answering service" },
   { href: "/ai-receptionist/hvac", label: "HVAC answering service" },
   { href: "/ai-receptionist/plumbers", label: "Plumbing answering service" },
   { href: "/answering-service/law-firms", label: "Answering service for law firms" },
   { href: "/ai-voice-agents/dental-clinics", label: "Dental answering service" },
-  { href: "/ai-receptionist/contractors", label: "AI receptionist for contractors" },
+  { href: "/ai-receptionist/contractors", label: "Answering service for contractors" },
+  { href: "/answering-service/medical-offices", label: "Medical answering service" },
   { href: "/ai-receptionist/real-estate", label: "Real estate answering service" },
   { href: "/ai-appointment-setter", label: "AI appointment setter" },
-  { href: "/gohighlevel-expert", label: "GoHighLevel expert" },
-  { href: "/sales-funnel-agency", label: "Done-for-you sales funnels" },
-  { href: "/lead-generation-agency", label: "Lead generation agency" },
+  { href: "/funnel-builder", label: "Funnel builder" },
+  { href: "/lead-generation-agency", label: "Lead generation funnel" },
   { href: "/facebook-ads-agency", label: "Facebook ads agency" },
-  { href: "/gohighlevel-agency", label: "GoHighLevel agency" },
-  { href: "/gohighlevel-white-label", label: "GoHighLevel white label" },
-  { href: "/crm-automation", label: "CRM automation" },
-  { href: "/speed-to-lead", label: "Speed to lead automation" },
-  { href: "/ai-voice-agents", label: "AI voice agents" },
-  { href: "/ai-agents", label: "AI agents for business" },
+  { href: "/gohighlevel-agency", label: "GoHighLevel support" },
+  { href: "/gohighlevel-white-label", label: "White label software" },
+  { href: "/crm-automation", label: "GoHighLevel CRM" },
+  { href: "/speed-to-lead", label: "Speed to lead" },
+  { href: "/ai-voice-agents", label: "AI outbound calling" },
+  { href: "/ai-chat-agent", label: "AI customer service" },
+  { href: "/ai-agents", label: "AI sales tools" },
   { href: "/ai-sales-funnels", label: "AI sales funnels" },
   { href: "/lead-reactivation", label: "Database reactivation" },
   { href: "/landing-page-design", label: "Landing page design" },
@@ -128,8 +129,8 @@ export function HomeExplore() {
           <span className="hx-tag">Quick answer</span>
           <h3 id="hx-qa-h">What does Funnels That Print do?</h3>
           <p>
-            Funnels That Print is a sales funnel agency. We build done-for-you funnels, AI receptionists, AI appointment
-            setters and GoHighLevel automation for service businesses. Every call is answered 24/7, every new lead is contacted
+            Funnels That Print is a done-for-you sales funnel builder and sales funnel agency. We build funnels, AI
+            receptionists, AI appointment setters and GoHighLevel automation for service businesses. Every call is answered 24/7, every new lead is contacted
             within 60 seconds, and qualified jobs are booked straight into your calendar. Setups launch in 5 to 10 business days, from $999, with 275+ documented results since 2019.
           </p>
           <div className="hx-qa-stats">
@@ -176,7 +177,7 @@ export function HomeExplore() {
         </p>
         <p>
           If you only want the advice, start with a <Link href="/sales-funnel-audit">sales funnel audit</Link>. If you want
-          it built, see our <Link href="/sales-funnel-agency">done-for-you sales funnels</Link>, or the{" "}
+          it built, see our <Link href="/funnel-builder">funnel builder</Link> service and <Link href="/pricing">pricing</Link>, or the{" "}
           <Link href="/ai-answering-service">AI answering service</Link> and{" "}
           <Link href="/after-hours-answering-service">after hours answering service</Link> that pick up the calls a funnel
           creates.
@@ -227,7 +228,7 @@ export const HOME_SERVICE_SCHEMA = {
       "@type": "Service",
       "@id": `${BASE_URL}/#service`,
       name: "Sales funnels, AI receptionist, AI appointment setter and GoHighLevel automation",
-      serviceType: "Sales funnel agency and marketing automation",
+      serviceType: "Sales funnel builder and marketing automation",
       provider: { "@id": `${BASE_URL}/#organization` },
       areaServed: { "@type": "Place", name: "Worldwide" },
       url: `${BASE_URL}/services`,

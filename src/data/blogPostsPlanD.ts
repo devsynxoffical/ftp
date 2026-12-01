@@ -374,7 +374,7 @@ export const PLAN_POSTS_D: BlogPost[] = [
     <li><strong>Hiding the cancel button.</strong> It creates chargebacks and complaints, and in many places it breaks consumer rules. Make cancelling easy and offer a pause.</li>
     <li><strong>Tracking only purchases.</strong> Send renewals and cancellations to your reporting so you can see which ads bring members who stay.</li>
   </ul>
-  <p>If you want a membership funnel built and tracked end to end, our <a href="/sales-funnel-agency">sales funnel agency</a> builds them in 5 to 10 business days.</p>
+  <p>If you want a membership funnel built and tracked end to end, our <a href="/">sales funnel agency</a> builds them in 5 to 10 business days.</p>
 </section>
 `,
   },

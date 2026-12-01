@@ -250,7 +250,7 @@ export default function Navbar() {
             </div>
 
             <div className="mlinks">
-              <Link href="/sales-funnel-agency" onClick={closeMenu}>
+              <Link href="/funnel-builder" onClick={closeMenu}>
                 Funnel &amp; page builds
               </Link>
               <Link href="/crm-automation" onClick={closeMenu}>

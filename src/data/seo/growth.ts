@@ -239,7 +239,7 @@ export const GROWTH_PAGES: SeoPage[] = [
       { q: "Do you run the ads as well?", a: "The funnel builder service covers the funnel, the follow-up and the tracking. Ad management is a separate service for clients who want it, and many clients run their own ads or use their existing media buyer. Either way, we set up conversion tracking so the ad platform receives leads, bookings and sales." },
       { q: "Which funnel types do you build?", a: "We build VSL funnels, quiz funnels, webinar funnels, low-ticket and self-liquidating offer funnels, application funnels and lead funnels with instant quote forms. The type follows the offer. A premium offer that needs explaining suits a VSL, while a local service usually converts better with a short quiz and a fast callback." },
     ],
-    related: ["/sales-funnel-agency", "/pricing", "/vsl-funnels", "/quiz-funnels", "/webinar-funnels", "/gohighlevel-agency", "/sales-funnel-audit", "/blog/best-funnel-builder-2026"],
+    related: ["/pricing", "/vsl-funnels", "/quiz-funnels", "/webinar-funnels", "/gohighlevel-agency", "/sales-funnel-audit", "/blog/best-funnel-builder-2026"],
     parent: SERVICES,
     updated: U,
   },
@@ -327,6 +327,10 @@ export const GROWTH_PAGES: SeoPage[] = [
 </tbody></table></div>
 <p>Many practices use both: AI for scheduling and overflow, and people for anything clinical. The full comparison is on our <a href="/ai-answering-service">AI answering service</a> page.</p>`,
       },
+      {
+        h2: "Medical office answering service and physician answering service",
+        html: `<p>A <strong>medical office answering service</strong> covers the front desk of a clinic or practice. A <strong>physician answering service</strong> usually means the same, with extra focus on after-hours calls routed to the doctor on call. Our setup handles both: scheduling and practical questions are answered by the AI receptionist, and calls that match your urgency rules go straight to the on-call number. It gives no medical advice and makes no privacy or compliance claim; those requirements are agreed with your practice before anything is built.</p>`,
+      },
     ],
     proof: {
       heading: "Booking results from our client systems",
@@ -346,6 +350,6 @@ export const GROWTH_PAGES: SeoPage[] = [
     ],
     related: ["/ai-answering-service", "/after-hours-answering-service", "/ai-voice-agents/dental-clinics", "/funnels-for/med-spas", "/ai-receptionist", "/pricing", "/answering-service/law-firms"],
     parent: HUB,
-    updated: U,
+    updated: "2026-12-01",
   },
 ];

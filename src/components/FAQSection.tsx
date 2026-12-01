@@ -11,6 +11,12 @@ interface FAQItem {
 
 const FAQS_DATA: FAQItem[] = [
   {
+    q: "Is Funnels That Print a sales funnel builder or software?",
+    a: "We are a done-for-you sales funnel builder: a team, not software. We plan, write, design and build your funnel inside ClickFunnels or GoHighLevel, connect the follow-up and tracking, and hand it over in your own account in 5 to 10 days.",
+    cat: "build",
+    tags: ["Funnel builder", "Done for you"],
+  },
+  {
     q: "What does a sales funnel agency do?",
     a: "A sales funnel agency plans, writes, designs and builds the pages and follow-up that turn ad clicks into booked calls or sales. Ours also adds AI receptionists, AI appointment setters and CRM automation, so leads are answered and booked.",
     cat: "build",

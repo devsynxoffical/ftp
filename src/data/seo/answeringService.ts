@@ -106,6 +106,10 @@ export const ANSWERING_SERVICE_PAGES: SeoPage[] = [
 ${citiesList}
 </ul>`,
       },
+      {
+        h2: "Call answering service and inbound call center services",
+        html: `<p>A <strong>call answering service</strong> picks up your business calls when your team cannot. <strong>Inbound call center services</strong> are the larger version, with teams of agents handling high call volumes for support or sales. Both are usually staffed by people and billed by the minute or the call. An AI answering service covers the same ground for routine calls: it answers every call at once, books appointments and routes the rest. The price difference is shown in the comparison above, and the full breakdown is in our <a href="/blog/answering-service-cost">answering service cost</a> guide.</p>`,
+      },
     ],
     proof: {
       heading: "Booking results from our client systems",
@@ -125,7 +129,7 @@ ${citiesList}
     ],
     related: ["/after-hours-answering-service", "/answering-service/law-firms", "/ai-receptionist", "/ai-appointment-setter", "/speed-to-lead", "/ai-answering-service/houston-tx", "/ai-answering-service/new-york-ny", "/ai-voice-agents/dental-clinics"],
     parent: { name: "Services", path: "/services" },
-    updated: "2026-11-30",
+    updated: "2026-12-01",
   },
   {
     path: "/ai-answering-service/houston-tx",
@@ -346,6 +350,10 @@ ${citiesList}
 <li><strong>Contractors and med spas:</strong> estimate and consult requests that arrive after work.</li>
 </ul>`,
       },
+      {
+        h2: "After hours call center or an AI answering service?",
+        html: `<p>An <strong>after hours call center</strong> is a team of people answering your calls overnight, usually following a script and taking messages. An AI answering service does the same job with software: every call answered at once, appointments booked into your calendar during the call, and emergencies transferred to your on-call person. A call center suits businesses that want a person on every call. AI suits routine calls, bookings and the volume spikes that leave callers on hold. Many businesses use AI first and transfer the calls that need a person.</p>`,
+      },
     ],
     proof: {
       heading: "Booking results from our client systems",
@@ -366,7 +374,7 @@ ${citiesList}
     ],
     related: ["/ai-answering-service", "/ai-receptionist", "/ai-receptionist/plumbers", "/ai-receptionist/hvac", "/answering-service/law-firms", "/speed-to-lead", "/ai-appointment-setter"],
     parent: PILLAR,
-    updated: "2026-11-30",
+    updated: "2026-12-01",
   },
   {
     path: "/answering-service/law-firms",
@@ -451,6 +459,10 @@ ${citiesList}
 </tbody></table></div>
 <p>Many firms use both: AI for first-pass intake and a person for callers who are upset or whose matter is unusual. See the full comparison on our <a href="/ai-answering-service">AI answering service</a> page.</p>`,
       },
+      {
+        h2: "Legal answering service and attorney answering service",
+        html: `<p>A <strong>legal answering service</strong> or <strong>attorney answering service</strong> is the same thing described from the firm's side: a service that answers calls for a law office, runs intake and books consultations. Ours is AI-powered, follows only the intake questions your firm approves, and never gives legal advice. Firms that want a person on every call can use a human legal answering service instead, or combine the two, with AI handling first-pass intake and after-hours calls and staff taking the rest.</p>`,
+      },
     ],
     proof: {
       heading: "Results from our legal and service campaigns",
@@ -470,6 +482,6 @@ ${citiesList}
     ],
     related: ["/ai-answering-service", "/after-hours-answering-service", "/ai-receptionist", "/ai-appointment-setter", "/speed-to-lead"],
     parent: PILLAR,
-    updated: "2026-11-30",
+    updated: "2026-12-01",
   },
 ];
