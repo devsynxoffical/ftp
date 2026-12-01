@@ -15,6 +15,7 @@ import { whatsappHref, whatsappMessage } from "@/lib/whatsapp";
 import { getCasePage } from "@/data/casePages";
 import SeoIcon from "@/components/seo/SeoIcon";
 import FunnelPlanner from "@/components/seo/FunnelPlanner";
+import { TARGET_LINKS } from "@/data/seo/targetLinks";
 
 const BASE_URL = "https://www.funnelsthatprint.com";
 const OG = "/img/og/funnels-that-print-og.jpg";
@@ -173,6 +174,7 @@ export default function SeoPageView({ path }: { path: string }) {
                 Updated <time dateTime={p.updated}>{new Date(`${p.updated}T00:00:00Z`).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" })}</time>
               </p>
               <div className="lead seo-intro" dangerouslySetInnerHTML={{ __html: p.intro }} />
+              {TARGET_LINKS[p.path] && <TargetLink path={p.path} />}
               <div className="seo-cta">
                 <Link className="btn o" href="/book-a-call">
                   Book a strategy call <i>&#8599;</i>
@@ -412,5 +414,19 @@ export default function SeoPageView({ path }: { path: string }) {
       <PageFaq faqs={p.faqs} path={p.path} eyebrow={p.eyebrow} />
       <RoboSection />
     </>
+  );
+}
+
+/** Keyword flip plan: the supporting page's link to its target page, keyword as anchor. */
+export function TargetLink({ path }: { path: string }) {
+  const t = TARGET_LINKS[path];
+  if (!t) return null;
+  const guide = t.href.startsWith("/glossary/") || t.href.startsWith("/blog/");
+  return (
+    <p className="seo-target">
+      {guide ? "Related guide: " : "Want it done for you? See our "}
+      <Link href={t.href}>{t.anchor}</Link>
+      {guide ? "." : " page."}
+    </p>
   );
 }

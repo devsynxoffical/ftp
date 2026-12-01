@@ -848,7 +848,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
       {
         h2: "Example: 31% more events recovered",
         html: `<p>On funnels where we added Conversions API alongside the Pixel, Meta recorded <strong>31% more conversion events</strong> than with the Pixel alone. Just as important, sending booked calls and closed deals lets the campaign optimize for buyers instead of form fillers, which is how lead funnels keep a low <a href="/glossary/cost-per-lead">cost per lead</a> while lead quality rises.</p>
-<p>The step-by-step setup is in our <a href="/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026">Conversions API setup guide</a>.</p>`,
+<p>The step-by-step setup is in our <a href="/meta-conversions-api-setup">Conversions API setup guide</a>.</p>`,
       },
       {
         h2: "Common mistakes",
@@ -881,7 +881,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
       { q: "Does Conversions API lower cost per lead?", a: "It can, indirectly. More complete data gives Meta more signals to optimize on, which often stabilizes performance. The bigger gain comes from sending booked calls and sales, so Meta targets people who become customers. Lead cost may stay similar while cost per booked call or sale falls." },
       { q: "Is Conversions API compliant with privacy rules?", a: "It can be, when customer data is hashed before sending, your privacy policy discloses the tracking, and consent rules for your region are respected. It does not bypass a visitor's choices; it changes where events are sent from. Review your consent setup with your legal adviser." },
     ],
-    related: ["/meta-conversions-api-setup", "/glossary/meta-pixel", "/glossary/cost-per-lead", "/glossary/crm-pipeline", "/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026", "/compare/meta-pixel-vs-conversions-api"],
+    related: ["/meta-conversions-api-setup", "/glossary/meta-pixel", "/glossary/cost-per-lead", "/glossary/crm-pipeline", "/compare/meta-pixel-vs-conversions-api"],
     parent: G,
     updated: "2026-11-12",
   },
@@ -942,6 +942,29 @@ export const GLOSSARY_PAGES: SeoPage[] = [
         h2: "Related terms",
         html: `<p>The Meta Pixel is the browser half of tracking; the <a href="/glossary/conversions-api">Conversions API</a> is the server half. Both feed the <a href="/glossary/cost-per-lead">cost per lead</a> you see in Ads Manager, and both should track every key step of your <a href="/glossary/sales-funnel">sales funnel</a>.</p>`,
       },
+      {
+        h2: "How do you install the Meta Pixel?",
+        html: `<ol>
+<li><strong>Create the Pixel</strong> in Meta Events Manager. Meta now calls it a dataset.</li>
+<li><strong>Add the base code</strong> to the head of every page of your site and funnel, or connect it through your site platform's built-in integration.</li>
+<li><strong>Add events</strong> for the actions that matter: Lead on the thank-you page or form submit, Schedule after a booking, Purchase after checkout.</li>
+<li><strong>Test</strong> with the Test Events tool in Events Manager before you spend on ads.</li>
+<li><strong>Add the Conversions API</strong> so the same events are also sent from your server or CRM, with a shared event ID to remove duplicates.</li>
+</ol>
+<p>If you want this installed and checked for you, see our <a href="/meta-conversions-api-setup">Meta Conversions API setup</a> service.</p>`,
+      },
+      {
+        h2: "Meta Pixel vs Conversions API",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th></th><th>Meta Pixel</th><th>Conversions API</th></tr></thead>
+<tbody>
+<tr><td>Where it runs</td><td>In the visitor's browser</td><td>On your server or in your CRM</td></tr>
+<tr><td>Blocked by browsers and ad blockers</td><td>Sometimes</td><td>No</td></tr>
+<tr><td>Can send events days later</td><td>No</td><td>Yes, such as a booked or closed deal</td></tr>
+<tr><td>Setup</td><td>Code on the page</td><td>A server or CRM connection</td></tr>
+</tbody></table></div>
+<p>Use both. The longer comparison is in <a href="/compare/meta-pixel-vs-conversions-api">Meta Pixel vs Conversions API</a>.</p>`,
+      },
     ],
     proof: {
       items: [
@@ -957,29 +980,31 @@ export const GLOSSARY_PAGES: SeoPage[] = [
       { q: "Why does my Meta Pixel show fewer leads than my CRM?", a: "Browsers block some events, people close the page before it loads, and attribution windows differ. A gap is normal with the Pixel alone. Adding Conversions API, with deduplication, closes much of it; we saw 31% more events recorded after adding server-side tracking." },
       { q: "Can one Meta Pixel be used on several websites?", a: "Technically yes, but separate pixels or datasets per business are cleaner for reporting and audiences. For agencies, each client should have their own Pixel inside their own ad account, so data and ownership stay with the client if the relationship ends." },
       { q: "How do I test if the Meta Pixel works?", a: "Use the Test Events tool in Meta Events Manager or the Meta Pixel Helper browser extension, then complete your funnel yourself. Check that each event fires once, on the right page, with the right parameters, and that browser and server events are deduplicated." },
+      { q: "Is the Meta Pixel free?", a: "Yes. Meta does not charge for the Pixel or for the Conversions API. You create it in Events Manager inside your Meta business account and add the code to your site. The real costs are the time to install and maintain it, or a developer or agency if you have it set up for you." },
+      { q: "Does the Meta Pixel still work after iOS privacy changes?", a: "It still works, but it sees less. Browser tracking protections, ad blockers and consent choices stop some events from reaching Meta. That is why we pair the Pixel with the Conversions API, which sends the same events from your server or CRM. On funnels where we added it, Meta recorded 31% more conversion events." },
     ],
-    related: ["/meta-conversions-api-setup", "/glossary/conversions-api", "/glossary/cost-per-lead", "/glossary/sales-funnel", "/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026", "/compare/meta-pixel-vs-conversions-api", "/facebook-ads-agency"],
+    related: ["/meta-conversions-api-setup", "/glossary/conversions-api", "/glossary/cost-per-lead", "/glossary/sales-funnel", "/compare/meta-pixel-vs-conversions-api", "/facebook-ads-agency"],
     parent: G,
-    updated: U,
+    updated: "2026-12-01",
   },
   {
     path: "/glossary/crm-pipeline",
     kind: "glossary",
-    term: "CRM pipeline",
-    keyword: "crm pipeline",
-    title: "CRM Pipeline: Definition, Stages and Examples",
-    description: "A CRM pipeline tracks every lead from new to won. Definition, stages for a booked-call funnel, conversion math between stages, and the mistakes to avoid.",
+    term: "Sales pipeline",
+    keyword: "sales pipeline",
+    title: "Sales Pipeline: Stages, Examples and How to Build One",
+    description: "A sales pipeline shows every deal by stage, from new lead to won. Stages, worked examples, pipeline math, how to build one and the mistakes to avoid.",
     eyebrow: "Glossary",
-    h1: "CRM pipeline: definition, stages and examples",
+    h1: "Sales pipeline: stages, examples and how to build one",
     intro:
-      "A <strong>CRM pipeline</strong> is the set of stages inside your customer relationship management software that every lead moves through, from new lead to won or lost. It shows where each deal stands, triggers the right automation at each step and tells you exactly where your funnel leaks.",
+      "A <strong>sales pipeline</strong> is the set of stages every deal moves through, from new lead to won or lost. Inside customer relationship management software it is often called a CRM pipeline. It shows where each deal stands, triggers the right follow-up at each step and tells you exactly where you lose sales.",
     quick: {
-      q: "What is a CRM pipeline?",
-      a: "A CRM pipeline is a visual sequence of stages, such as new lead, contacted, booked, showed, proposal, won and lost, that tracks each contact's progress toward a sale. Moving a lead between stages can trigger texts, calls, tasks and tracking events, and the count in each stage reveals your conversion rates.",
+      q: "What is a sales pipeline?",
+      a: "A sales pipeline is a sequence of stages, such as new lead, contacted, qualified, booked, showed, proposal, won and lost, that tracks each deal's progress toward a sale. The number of deals in each stage shows your conversion rates, and moving a deal between stages can trigger texts, calls and tasks in your CRM.",
     },
     sections: [
       {
-        h2: "How a CRM pipeline works",
+        h2: "What are the stages of a sales pipeline?",
         html: `<p>A typical pipeline for a booked-call funnel:</p>
 <ol>
 <li><strong>New lead</strong>: form submitted, <a href="/glossary/speed-to-lead">speed-to-lead</a> automation starts.</li>
@@ -992,16 +1017,16 @@ export const GLOSSARY_PAGES: SeoPage[] = [
 <p>Each stage change can trigger automations and send events to Meta through the Conversions API.</p>`,
       },
       {
-        h2: "Pipeline math",
+        h2: "How do you calculate sales pipeline conversion rates?",
         html: `<p><strong>Stage conversion rate = leads entering the next stage / leads in this stage x 100</strong></p>
 <p><em>Illustration:</em> 200 new leads, 150 contacted, 60 booked, 48 showed and 12 won gives contact 75%, booking 40% of contacted, show 80% and close 25%. The weakest ratio is where to work first. A <a href="/templates/funnel-kpi-dashboard">funnel KPI dashboard</a> keeps these visible weekly.</p>`,
       },
       {
-        h2: "Example from our builds",
+        h2: "Sales pipeline examples",
         html: `<p>Pipelines are how high-volume clients stay organized. An HVAC client tracked <a href="/case-studies/hvac-5628-appointments-booked">5,628 booked appointments</a> through stage-based automation, and an agency client moved <a href="/case-studies/agency-14k-revenue-on-2824-ad-spend">174 appointments to $14,040 in revenue</a> on $2,824 of spend. In both, automations fired on stage changes so no lead waited on a person to remember it.</p>`,
       },
       {
-        h2: "Common mistakes",
+        h2: "What are common sales pipeline mistakes?",
         html: `<ul>
 <li><strong>Too many stages.</strong> If reps skip stages, the data is useless. Six to eight is usually enough.</li>
 <li><strong>Stages without actions.</strong> Each stage should trigger something: a text, a task, a reminder or a tracking event.</li>
@@ -1013,6 +1038,33 @@ export const GLOSSARY_PAGES: SeoPage[] = [
       {
         h2: "Related terms",
         html: `<p>A pipeline is often packaged inside a <a href="/glossary/gohighlevel-snapshot">GoHighLevel snapshot</a>. Its first stages depend on <a href="/glossary/speed-to-lead">speed to lead</a>, and its booked and showed stages produce your <a href="/glossary/show-rate">show rate</a>.</p>`,
+      },
+      {
+        h2: "How do you build a sales pipeline?",
+        html: `<ol>
+<li><strong>Write down how you sell today,</strong> from the first enquiry to payment.</li>
+<li><strong>Turn each step into a stage</strong> with a clear entry rule, for example "booked" means a time is on the calendar.</li>
+<li><strong>Keep it to six to eight stages.</strong> More stages get skipped and the numbers stop meaning anything.</li>
+<li><strong>Attach an action to each stage:</strong> a text, a task, a reminder or a tracking event.</li>
+<li><strong>Add lost reasons</strong> so closed deals tell you why they did not buy.</li>
+<li><strong>Review weekly</strong> and work on the stage with the weakest conversion rate first.</li>
+</ol>
+<p>If you want it built for you, our <a href="/crm-automation">GoHighLevel CRM</a> setup includes the pipeline, workflows and dashboard.</p>`,
+      },
+      {
+        h2: "Sales pipeline vs sales funnel",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th></th><th>Sales pipeline</th><th>Sales funnel</th></tr></thead>
+<tbody>
+<tr><td>What it tracks</td><td>Deals and the actions your team takes on them</td><td>The buyer's path from first visit to lead to sale</td></tr>
+<tr><td>Who uses it most</td><td>Sales team and owner</td><td>Marketing team</td></tr>
+<tr><td>Main numbers</td><td>Stage conversion rate, deal value, time in stage</td><td>Visit to lead rate, cost per lead, cost per sale</td></tr>
+</tbody></table></div>
+<p>The two meet at the lead: the funnel produces it and the pipeline works it. The funnel side is explained in <a href="/glossary/sales-funnel">what is a sales funnel</a>.</p>`,
+      },
+      {
+        h2: "Sales pipeline vs CRM pipeline",
+        html: `<p>They are the same thing seen from two sides. "Sales pipeline" describes the stages a deal goes through. "<strong>CRM pipeline</strong>" is that same set of stages as it appears inside CRM software such as GoHighLevel or HubSpot, where each deal is a card you move from column to column and each move can trigger automation.</p>`,
       },
     ],
     proof: {
@@ -1029,10 +1081,12 @@ export const GLOSSARY_PAGES: SeoPage[] = [
       { q: "Which CRM is best for pipelines?", a: "For businesses that book appointments, GoHighLevel works well because forms, calendars, texts, calls and pipelines live in one account. HubSpot is strong for larger B2B teams with longer sales cycles. We compare both side by side in our GoHighLevel vs HubSpot guide." },
       { q: "Should pipeline stages trigger automation?", a: "Yes. Stage changes are the most reliable triggers in a CRM. Booking a call should start reminders, a no-show should start a rebooking sequence, and a won deal should send a purchase event to Meta and start onboarding. Automation keeps the pipeline accurate and the follow-up consistent." },
       { q: "How often should I review my pipeline?", a: "Weekly for conversion rates between stages and daily for leads stuck too long in early stages. A lead sitting in new for more than a few minutes, or in booked without a reminder, is a sign that an automation failed or a stage is not being used." },
+      { q: "What is sales pipeline management?", a: "Sales pipeline management is the weekly habit of reviewing deals by stage: moving them forward, closing out dead ones with a lost reason, and fixing the stage where conversion is weakest. It works best when stage changes trigger follow-up automatically, so no deal sits untouched because someone forgot to call." },
+      { q: "What is the difference between a sales pipeline and a sales forecast?", a: "The pipeline shows deals and the stage each one is in today. A forecast uses those numbers to predict revenue: deals in each stage multiplied by that stage's past win rate and the average deal value. A clean pipeline with honest stages is what makes a forecast worth trusting." },
     ],
     related: ["/crm-automation", "/gohighlevel-agency", "/glossary/gohighlevel-snapshot", "/glossary/speed-to-lead", "/glossary/show-rate", "/compare/gohighlevel-vs-hubspot", "/blog/sales-funnel-stages", "/lead-reactivation"],
     parent: G,
-    updated: U,
+    updated: "2026-12-01",
   },
   {
     path: "/glossary/ai-voice-agent",

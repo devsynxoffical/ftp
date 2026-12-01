@@ -227,7 +227,7 @@ export default function CaseStudiesPage() {
         id="journal"
         eyebrow="From the journal"
         title={<>How we get these <span className="it">results</span>.</>}
-        slugs={["ai-sales-funnels-voice-lead-qualification-2026", "meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026", "low-ticket-self-liquidating-offer-funnel-847k-breakdown"]}
+        slugs={["ai-sales-funnels-voice-lead-qualification-2026", "how-to-reduce-cost-per-lead", "low-ticket-self-liquidating-offer-funnel-847k-breakdown"]}
       />
       <RealClientResults />
       <VideoTestimonials />

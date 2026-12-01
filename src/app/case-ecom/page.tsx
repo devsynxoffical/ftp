@@ -223,7 +223,7 @@ export default function CaseEcomPage() {
         id="journal"
         eyebrow="From the journal"
         title={<>eCommerce funnel playbooks behind the <span className="it">ROAS</span>.</>}
-        slugs={["low-ticket-self-liquidating-offer-funnel-847k-breakdown", "meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026", "high-ticket-vsl-vs-interactive-quiz-funnel-2026"]}
+        slugs={["low-ticket-self-liquidating-offer-funnel-847k-breakdown", "facebook-ads-cost-per-lead-benchmarks", "high-ticket-vsl-vs-interactive-quiz-funnel-2026"]}
       />
     <RoboSection />
   </>

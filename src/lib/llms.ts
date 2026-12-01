@@ -12,7 +12,6 @@ const KEY_GUIDES = [
   "how-much-does-a-sales-funnel-cost",
   "speed-to-lead-statistics",
   "ai-appointment-setter-voice-agent-cost-setup-results",
-  "meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026",
   "low-ticket-self-liquidating-offer-funnel-847k-breakdown",
   "answering-service-cost",
   "ai-receptionist-cost",

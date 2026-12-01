@@ -713,7 +713,7 @@ export const PLAN_POSTS_B: BlogPost[] = [
     <li>Show-up rate and cost per attended appointment</li>
     <li>Cost per signed client or sale</li>
   </ol>
-  <p>Whichever format wins on the last two numbers wins. To make Meta optimize for those same outcomes, send booked, attended and closed events back through server-side tracking. Our <a href="/meta-conversions-api-setup">Meta Conversions API setup</a> recovered 31% more events than the pixel alone on client builds, which gives the algorithm a clearer picture of who actually becomes a customer. The step-by-step version is in our <a href="/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026">Conversions API guide for lead funnels</a>.</p>
+  <p>Whichever format wins on the last two numbers wins. To make Meta optimize for those same outcomes, send booked, attended and closed events back through server-side tracking. Our <a href="/meta-conversions-api-setup">Meta Conversions API setup</a> recovered 31% more events than the pixel alone on client builds, which gives the algorithm a clearer picture of who actually becomes a customer. The step-by-step version is in our <a href="/meta-conversions-api-setup">Conversions API guide for lead funnels</a>.</p>
   <p>If you want a landing-page funnel with qualification, OTP verification, CRM routing and tracking built for you, it is what our <a href="/sales-funnel-agency">sales funnel agency</a> does every week, live in 5 to 10 business days. <a href="/book-a-call">Book a strategy call</a> and bring your current cost per lead and cost per customer.</p>
 </section>
 `,
@@ -1038,7 +1038,7 @@ export const PLAN_POSTS_B: BlogPost[] = [
 <section id="signal">
   <h2>7. Fixes 6 and 7: Tracking, Signal and Targeting</h2>
   <p><strong>Fix 6: Fix tracking before you trust the number.</strong> If your pixel misses conversions, your reported cost per lead is too high and the ad platform is optimizing on incomplete data. Server-side tracking closes the gap: on our builds, the <a href="/meta-conversions-api-setup">Meta Conversions API</a> recovered 31% more events than the pixel alone. More events means more signal, and more signal usually means the algorithm finds converters more cheaply over the following weeks.</p>
-  <p><strong>Fix 7: Give the algorithm room and the right goal.</strong> With good signal, broader targeting often beats narrow interest stacks, because the system can find pockets of cheap converters you would never have guessed. Consolidate small ad sets so each exits learning faster, avoid editing campaigns daily, and optimize for the lead event, or better, a qualified lead or booked call event sent back from your CRM. Our <a href="/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026">Conversions API guide</a> shows how to send those downstream events.</p>
+  <p><strong>Fix 7: Give the algorithm room and the right goal.</strong> With good signal, broader targeting often beats narrow interest stacks, because the system can find pockets of cheap converters you would never have guessed. Consolidate small ad sets so each exits learning faster, avoid editing campaigns daily, and optimize for the lead event, or better, a qualified lead or booked call event sent back from your CRM. Our <a href="/meta-conversions-api-setup">Conversions API guide</a> shows how to send those downstream events.</p>
 </section>
 
 <section id="scaling">

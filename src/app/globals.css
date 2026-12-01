@@ -5140,6 +5140,9 @@ main {
 @media (prefers-reduced-motion:reduce){.sx-feat-grid li,.sx-gal-grid a,.sx-gal-img img,.fp-out.on{transition:none;animation:none}}
 
 /* Home: every service as a tag list */
+.seo-target{margin:14px 0 0;font-size:15px;line-height:1.55;color:var(--body)}
+.seo-target a{font-weight:600;color:var(--fg);text-decoration:underline;text-underline-offset:3px}
+.post-takeaways + .seo-target{margin:0 0 28px}
 .hx-consult{margin-top:clamp(44px,5vw,70px);max-width:860px}
 .hx-consult h3{margin:0 0 16px}
 .hx-consult p{margin:0 0 14px;font-size:16px;line-height:1.65;color:var(--body)}

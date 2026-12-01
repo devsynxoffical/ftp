@@ -125,7 +125,7 @@ export const BLOG_POSTS: BlogPost[] = [
     related: [
       "ai-appointment-setter-voice-agent-cost-setup-results",
       "speed-to-lead-automation-gohighlevel-60-second-follow-up",
-      "meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026",
+      "how-to-increase-funnel-conversion-rate",
     ],
     contentHtml: `
 <section id="the-vsl-fatigue-crisis">
@@ -243,7 +243,7 @@ export const BLOG_POSTS: BlogPost[] = [
     <li><code>Schedule (Call Booked on Closer's Calendar)</code>: High-value optimization event.</li>
     <li><code>Purchase / Closed-Won (CRM Contract Paid)</code>: The ultimate optimization beacon.</li>
   </ul>
-  <p>Within 14 days of feeding qualified offline events back to Meta, ad auction CPMs stabilize, and the algorithm begins delivering high-income business owners and decision-makers. We cover the full event map and setup in our <a href="/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026">Meta Conversions API setup guide for lead gen funnels</a>.</p>
+  <p>Within 14 days of feeding qualified offline events back to Meta, ad auction CPMs stabilize, and the algorithm begins delivering high-income business owners and decision-makers. We cover the full event map and setup in our <a href="/meta-conversions-api-setup">Meta Conversions API setup guide for lead gen funnels</a>.</p>
 </section>
 
 <section id="case-breakdown-1m52">
@@ -476,7 +476,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <h3>Routing logic</h3>
   <p>Branch on the qualifying answers. Qualified respondents go to the bridge video and calendar. Unqualified respondents go to a resource page or a low-ticket offer such as the <a href="/blog/low-ticket-self-liquidating-offer-funnel-847k-breakdown">self-liquidating front door</a> instead of the sales calendar. This single branch is what keeps closers' calendars full of the right people.</p>
   <h3>Speed and tracking</h3>
-  <p>Every step should load in under a second. We build the quiz as a single server-rendered page with client-side step transitions, so there is no network round trip between questions. Fire a tracked event per step so you can see exactly where drop-off happens, and capture the Meta click ID on step one so the booked-call event can be matched later, as described in the <a href="/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026">Conversions API guide</a>.</p>
+  <p>Every step should load in under a second. We build the quiz as a single server-rendered page with client-side step transitions, so there is no network round trip between questions. Fire a tracked event per step so you can see exactly where drop-off happens, and capture the Meta click ID on step one so the booked-call event can be matched later, as described in the <a href="/meta-conversions-api-setup">Conversions API guide</a>.</p>
   <p>Once the diagnostic is live, the two highest-leverage follow-ons are <a href="/blog/speed-to-lead-automation-gohighlevel-60-second-follow-up">60-second speed-to-lead automation</a> and the <a href="/blog/reduce-sales-call-no-show-rate-reminder-automation">no-show reduction sequence</a>. Together they are the difference between a funnel that generates leads and one that generates attended sales calls.</p>
 </section>
 
@@ -514,223 +514,6 @@ export const BLOG_POSTS: BlogPost[] = [
     <li><strong>Launch, then read the drop-off.</strong> After the first few hundred visitors, fix the step with the biggest loss first: a question that stalls people, a results page where nobody presses play, or a calendar with too few slots.</li>
   </ol>
   <p>Before you build, model what each improvement is worth with the <a href="/tools/funnel-conversion-calculator">sales funnel calculator</a>. A small lift in quiz completion or booking rate often matters more than a large lift in video watch time, and the calculator shows which step to prioritize for your traffic and close rate.</p>
-</section>
-`
-  },
-  {
-    slug: "meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026",
-    metaTitle: "Meta Conversions API Setup for Lead Gen: 2026 CAPI Guide",
-    metaDescription: "How to set up Meta Conversions API (CAPI) for lead gen in 5 steps: CRM events, deduplication, Event Match Quality above 8, and 31% more events recovered.",
-    keyTakeaways: [
-      "Browser pixels alone now miss roughly a third of conversions. Adding the Conversions API recovered 31% more events in our lead gen accounts.",
-      "Map CRM stages to an event ladder (Lead, QualifiedLead, Schedule, Purchase) and send them server-side with the Meta click ID plus hashed email and phone.",
-      "Deduplicate browser and server events with a shared event ID, and push Event Match Quality above 8 so Meta optimizes for booked calls instead of form fills.",
-      "Expect a learning reset of about 14 days. Cost per qualified lead dropped 37% after 21 days of offline events.",
-    ],
-    title: "Meta Conversions API for Lead Gen Funnels: The 2026 Server-Side Tracking Setup That Fixes Your Cost Per Lead",
-    headline: "How to send qualified-lead, booked-call and closed-won events from your CRM back to Meta and Google so the algorithms stop optimizing for form-fillers and start finding buyers.",
-    excerpt: "Browser pixels now miss up to a third of conversions. This step-by-step Meta CAPI guide shows lead gen businesses how to set up server-side tracking, map CRM pipeline stages to conversion events, and improve Event Match Quality so Meta optimizes for booked calls, not clicks.",
-    category: "Tracking & Attribution",
-    author: AUTHORS.rahul,
-    publishedAt: "2026-05-12",
-    updatedAt: "2026-11-11",
-    readTime: "10 min read",
-    image: "/img/blog/server-side-capi-tracking.jpg",
-    imageAlt: "Server-side Meta Conversions API tracking diagram showing CRM events flowing back to Meta Ads",
-    keywords: [
-      "conversions API for lead gen", "Meta Conversions API",
-      "Meta CAPI setup",
-      "server-side tracking for lead generation",
-      "offline conversion events Facebook ads",
-      "Event Match Quality score",
-      "CRM to Meta CAPI integration",
-      "Google Enhanced Conversions for leads",
-      "lead gen attribution",
-      "cost per qualified lead optimization",
-      "GoHighLevel Meta CAPI"
-    ],
-    metrics: [
-      { label: "Events Recovered", value: "+31%", sub: "vs browser pixel only" },
-      { label: "Event Match Quality", value: "8.9 / 10", sub: "with hashed phone + email" },
-      { label: "Cost Per Qualified Lead", value: "-37%", sub: "after 21 days of offline events" },
-      { label: "Attribution Gap Closed", value: "14 days", sub: "typical learning reset window" },
-    ],
-    toc: [
-      { id: "why-pixels-fail", title: "1. Why the Browser Pixel Alone Fails in 2026" },
-      { id: "what-is-capi", title: "2. What the Meta Conversions API Actually Does" },
-      { id: "event-map", title: "3. The Lead Gen Event Map: Lead, Qualified, Scheduled, Won" },
-      { id: "setup-steps", title: "4. How to Set Up Meta Conversions API, Step by Step" },
-      { id: "event-match-quality", title: "5. Raising Event Match Quality Above 8" },
-      { id: "google-enhanced-conversions", title: "6. Mirroring the Setup in Google Enhanced Conversions" },
-      { id: "mistakes", title: "7. The 7 Mistakes That Break CAPI Attribution" },
-      { id: "faq", title: "8. Frequently Asked Questions" },
-    ],
-    faqs: [
-      {
-        question: "How do I set up Meta Conversions API?",
-        answer: "Five steps: capture the fbc and fbp cookies with each lead in your CRM, generate a Conversions API access token and dataset ID in Events Manager, send the Lead event from both the pixel and your server with a shared event_id, trigger Schedule, Qualified and Won events from CRM stage changes, then verify in Test Events before switching optimization.",
-      },
-      {
-        question: "Do I still need the Meta Pixel if I set up the Conversions API?",
-        answer: "Yes. Run both. The browser pixel captures click IDs (fbc) and browser IDs (fbp) that the Conversions API then uses to match server events to the original ad click. Send the same event_id from both sources so Meta deduplicates them instead of double counting."
-      },
-      {
-        question: "What is a good Event Match Quality score for lead generation?",
-        answer: "Aim for 8 or higher on your optimization event. Scores below 6 usually mean you are only sending an email hash. Adding hashed phone number, first and last name, city, zip, plus fbc and fbp typically moves a lead gen account from the 5 to 6 range into the 8 to 9 range."
-      },
-      {
-        question: "How long after sending offline events does Meta improve lead quality?",
-        answer: "Most lead gen accounts see cost per qualified lead stabilize within 14 to 21 days once the optimization event is switched from Lead to a downstream event like Schedule or QualifiedLead. The ad set needs roughly 50 of the new events per week to exit the learning phase."
-      },
-      {
-        question: "Can I send CAPI events from GoHighLevel or HubSpot without a developer?",
-        answer: "Yes. Both platforms support native or workflow-based Conversions API connections. A workflow triggered on a pipeline stage change can fire the event with the contact's hashed email and phone. For custom values such as deal size, a lightweight middleware step is usually added."
-      }
-    ],
-    related: [
-      "roofing-lead-generation-funnel-cost-per-lead-playbook",
-      "speed-to-lead-automation-gohighlevel-60-second-follow-up",
-      "ai-sales-funnels-voice-lead-qualification-2026",
-    ],
-    contentHtml: `
-<section id="why-pixels-fail">
-  <h2>1. Why the Browser Pixel Alone Fails in 2026</h2>
-  <p>If your lead generation funnel still reports conversions only through the browser-side Meta Pixel, your ad account is making decisions on incomplete data. Between Safari's Intelligent Tracking Prevention, iOS App Tracking Transparency, ad blockers and consent banners, <strong>client-side pixels now miss 25% to 35% of real conversion events</strong> on cold paid traffic.</p>
-  <p>The damage is not just reporting. Meta's delivery system optimizes toward the events it can see. When a third of your booked calls are invisible, the algorithm learns from a biased sample and gradually drifts toward the cheapest, least qualified clicks. That is why so many lead gen accounts see cost per lead fall while cost per <em>qualified</em> lead climbs.</p>
-  <p>The fix is the <strong>Meta Conversions API (CAPI)</strong>: sending conversion events from your server or CRM directly to Meta, with enough customer data to match each event back to the ad click that caused it. Across the <a href="/case-leadgen">125+ lead generation funnels</a> we track, switching to server-side events is the single highest-leverage change after <a href="/blog/speed-to-lead-automation-gohighlevel-60-second-follow-up">speed-to-lead automation</a>.</p>
-</section>
-
-<div class="callout-box">
-  <div class="callout-badge">The Core Principle</div>
-  <h3>Optimize for the event closest to revenue that you can send at volume</h3>
-  <p>A "Lead" event trains Meta to find form-fillers. A "Schedule" or "QualifiedLead" event sent from your CRM trains it to find people who actually book and show up. CAPI is what makes those downstream events available to the auction.</p>
-</div>
-
-<section id="what-is-capi">
-  <h2>2. What the Meta Conversions API Actually Does</h2>
-  <p>The Conversions API is a server-to-server connection between your systems and Meta. Instead of the user's browser firing a <code>Lead</code> event, your CRM, backend or middleware sends an HTTP request to Meta's Graph API containing:</p>
-  <ul>
-    <li><strong>The event name and time</strong> (for example <code>Schedule</code> at the moment a call is booked).</li>
-    <li><strong>Customer information parameters</strong> hashed with SHA-256: email, phone, first name, last name, city, zip, country.</li>
-    <li><strong>Browser identifiers</strong> captured at form submission: <code>fbc</code> (click ID) and <code>fbp</code> (browser ID).</li>
-    <li><strong>An event_id</strong> that matches the pixel event so Meta can deduplicate.</li>
-    <li><strong>Optional custom data</strong> such as lead score, deal value or service type.</li>
-  </ul>
-  <p>Because the request comes from your server, it cannot be blocked by browser privacy controls. Because it comes from your CRM, it can fire days later when the lead qualifies, books, shows up or pays, which the pixel can never do.</p>
-</section>
-
-<section id="event-map">
-  <h2>3. The Lead Gen Event Map: Lead, Qualified, Scheduled, Won</h2>
-  <p>This is the setup behind the <a href="/case-studies/mva-personal-injury-lead-generation">MVA and personal injury</a> and <a href="/case-studies/mortgage-insurance-lead-generation">mortgage lead generation</a> case studies, where verified leads and signed cases are sent back to Meta. The full funnels are broken down in our guides to <a href="/blog/personal-injury-mva-lead-generation-exclusive-leads">personal injury lead generation</a> and <a href="/blog/mortgage-lead-generation-meta-ads-otp-verified">mortgage lead generation on Meta</a>.</p>
-  <p>For a worked example of this ladder in home services (estimator completed, inspection booked, contract signed), see the <a href="/blog/roofing-lead-generation-funnel-cost-per-lead-playbook">roofing lead generation playbook</a>.</p>
-  <p>Most lead gen accounts send one event. High-performing accounts send a ladder of events that mirror the CRM pipeline. This is the map we deploy on every <a href="/#services">funnel and automation build</a>:</p>
-  <div class="table-wrap">
-    <table class="data-table">
-      <thead>
-        <tr>
-          <th>Pipeline Stage</th>
-          <th>Meta Event</th>
-          <th>Source</th>
-          <th>Use As Optimization Event?</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Form submitted</td>
-          <td><code>Lead</code></td>
-          <td>Pixel + CAPI (deduplicated)</td>
-          <td>Only in week 1 while volume builds</td>
-        </tr>
-        <tr>
-          <td>AI agent or SDR confirms budget and timeline</td>
-          <td><code>QualifiedLead</code> (custom)</td>
-          <td>CRM workflow via CAPI</td>
-          <td>Yes, once 50+ per week</td>
-        </tr>
-        <tr class="highlight-row">
-          <td><strong>Call booked on calendar</strong></td>
-          <td><strong><code>Schedule</code></strong></td>
-          <td><strong>CRM workflow via CAPI</strong></td>
-          <td><strong>Primary target for most accounts</strong></td>
-        </tr>
-        <tr>
-          <td>Call attended</td>
-          <td><code>Contact</code> or custom <code>ShowedUp</code></td>
-          <td>CRM via CAPI</td>
-          <td>Secondary signal</td>
-        </tr>
-        <tr>
-          <td>Contract signed / payment collected</td>
-          <td><code>Purchase</code> with value</td>
-          <td>CRM or payment processor via CAPI</td>
-          <td>Yes for value-based bidding at scale</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-  <p>This exact ladder is what allowed the <a href="/milliondollarcasestudy">$1.52M high-ticket consulting funnel</a> to scale past $40K per month in ad spend without lead quality collapsing. Meta was being fed closed-won revenue, not form fills.</p>
-</section>
-
-<section id="setup-steps">
-  <h2>4. How to Set Up Meta Conversions API, Step by Step</h2>
-  <div class="step-card">
-    <div class="step-badge">Step 1</div>
-    <h3>Capture fbc, fbp and the full contact record at opt-in</h3>
-    <p>Add hidden fields to your form that read the <code>_fbc</code> and <code>_fbp</code> cookies plus the landing URL. Store them on the contact record in your CRM. Without these, server events match on email and phone only, which caps your match quality.</p>
-  </div>
-  <div class="step-card">
-    <div class="step-badge">Step 2</div>
-    <h3>Generate an access token and dataset ID in Events Manager</h3>
-    <p>In Meta Events Manager, open your pixel (now called a dataset), go to Settings, and generate a Conversions API access token. Note the dataset ID. These are the only two credentials you need.</p>
-  </div>
-  <div class="step-card">
-    <div class="step-badge">Step 3</div>
-    <h3>Fire the Lead event from both pixel and server with a shared event_id</h3>
-    <p>On form submit, generate a unique ID, pass it to the pixel's <code>fbq('track','Lead',{},{eventID})</code> call and to the server event's <code>event_id</code>. Meta keeps one and discards the duplicate.</p>
-  </div>
-  <div class="step-card">
-    <div class="step-badge">Step 4</div>
-    <h3>Trigger downstream events from pipeline stage changes</h3>
-    <p>Build a CRM workflow: when a contact moves to "Booked", send a <code>Schedule</code> event via CAPI with hashed email, phone, name, fbc, fbp and the original event time. Repeat for "Qualified" and "Won".</p>
-  </div>
-  <div class="step-card">
-    <div class="step-badge">Step 5</div>
-    <h3>Verify in Test Events, then switch the optimization event</h3>
-    <p>Use the Test Events tab to confirm each event arrives with a match quality score. Once you see 50 or more Schedule events in a 7-day window, change your campaign's conversion event from Lead to Schedule. Expect a 7 to 14 day learning reset.</p>
-  </div>
-</section>
-
-<section id="event-match-quality">
-  <h2>5. Raising Event Match Quality Above 8</h2>
-  <p>Event Match Quality (EMQ) is Meta's 1 to 10 score for how well your server events can be matched to real accounts. It is the single number that decides whether CAPI helps or just adds noise. Here is what moves it:</p>
-  <ol>
-    <li><strong>Email (hashed):</strong> baseline. Alone it usually scores 5 to 6.</li>
-    <li><strong>Phone number (hashed, E.164 format):</strong> the biggest single lift for lead gen, since most Meta accounts are tied to a mobile number.</li>
-    <li><strong>fbc and fbp:</strong> the click and browser IDs that tie the event to the specific ad impression.</li>
-    <li><strong>First name, last name, city, state, zip, country (hashed):</strong> each adds a fraction of a point.</li>
-    <li><strong>Client IP address and user agent:</strong> pass through from the original submission when possible.</li>
-  </ol>
-  <p>Normalize before hashing: lowercase and trim emails, strip spaces and punctuation from phones, remove leading zeros where the country code is present. A badly formatted phone hash matches nothing.</p>
-</section>
-
-<section id="google-enhanced-conversions">
-  <h2>6. Mirroring the Setup in Google Enhanced Conversions</h2>
-  <p>The same event ladder should be sent to Google Ads through <strong>Enhanced Conversions for Leads</strong>. The mechanics are nearly identical: capture the <code>gclid</code> at opt-in, store it on the contact, then upload or send offline conversions when the lead books or closes, keyed by gclid or by hashed email and phone.</p>
-  <p>Once both platforms receive booked-call and closed-won events, you can compare true cost per booked call across channels instead of comparing cost per form fill, which is where most budget allocation mistakes come from.</p>
-</section>
-
-<section id="mistakes">
-  <h2>7. The 7 Mistakes That Break CAPI Attribution</h2>
-  <ul>
-    <li><strong>No deduplication.</strong> Pixel and server both fire Lead without a shared event_id, doubling reported leads and corrupting cost per lead.</li>
-    <li><strong>Sending events hours late.</strong> The <code>event_time</code> should be the actual time of the action. Events older than 7 days are dropped for attribution.</li>
-    <li><strong>Hashing already-hashed data</strong> or sending raw, unhashed PII, both of which fail silently.</li>
-    <li><strong>Optimizing for Schedule too early.</strong> Under 50 events a week keeps the ad set stuck in learning.</li>
-    <li><strong>Losing fbc on multi-step funnels.</strong> If the quiz lives on a different subdomain than the booking page, the cookie may not carry over. Pass the click ID in the URL.</li>
-    <li><strong>No consent handling.</strong> In regions that require it, send the <code>data_processing_options</code> flags rather than skipping the event.</li>
-    <li><strong>Forgetting the value parameter.</strong> Purchase events without a value cannot be used for value-based bidding, which is how <a href="/scalelowticket">low-ticket funnels like our $847K self-liquidating offer</a> scale profitably.</li>
-  </ul>
-  <p>If you would rather have this installed and verified for you alongside the funnel itself, our <a href="/#pricing">build packages</a> include server-side tracking as standard. <a href="/book-a-call">Book a strategy call</a> and bring your Events Manager login.</p>
 </section>
 `
   },
@@ -890,7 +673,7 @@ export const BLOG_POSTS: BlogPost[] = [
     <li><strong>Not reached after 3 attempts:</strong> stays in the automated nurture with no human time spent.</li>
     <li><strong>Reply contains a question the agent cannot answer:</strong> instant Slack or SMS alert to the owner.</li>
   </ul>
-  <p>Each stage change also fires a server-side conversion event back to Meta and Google, so your ads learn from qualified and booked leads rather than form fills. See the <a href="/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026">Meta Conversions API setup guide</a> for the event map.</p>
+  <p>Each stage change also fires a server-side conversion event back to Meta and Google, so your ads learn from qualified and booked leads rather than form fills. See the <a href="/meta-conversions-api-setup">Meta Conversions API setup guide</a> for the event map.</p>
 </section>
 
 <section id="build-in-ghl">
@@ -994,7 +777,7 @@ export const BLOG_POSTS: BlogPost[] = [
     related: [
       "membership-funnel",
       "high-ticket-vsl-vs-interactive-quiz-funnel-2026",
-      "meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026",
+      "how-to-increase-funnel-conversion-rate",
       "speed-to-lead-automation-gohighlevel-60-second-follow-up",
     ],
     contentHtml: `
@@ -1080,7 +863,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <section id="tracking">
   <h2>6. Tracking Purchases and Value Back to Meta</h2>
-  <p>A low-ticket funnel lives or dies on value-based bidding. Every purchase, including bumps and upsells, was sent server-side as a <code>Purchase</code> event with its value, so Meta optimised toward buyers with higher order values rather than the cheapest $27 sale. The setup is covered in detail in our <a href="/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026">Conversions API guide</a>. Backend program purchases were sent too, with a 7-day lag, which pushed the account toward audiences that resembled program buyers.</p>
+  <p>A low-ticket funnel lives or dies on value-based bidding. Every purchase, including bumps and upsells, was sent server-side as a <code>Purchase</code> event with its value, so Meta optimised toward buyers with higher order values rather than the cheapest $27 sale. The setup is covered in detail in our <a href="/meta-conversions-api-setup">Conversions API guide</a>. Backend program purchases were sent too, with a 7-day lag, which pushed the account toward audiences that resembled program buyers.</p>
 </section>
 
 <section id="when-to-use">
@@ -1246,7 +1029,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <section id="measure">
   <h2>7. Measuring Show Rate Properly</h2>
-  <p>Track show rate as attended calls divided by booked calls, by lead source and by closer, weekly. Also track <strong>cost per attended call</strong>, which is the number that actually ties ad spend to revenue. On the consulting funnel above, cost per booked call fell from $280 to $112, and cost per attended call fell further still once show-ups climbed. Send the attended-call event back to Meta too, using the event ladder in our <a href="/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026">Conversions API guide</a>, so the algorithm learns who actually shows up.</p>
+  <p>Track show rate as attended calls divided by booked calls, by lead source and by closer, weekly. Also track <strong>cost per attended call</strong>, which is the number that actually ties ad spend to revenue. On the consulting funnel above, cost per booked call fell from $280 to $112, and cost per attended call fell further still once show-ups climbed. Send the attended-call event back to Meta too, using the event ladder in our <a href="/meta-conversions-api-setup">Conversions API guide</a>, so the algorithm learns who actually shows up.</p>
   <p>Every sequence in this article ships as part of our <a href="/#services">CRM automation and follow-up builds</a>. If your show rate is under 75%, <a href="/book-a-call">book a strategy call</a> and we will audit the gap between booking and call for you.</p>
 </section>
 `
@@ -1365,7 +1148,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <h2>3. CRM, Pipeline and Lead Routing</h2>
   <p>This is where the platforms stop being comparable. GoHighLevel is a CRM with a funnel builder attached. Every form submission becomes a contact with a pipeline stage, an owner, tags, a conversation thread and a full activity history. Round-robin assignment, lead scoring from form answers and stage-based automation are native.</p>
   <p>ClickFunnels has contacts and basic tagging but no real pipeline. Agencies using it for lead generation almost always add HubSpot, Pipedrive or a spreadsheet, which means the funnel and the sales process live in two places and the attribution between them breaks.</p>
-  <p>For lead gen, the pipeline is also the source of truth for ad optimization. Stage changes (new lead, qualified, call booked, attended, won) are what we send back to Meta as offline events in our <a href="/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026">Conversions API setup</a>. That is one webhook from GoHighLevel and a multi-tool integration from ClickFunnels.</p>
+  <p>For lead gen, the pipeline is also the source of truth for ad optimization. Stage changes (new lead, qualified, call booked, attended, won) are what we send back to Meta as offline events in our <a href="/meta-conversions-api-setup">Conversions API setup</a>. That is one webhook from GoHighLevel and a multi-tool integration from ClickFunnels.</p>
 </section>
 
 <section id="automation">
@@ -1752,7 +1535,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "facebook-ads-cost-per-lead-benchmarks",
       "speed-to-lead-automation-gohighlevel-60-second-follow-up",
       "ai-appointment-setter-voice-agent-cost-setup-results",
-      "meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026",
+      "how-to-increase-funnel-conversion-rate",
     ],
     contentHtml: `
 <section id="why-roofing-is-hard">
@@ -1838,7 +1621,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <section id="tracking">
   <h2>7. Tracking Jobs, Not Form Fills</h2>
-  <p>If the ads optimize for form submissions, Meta and Google will find you cheap, low-intent leads. Send the events that matter back instead: estimator completed, inspection booked, inspection attended, contract signed, with the job value. That is the CRM event ladder from our <a href="/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026">Meta Conversions API guide</a>, and after about two weeks the ad platforms start delivering homeowners who look like the ones who signed.</p>
+  <p>If the ads optimize for form submissions, Meta and Google will find you cheap, low-intent leads. Send the events that matter back instead: estimator completed, inspection booked, inspection attended, contract signed, with the job value. That is the CRM event ladder from our <a href="/meta-conversions-api-setup">Meta Conversions API guide</a>, and after about two weeks the ad platforms start delivering homeowners who look like the ones who signed.</p>
   <p>Every piece of this playbook, the estimator page, the ads, the follow-up automation and the tracking, is what we build for roofing and home services clients in 5 to 10 business days. Browse the <a href="/case-leadgen">home services results</a>, or <a href="/book-a-call">book a strategy call</a> and we will model the cost per job for your market.</p>
 </section>
 `
@@ -1991,7 +1774,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <section id="measure">
   <h2>7. Measuring Cost per Signed Case</h2>
   <p>Cost per lead is the wrong scoreboard. Track the full ladder: lead, verified lead, consultation booked, consultation attended, retainer signed. On the $388K campaign that ladder read 1,079 verified leads, 669 show-ups, 194 signed clients, at an average of $2,000 per client, which is a 19.09x return on $20,324 of spend.</p>
-  <p>Send those stages back to Meta as server-side events, as described in our <a href="/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026">Conversions API guide</a>, so the algorithm learns which claimants sign rather than which ones fill in forms. Every result in this article is on the <a href="/case-studies/mva-personal-injury-lead-generation">MVA and personal injury case studies</a> page. If you want this built for your firm or your lead business, <a href="/book-a-call">book a strategy call</a>.</p>
+  <p>Send those stages back to Meta as server-side events, as described in our <a href="/meta-conversions-api-setup">Conversions API guide</a>, so the algorithm learns which claimants sign rather than which ones fill in forms. Every result in this article is on the <a href="/case-studies/mva-personal-injury-lead-generation">MVA and personal injury case studies</a> page. If you want this built for your firm or your lead business, <a href="/book-a-call">book a strategy call</a>.</p>
 </section>
 `
   },
@@ -2064,7 +1847,7 @@ export const BLOG_POSTS: BlogPost[] = [
     related: [
       "speed-to-lead-automation-gohighlevel-60-second-follow-up",
       "personal-injury-mva-lead-generation-exclusive-leads",
-      "meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026",
+      "how-to-increase-funnel-conversion-rate",
     ],
     contentHtml: `
 <section id="portal-problem">
@@ -2129,7 +1912,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
 <section id="measure">
   <h2>7. What to Measure</h2>
-  <p>Track the ladder, not the lead: verified lead, conversation, application, approval, funded loan and commission. Send applications and fundings back to Meta through the <a href="/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026">Conversions API</a> so the algorithm finds more borrowers who fund. The same discipline drives the results in our <a href="/blog/personal-injury-mva-lead-generation-exclusive-leads">personal injury lead generation guide</a>, where cost per signed case matters more than cost per lead.</p>
+  <p>Track the ladder, not the lead: verified lead, conversation, application, approval, funded loan and commission. Send applications and fundings back to Meta through the <a href="/meta-conversions-api-setup">Conversions API</a> so the algorithm finds more borrowers who fund. The same discipline drives the results in our <a href="/blog/personal-injury-mva-lead-generation-exclusive-leads">personal injury lead generation guide</a>, where cost per signed case matters more than cost per lead.</p>
   <p>All the campaigns above are on the <a href="/case-studies/mortgage-insurance-lead-generation">mortgage and insurance case studies</a> page. If you want this funnel built for your branch or brokerage, <a href="/book-a-call">book a strategy call</a>.</p>
 </section>
 `
