@@ -222,17 +222,17 @@ export const INDUSTRY_PAGES_2: SeoPage[] = [
   {
     path: "/funnels-for/marketing-agencies",
     kind: "industry",
-    keyword: "marketing agency lead generation",
-    serviceType: "Marketing agency lead generation",
-    title: "Marketing Agency Lead Generation That Signs Clients",
-    description: "Marketing agency lead generation with webinar, VSL and audit funnels plus AI qualification. Cases: 235 clients signed and $15,900 closed in 10 days.",
-    eyebrow: "Funnels for marketing agencies",
-    h1: "Marketing agency lead generation that fills your own sales calendar",
+    keyword: "agency software",
+    serviceType: "Agency software setup",
+    title: "Agency Software: One Stack for Leads, CRM and Follow-Up",
+    description: "Agency software set up for you: one GoHighLevel stack for your own lead funnel, CRM, booking and AI follow-up, plus white label for clients. From $999.",
+    eyebrow: "Agency software",
+    h1: "Agency software: one stack for your leads, CRM and follow-up",
     intro:
-      "Agencies are often great at lead generation for clients and inconsistent at <strong>marketing agency lead generation</strong> for themselves: referrals dry up, cold outreach gets ignored, and the founder ends up selling between delivery calls. We fix that with a dedicated acquisition funnel built on a webinar, VSL or audit offer, followed by qualification, booked calls and automated reminders. Our agency cases include 235 new clients signed and $15,900 closed in 10 days.",
+      "<strong>Agency software</strong> should do two jobs: win clients for your own agency and deliver the work for them. We set up one GoHighLevel stack for both: an acquisition funnel built on a webinar, VSL or audit offer, a CRM with qualification and booked calls, AI follow-up and, if you resell it, a white label version for your clients. Our agency cases include 235 new clients signed and $15,900 closed in 10 days.",
     quick: {
-      q: "How do marketing agencies generate leads for themselves?",
-      a: "The most predictable route is a paid acquisition funnel: an ad offering something useful to the ideal client, such as a free audit, a training or a case-study breakdown, then a short application, a qualified booked call and reminders. Referrals and outreach still help, but a funnel gives the agency a pipeline it controls.",
+      q: "What software does a marketing agency need?",
+      a: "Most agencies need four things: a funnel and landing page builder, a CRM with pipelines, calendar booking with reminders, and SMS and email automation. GoHighLevel puts all four in one account and can be resold under your brand. We set it up for your own client acquisition and for client delivery, from $999 one-time.",
     },
     features: {
       eyebrow: "What you get",
@@ -249,6 +249,19 @@ export const INDUSTRY_PAGES_2: SeoPage[] = [
     },
     planner: { sell: "b2b" },
     sections: [
+      {
+        h2: "Agency software: separate tools or one platform?",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th>Job</th><th>Separate tools</th><th>One GoHighLevel stack</th></tr></thead>
+<tbody>
+<tr><td>Landing pages and funnels</td><td>A page builder</td><td>Included</td></tr>
+<tr><td>CRM and pipelines</td><td>A separate CRM</td><td>Included</td></tr>
+<tr><td>Booking and reminders</td><td>A scheduling app</td><td>Included</td></tr>
+<tr><td>SMS and email follow-up</td><td>One or two messaging tools</td><td>Included, with usage billed separately</td></tr>
+<tr><td>Client accounts under your brand</td><td>Not usually possible</td><td>With the agency plans and <a href="/gohighlevel-white-label">white label software</a></td></tr>
+</tbody></table></div>
+<p>One account means a form submission can trigger a text, a call, a booking and a pipeline move without connecting tools. Plan prices are in our <a href="/blog/gohighlevel-pricing">GoHighLevel pricing</a> guide.</p>`,
+      },
       {
         h2: "Looking to hire a funnel team for your own business?",
         html: `<p>This page is about how marketing agencies win clients for themselves. If you are a business owner looking for a <a href="/">sales funnel agency</a> to build your own funnel, start on our home page. Builds are fixed one-time prices from $999 to $1,999, live in 5 to 10 business days, and the packages are on the <a href="/pricing">pricing</a> page. For a low-ticket or self-liquidating offer, see our <a href="/scalelowticket">SLO funnel agency</a> page. You can also <a href="/book-a-call">book a 30-minute strategy call</a> and get a plan and a fixed price within one business day.</p>`,
@@ -315,6 +328,10 @@ export const INDUSTRY_PAGES_2: SeoPage[] = [
 <tr><td>Complete suite</td><td>$1,999 one-time</td><td>Everything above plus CRM pipelines, email and SMS workflows, booking and reminders, AI voice booking agent, tracking and 30 days of support.</td></tr>
 </tbody></table></div><p>Ad spend and software are paid by you. All packages are on the <a href="/pricing">pricing</a> page, and the build process is on our <a href="/funnel-builder">funnel builder service</a> page.</p>`,
       },
+      {
+        h2: "Marketing agency lead generation with the same stack",
+        html: `<p>The same software runs <strong>marketing agency lead generation</strong> for your own agency: a webinar, VSL or audit funnel, an application with qualifying questions, AI follow-up within a minute, booked calls and reminders. That is how the agency results on this page were produced. The step-by-step setup is in the sections below, and the CRM side is on our <a href="/crm-automation">GoHighLevel CRM</a> page.</p>`,
+      },
     ],
     proof: {
       items: [
@@ -333,10 +350,11 @@ export const INDUSTRY_PAGES_2: SeoPage[] = [
       { q: "Should an agency run cold outreach or paid ads?", a: "Both can work, and they suit different stages. Cold email and LinkedIn outreach are cheap and good for testing a niche and message. Paid funnels cost more upfront but scale on demand and bring prospects who chose to engage. Many agencies validate an offer with outreach, then put ad spend behind what books calls." },
       { q: "How long until an agency funnel produces calls?", a: "Builds go live in 5 to 10 business days. After launch, expect a short testing period on creative and offer before cost per booked call settles. One agency case shows $15,900 closed within a 10-day window, but timelines vary with offer, price point, niche and budget, so we plan for testing first." },
       { q: "How much does a client acquisition funnel for an agency cost?", a: "Our builds are fixed one-time prices: $1,499 for design, copy and the full build, or $1,999 for the complete suite with CRM pipeline, follow-up, booking reminders, AI qualification and tracking. Ad spend is separate and paid to the ad platform. Most agency funnels are live in 5 to 10 business days." },
+      { q: "What is the best software for a marketing agency?", a: "The best software is the one that runs both your own client acquisition and your client delivery without gaps. For most service agencies that is an all-in-one platform such as GoHighLevel, because funnels, CRM, booking and follow-up share one account and can be resold under your brand. Large agencies with developers sometimes prefer separate specialist tools." },
     ],
     related: ["/case-studies/agency-saas-lead-generation", "/webinar-funnels", "/vsl-funnels", "/funnels-for/saas", "/funnels-for/consultants", "/funnels-for/course-creators", "/templates/vsl-script-template", "/gohighlevel-white-label", "/pricing", "/funnel-builder"],
     parent: HUB,
-    updated: "2026-11-30",
+    updated: "2026-12-01",
   },
   {
     path: "/funnels-for/course-creators",
@@ -641,7 +659,7 @@ export const INDUSTRY_PAGES_2: SeoPage[] = [
         html: `<ol>
 <li><strong>Creative testing.</strong> Try-on hauls, outfit builds, creator content, fabric close-ups and how-to-style videos, tested in weekly batches.</li>
 <li><strong>Catalog and collection campaigns.</strong> A clean product feed with accurate sizes and availability, dynamic ads for retargeting, and broad prospecting.</li>
-<li><strong>Fit-confidence pages.</strong> Landing pages for hero products and bundles with fit notes, model height and size worn, measurements and exchange messaging, built by our <a href="/sales-funnel-agency">funnel team</a>.</li>
+<li><strong>Fit-confidence pages.</strong> Landing pages for hero products and bundles with fit notes, model height and size worn, measurements and exchange messaging, built by our <a href="/funnel-builder">funnel team</a>.</li>
 <li><strong>Drop launches.</strong> Teaser and waitlist ads, early access for subscribers, then a short burst of new-arrival ads.</li>
 <li><strong>Tracking and review.</strong> <a href="/meta-conversions-api-setup">Conversions API</a> with purchase values, and a weekly review in a <a href="/templates/funnel-kpi-dashboard">funnel KPI dashboard</a> that shows margin after returns.</li>
 </ol>
@@ -699,7 +717,7 @@ export const INDUSTRY_PAGES_2: SeoPage[] = [
       { q: "Do fashion brands need landing pages or just Shopify?", a: "Shopify product and collection pages work well for retargeting and catalog ads. For cold traffic on a hero product or bundle, a dedicated landing page that matches the ad, with fit guidance and social proof, often converts better. We build these alongside your store rather than replacing it." },
       { q: "How fast can you start on a fashion account?", a: "Landing page and funnel builds go live in 5 to 10 business days. Creative testing can start sooner if tracking is already sound. If it is not, we fix the Conversions API setup first, because scaling on incomplete purchase data wastes budget. Everything starts with an account review on a call." },
     ],
-    related: ["/case-studies/fashion-apparel-ecommerce", "/meta-conversions-api-setup", "/sales-funnel-agency", "/funnels-for/skincare-brands", "/funnels-for/supplement-brands", "/funnels-for/ecommerce", "/templates/funnel-kpi-dashboard"],
+    related: ["/case-studies/fashion-apparel-ecommerce", "/meta-conversions-api-setup", "/funnel-builder", "/funnels-for/skincare-brands", "/funnels-for/supplement-brands", "/funnels-for/ecommerce", "/templates/funnel-kpi-dashboard"],
     parent: HUB,
     updated: U,
   },

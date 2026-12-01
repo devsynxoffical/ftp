@@ -25,7 +25,7 @@ const OG = `${BASE_URL}/img/og/funnels-that-print-og.jpg`;
  * which the previous `new Date()` on all entries effectively was.
  */
 const PAGE_LASTMOD: Record<string, string> = {
-  "": "2026-11-30",
+  "": "2026-12-01",
   "/case-studies": "2026-11-20",
   "/case-leadgen": "2026-11-20",
   "/case-ecom": "2026-11-20",

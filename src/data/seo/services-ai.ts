@@ -242,17 +242,17 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
   {
     path: "/ai-receptionist",
     kind: "service",
-    keyword: "ai receptionist",
-    serviceType: "AI receptionist",
-    title: "AI Receptionist: Answer Every Call 24/7 and Book Jobs",
-    description: "AI receptionist for small businesses that answers every call, books jobs into your calendar and logs each call in your CRM. Part of our $1,999 suite.",
-    eyebrow: "AI receptionist",
-    h1: "An AI Receptionist That Answers Every Call and Books the Job",
+    keyword: "answering service for small business",
+    serviceType: "Answering service for small business",
+    title: "Answering Service for Small Business: 24/7 AI Receptionist",
+    description: "Answering service for small business that picks up every call 24/7, books jobs into your calendar and logs each call in your CRM. Part of our $1,999 suite.",
+    eyebrow: "Answering service for small business",
+    h1: "Answering Service for Small Business: an AI Receptionist That Books the Job",
     intro:
-      "An <strong>AI receptionist</strong> picks up your business line when your team cannot: after hours, at lunch, during a busy morning or while the owner is on a job. It greets callers, finds out what they need, books appointments from your live calendar, transfers urgent calls to the right person and saves a summary of every call to your CRM. Unlike our outbound agents, it is built for people calling you, whether they are new prospects, existing customers or someone with an urgent problem.",
+      "Our <strong>answering service for small business</strong> is an AI receptionist that picks up your business line when your team cannot: after hours, at lunch, during a busy morning or while the owner is on a job. It greets callers, finds out what they need, books appointments from your live calendar, transfers urgent calls to the right person and saves a summary of every call to your CRM. Unlike our outbound agents, it is built for people calling you, whether they are new prospects, existing customers or someone with an urgent problem.",
     quick: {
-      q: "What does an AI receptionist do?",
-      a: "In short: an AI receptionist answers your phone 24/7 in a natural voice, answers common questions, takes job details, books appointments and texts your team a summary. It is part of our $1,999 complete suite, with call minutes paid to the voice platform, and goes live in 5 to 10 business days.",
+      q: "What is an answering service for small business?",
+      a: "An answering service for small business picks up your calls when nobody is free. Ours is an AI receptionist: it answers 24/7 in a natural voice, answers common questions, books appointments into your calendar and texts your team a summary. It is part of our one-time $1,999 suite and goes live in 5 to 10 business days.",
     },
     features: {
       eyebrow: "What you get",
@@ -270,7 +270,7 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
     planner: { sell: "local" },
     sections: [
       {
-        h2: "What the AI receptionist handles",
+        h2: "What does the answering service handle on a call?",
         html: `<p>An AI receptionist answers your phone 24/7 in a natural voice, answers common questions, takes job details, books appointments and sends a summary to your team. No missed calls after hours or during busy times.</p>
 <ul>
 <li><strong>Answering:</strong> picks up on the first rings, around the clock, with your business name and an AI disclosure.</li>
@@ -310,7 +310,7 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
         html: `<p>Inbound calls ring your existing number first if you want them to. Unanswered or after-hours calls forward to the AI receptionist, which runs the conversation, then writes a summary, tags and the booked slot to the contact in <a href="/gohighlevel-agency">GoHighLevel</a>. A new contact enters your pipeline at the right stage and your <a href="/crm-automation">CRM automation</a> takes over with confirmations and reminders from our <a href="/templates/no-show-reminder-sequence">no-show reminder sequence</a>. Check what missed calls and no-shows cost you with the <a href="/tools/no-show-cost-calculator">no-show cost calculator</a>.</p>`,
       },
       {
-        h2: "Cost and setup",
+        h2: "What do you pay for, and how long does setup take?",
         html: `<p>The build is part of our $1,999 complete suite, which includes the CRM and automations. Call minutes are paid directly to the voice platform at its usage rates, usually $0.10 to $0.25 per minute of talk time. Leads who fill in a form instead of calling are handled by the <a href="/ai-appointment-setter">AI appointment setter</a>. Setup takes 5 to 10 business days: call flow and script, FAQ list, calendar and transfer rules, then at least 50 test calls before your real line is forwarded. Other AI options are on our <a href="/ai-agents">AI agents</a> page, or you can <a href="/book-a-call">book a call</a> to map your call flow.</p>`,
       },
       {
@@ -331,7 +331,15 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
       },
       {
         h2: "Does GoHighLevel have an AI receptionist?",
-        html: `<p>Yes. GoHighLevel includes voice AI that can answer inbound calls, and we build most receptionists on it so calls, texts, the calendar and the CRM live in one account. Out of the box it needs a script, a knowledge base, transfer rules and testing before it sounds like your business, which is the work we do. See our <a href="/gohighlevel-expert">GoHighLevel expert</a> page for the wider setup.</p>`,
+        html: `<p>Yes. GoHighLevel includes voice AI that can answer inbound calls, and we build most receptionists on it so calls, texts, the calendar and the CRM live in one account. Out of the box it needs a script, a knowledge base, transfer rules and testing before it sounds like your business, which is the work we do. See our <a href="/gohighlevel-agency">GoHighLevel expert</a> page for the wider setup.</p>`,
+      },
+      {
+        h2: "Who is a small business answering service for?",
+        html: `<p>It suits any small business where calls are worth money and nobody is free to answer every one: trades on job sites, clinics with a busy front desk, agents out at showings, and offices that close at five. We have published setups for <a href="/ai-receptionist/plumbers">plumbing</a>, <a href="/ai-receptionist/hvac">HVAC</a>, <a href="/ai-receptionist/contractors">contractors</a>, <a href="/ai-receptionist/real-estate">real estate</a>, <a href="/answering-service/law-firms">law firms</a>, <a href="/answering-service/medical-offices">medical offices</a> and <a href="/ai-voice-agents/dental-clinics">dental clinics</a>. It is not worth it if you get a few calls a week and already answer them all.</p>`,
+      },
+      {
+        h2: "AI receptionist or virtual receptionist?",
+        html: `<p>A <strong>virtual receptionist</strong> is usually a real person answering your calls remotely. An AI receptionist is software doing the same job. The person is better for sensitive or complex calls; the AI answers every call at once, at any hour, and books into your calendar during the call. On published prices, a human service such as <a href="https://www.patlive.com/pricing/" rel="nofollow noopener" target="_blank">PATLive</a> lists $349 a month for 200 minutes as of November 2026, against roughly $20 to $50 of AI usage for the same minutes. The full comparison is in <a href="/blog/ai-receptionist-vs-virtual-receptionist">AI receptionist vs virtual receptionist</a>, and for nights and weekends see the <a href="/after-hours-answering-service">after hours answering service</a>.</p>`,
       },
     ],
     proof: {
@@ -345,18 +353,18 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
       more: { label: "See HVAC results", href: "/case-studies/hvac-lead-generation" },
     },
     faqs: [
-      { q: "How much does an AI receptionist cost for a small business?", a: "Our build is included in the $1,999 complete suite. After that you pay only the voice platform's usage for call minutes." },
-      { q: "Can an AI receptionist book appointments?", a: "Yes. It checks your live calendar, offers open times and books the job, then sends confirmations." },
-      { q: "Does it work for medical or med spa offices?", a: "Yes, for booking and common questions. It should not give medical advice, and HIPAA-sensitive details need a compliant setup, which we discuss before building." },
-      { q: "Can callers reach a real person?", a: "Yes. You choose when calls transfer to your team, for example emergencies or existing clients." },
-      { q: "Will it sound like a robot?", a: "Modern voice AI sounds natural. We write the script around your business so answers match how your team talks." },
+      { q: "How much does an AI receptionist cost for a small business?", a: "Our build is included in the $1,999 complete suite, a one-time price that also covers the funnel, CRM and follow-up automations. After that you pay only the voice platform for call minutes, usually $0.10 to $0.25 per minute. A small business with 80 calls a month typically pays about $20 to $50 in usage." },
+      { q: "Can an AI receptionist book appointments?", a: "Yes. It checks your live calendar, offers open times that fit the job type, books the appointment and sends a text confirmation. Reminders go out before the visit, and the booking, the caller's details and a summary of the call are saved on the contact in your CRM." },
+      { q: "Does it work for medical or med spa offices?", a: "Yes, for booking, rescheduling and common questions such as hours and directions. It should not give medical advice, and anything clinical is transferred to your staff. If your office must meet specific privacy rules, we discuss them before building so the call flow and tools can be agreed first." },
+      { q: "Can callers reach a real person?", a: "Yes. You choose when calls transfer to your team, for example emergencies, existing clients or anyone who asks for a person. If nobody picks up the transfer, the receptionist takes the details, tells the caller what happens next and alerts your team by text so the call is not lost." },
+      { q: "Will it sound like a robot?", a: "Modern voice AI sounds natural, with short pauses and normal phrasing. We write the script around your business so the answers match how your team talks, and the receptionist says it is an AI assistant at the start of the call. Test calls before launch let you hear it and change anything." },
       { q: "What is the best AI receptionist for a small business?", a: "The best one is the one set up around your calls: it answers with your business name, knows your services and prices, books into your real calendar and transfers urgent calls. The platform matters less than the script, the knowledge base and the testing." },
-      { q: "How long does it take to set up an AI receptionist?", a: "Setup takes 5 to 10 business days: call flow and script, FAQ list, calendar and transfer rules, then test calls before your real line is forwarded." },
+      { q: "How long does it take to set up an AI receptionist?", a: "Setup takes 5 to 10 business days. That covers the call flow and script, the list of approved answers, calendar and transfer rules, and test calls before your real line is forwarded. You keep your existing number and can change forwarding rules by time of day at any point." },
       { q: "Is an AI receptionist better than an answering service?", a: "For volume, after-hours calls and calls that should end in a booking, yes: it answers every call at once and books during the call. A human service is better for sensitive or complex conversations, which is why we set transfer rules." },
     ],
     related: ["/ai-agents", "/ai-chat-agent", "/speed-to-lead", "/ai-voice-agents/dental-clinics", "/funnels-for/hvac", "/funnels-for/home-services", "/tools/no-show-cost-calculator"],
     parent: HUB,
-    updated: "2026-11-29",
+    updated: "2026-12-01",
   },
   {
     path: "/lead-reactivation",

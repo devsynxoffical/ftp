@@ -172,6 +172,10 @@ export const GROWTH_SERVICE_PAGES: SeoPage[] = [
 <li><strong>Testing too much at once.</strong> We change one element per test so the result tells you why it worked.</li>
 </ul>`,
       },
+      {
+        h2: "Landing page optimization",
+        html: `<p><strong>Landing page optimization</strong> is the work after launch: testing the headline, offer, form length and proof to raise the share of visitors who become leads. We start with the numbers, using the <a href="/tools/funnel-conversion-calculator">sales funnel calculator</a> to find the weakest step, then change one thing at a time so each result is clear. If the page is fine but leads go cold, the fix is follow-up, not design: see <a href="/speed-to-lead">speed to lead</a>. Our <a href="/sales-funnel-audit">sales funnel audit</a> covers both.</p>`,
+      },
     ],
     proof: {
       items: [
@@ -192,7 +196,7 @@ export const GROWTH_SERVICE_PAGES: SeoPage[] = [
     ],
     related: ["/quiz-funnels", "/vsl-funnels", "/templates/funnel-copy-template", "/tools/funnel-conversion-calculator", "/facebook-ads-agency", "/sales-funnel-audit", "/blog/how-to-increase-funnel-conversion-rate"],
     parent: HUB,
-    updated: U,
+    updated: "2026-12-01",
   },
   {
     path: "/sales-funnel-audit",

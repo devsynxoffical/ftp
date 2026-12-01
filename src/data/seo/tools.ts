@@ -340,7 +340,7 @@ ${roasBenchmarkTable(ECOM_SLUGS)}
         h2: "What to fix when ROAS is bad",
         html: `<ul>
 <li><strong>Tracking gaps:</strong> server-side events through <a href="/meta-conversions-api-setup">Meta CAPI</a> recovered 31% more events for our clients.</li>
-<li><strong>Low revenue per buyer:</strong> add bumps and upsells with a <a href="/sales-funnel-agency">funnel rebuild</a>.</li>
+<li><strong>Low revenue per buyer:</strong> add bumps and upsells with a <a href="/funnel-builder">funnel rebuild</a>.</li>
 <li><strong>Weak conversion:</strong> rewrite the page with the <a href="/templates/funnel-copy-template">funnel copy template</a>.</li>
 </ul>`,
       },

@@ -67,7 +67,7 @@ export const INDUSTRY_PAGES: SeoPage[] = [
       { q: "Do regulated industries need a different setup?", a: "Yes. Mortgage, insurance and legal funnels need explicit consent language next to the submit button before automated calls or texts, accurate disclosures, and careful claims. Clinics need wording and tracking that keep health details away from ad platforms. We build these in from the start rather than retrofitting them after an ad gets rejected." },
       { q: "How much does an industry funnel cost?", a: "Pricing is the same in every industry: $999 for design only, $1,499 for design, copy and full build, and $1,999 for the complete suite with CRM, automation, AI booking agent and tracking. Builds go live in 5 to 10 business days. Ad spend and software are paid directly by you." },
     ],
-    related: ["/services", "/case-studies", "/sales-funnel-agency", "/speed-to-lead", "/tools/cost-per-lead-calculator"],
+    related: ["/services", "/case-studies", "/funnel-builder", "/speed-to-lead", "/tools/cost-per-lead-calculator"],
     parent: { name: "Home", path: "/" },
     updated: U,
   },
@@ -906,7 +906,7 @@ export const INDUSTRY_PAGES: SeoPage[] = [
 <li>Judging ads on the pixel alone when server events are missing.</li>
 <li>Discount-led creative that trains customers to wait for sales.</li>
 </ul>
-<p>If you want the whole path built and tested for you, that is what our <a href="/sales-funnel-agency">sales funnel agency</a> service covers.</p>
+<p>If you want the whole path built and tested for you, that is what our <a href="/">sales funnel agency</a> service covers.</p>
 <p>Related builds: <a href="/funnels-for/coaches">coaches</a> selling products, <a href="/funnels-for/med-spas">med spas</a> with retail lines, and <a href="/funnels-for/gyms">gyms</a> selling memberships online.</p>`,
       },
     ],
@@ -926,7 +926,7 @@ export const INDUSTRY_PAGES: SeoPage[] = [
       { q: "Why does ecommerce need the Conversions API?", a: "Ad blockers, browser privacy changes and app tracking limits mean the browser pixel misses purchases. Sending purchases from the server through the Conversions API gives Meta more complete data. In our audits, server-side setup recovered 31% more events, which improves optimization and reporting." },
       { q: "Do you build on Shopify?", a: "Most of our store clients run on Shopify, and we build landing pages, bundles, bumps, upsells and tracking around it. Digital products and low-ticket offers often run on ClickFunnels or GoHighLevel for the checkout flexibility. We choose the platform based on what the offer needs." },
     ],
-    related: ["/case-studies/shopify-dtc-ecommerce", "/meta-conversions-api-setup", "/sales-funnel-agency", "/funnels-for/coaches", "/funnels-for/med-spas", "/funnels-for/gyms", "/templates/email-nurture-sequence", "/compare/meta-pixel-vs-conversions-api", "/compare/clickfunnels-vs-kajabi", "/funnels-for/skincare-brands", "/funnels-for/supplement-brands", "/funnels-for/fashion-brands", "/facebook-ads-agency"],
+    related: ["/case-studies/shopify-dtc-ecommerce", "/meta-conversions-api-setup", "/funnel-builder", "/funnels-for/coaches", "/funnels-for/med-spas", "/funnels-for/gyms", "/templates/email-nurture-sequence", "/compare/meta-pixel-vs-conversions-api", "/compare/clickfunnels-vs-kajabi", "/funnels-for/skincare-brands", "/funnels-for/supplement-brands", "/funnels-for/fashion-brands", "/facebook-ads-agency"],
     parent: HUB,
     updated: U,
   },
