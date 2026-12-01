@@ -216,7 +216,7 @@ export default function Case847KPage() {
       slugs={[
         "low-ticket-self-liquidating-offer-funnel-847k-breakdown",
         "membership-funnel",
-        "meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026",
+        "how-to-increase-funnel-conversion-rate",
         "speed-to-lead-automation-gohighlevel-60-second-follow-up",
       ]}
     />

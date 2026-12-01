@@ -82,6 +82,8 @@ const nextConfig: NextConfig = {
       { source: "/case.html", destination: "/case-studies", permanent: true },
       { source: "/contact.html", destination: "/contact", permanent: true },
       { source: "/index.html", destination: "/", permanent: true },
+      // 2026-12-01 (keyword flip plan): the Conversions API guide merged into the service page with the same keyword.
+      { source: "/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026", destination: "/meta-conversions-api-setup", permanent: true },
     ];
   },
   async headers() {

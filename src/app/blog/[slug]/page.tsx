@@ -10,6 +10,7 @@ import {
   getRelatedPosts,
 } from "@/data/blogPosts";
 import RoboSection from "@/components/RoboSection";
+import { TargetLink } from "@/components/seo/SeoPageView";
 import RealClientResults from "@/components/RealClientResults";
 import CaseResultsBlock from "@/components/case/CaseResultsBlock";
 import { BLOG_CASE_INDUSTRIES } from "@/data/blogCaseLinks";
@@ -234,6 +235,8 @@ export default async function BlogPostPage({ params }: PageProps) {
               </ul>
             </aside>
           )}
+
+          <TargetLink path={`/blog/${post.slug}`} />
 
           {/* Metrics Highlight Banner */}
           {post.metrics && post.metrics.length > 0 && (

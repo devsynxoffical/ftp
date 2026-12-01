@@ -7,21 +7,35 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
   {
     path: "/ai-agents",
     kind: "service",
-    keyword: "ai agents for business",
-    serviceType: "AI agent development for business",
-    title: "AI Agents for Business: Voice, Chat, Booking and More",
-    description: "AI agents for business that answer calls, reply to chats, book appointments and revive old leads, built into your CRM with clear costs and compliance.",
-    eyebrow: "AI agents",
-    h1: "AI agents for business: which one you need and how they work together",
+    keyword: "ai sales tools",
+    serviceType: "AI sales tools setup",
+    title: "AI Sales Tools: Voice, Chat and Booking Agents",
+    description: "AI sales tools built into your CRM: voice agents that call new leads, chat agents that reply, appointment setters that book and reactivation for old leads.",
+    eyebrow: "AI sales tools",
+    h1: "AI sales tools that call, text and book your leads for you",
     intro:
-      "<strong>AI agents for business</strong> are software assistants that hold real conversations with your leads and customers by phone, text and chat, then take an action: book a call, log a note, route a request or move a deal forward. We build five kinds, all wired into one CRM. This page explains what each does, which one to start with, what it costs to run and the rules we follow so the agents stay honest and compliant.",
+      "<strong>AI sales tools</strong> do the repetitive parts of selling: calling new leads, answering messages, booking appointments, sending reminders and reviving old contacts. We build five of them, all wired into one CRM, as a done-for-you setup rather than another subscription to learn. This page explains what each tool does, which one to start with, what it costs to run and the rules we follow so the agents stay honest. You will also see them called AI agents for business.",
     quick: {
-      q: "Which AI agent should a business start with?",
-      a: "Start where leads are leaking today. If new form leads wait for a callback, start with an AI voice agent or appointment setter. If calls go unanswered, start with an AI receptionist. If prospects message you on chat or social, start with a chat agent. If you have a large list of old leads, run a reactivation campaign.",
+      q: "What are AI sales tools?",
+      a: "AI sales tools are software that handle parts of the sales process for you: calling and qualifying new leads, replying to messages, booking appointments and following up. We build five AI agents inside your CRM, so they share one contact record and calendar. The builds are part of our one-time $1,999 suite and launch in 5 to 10 business days.",
     },
+    features: {
+      eyebrow: "What you get",
+      heading: "Five AI sales tools,",
+      accent: "one CRM.",
+      items: [
+        { icon: "phone", title: "AI outbound calling", text: "Calls each new lead within about a minute and books the qualified ones." },
+        { icon: "chat", title: "AI customer service", text: "Replies to chat, SMS and DMs in seconds from answers you approve." },
+        { icon: "calendar", title: "AI appointment setter", text: "Runs booking, confirmations, reminders and no-show follow-up." },
+        { icon: "users", title: "AI receptionist", text: "Answers incoming calls 24/7 and books or transfers them." },
+        { icon: "swap", title: "Lead reactivation", text: "Works through old leads by text and call to restart conversations." },
+        { icon: "chart", title: "Reporting", text: "Speed to first contact, bookings and show rate in one dashboard." },
+      ],
+    },
+    planner: { sell: "local" },
     sections: [
       {
-        h2: "The five AI agents we build",
+        h2: "Which AI sales tools do we build?",
         html: `<ul>
 <li><strong><a href="/ai-voice-agents">AI voice agent</a>:</strong> calls new leads within about a minute, qualifies them with your questions and books or transfers the good ones.</li>
 <li><strong><a href="/ai-appointment-setter">AI appointment setter</a>:</strong> runs the whole booking loop by call and SMS, including confirmations, reminders and rebooking no-shows.</li>
@@ -32,7 +46,7 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
 <p>They are not separate products bolted together. Each one reads and writes the same contact record, so a lead who chats on Instagram, misses a call and later answers a reactivation text is one person with one history.</p>`,
       },
       {
-        h2: "When to use which agent",
+        h2: "Which AI sales tool should you start with?",
         html: `<div class="table-wrap"><table>
 <thead><tr><th>Your problem</th><th>Agent to start with</th><th>Main channel</th></tr></thead>
 <tbody>
@@ -45,7 +59,7 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
 <p>Most clients start with one agent and add a second once the first is stable. If your problem is response time in general, read <a href="/speed-to-lead">speed to lead automation</a> first, because every agent here depends on it.</p>`,
       },
       {
-        h2: "How the agents connect to your CRM",
+        h2: "How do AI sales tools connect to your CRM?",
         html: `<p>We build on <a href="/gohighlevel-agency">GoHighLevel</a> in most cases, because calling, SMS, chat channels, calendars and the <a href="/glossary/crm-pipeline">CRM pipeline</a> live in one account. Each agent follows the same pattern:</p>
 <ol>
 <li><strong>Trigger:</strong> a form, an inbound call or message, a pipeline stage or a list upload starts the conversation.</li>
@@ -56,7 +70,7 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
 <p>The workflows around the agents are covered on our <a href="/crm-automation">CRM automation</a> page.</p>`,
       },
       {
-        h2: "What AI agents cost to run",
+        h2: "How much do AI sales tools cost?",
         html: `<p>The builds are included in our $1,999 complete suite, which covers the CRM, automation, AI booking agent and tracking. Usage is billed by the platforms directly to you. Voice minutes typically run $0.10 to $0.25 per minute of talk time. In our deployments that works out to roughly $3 to $9 per booked appointment, against $40 to $120 per booking for human setters once pay is divided by bookings. Text and chat usage is billed per message or per conversation by the platform and is usually small next to voice. Model your own volume in the <a href="/tools/ai-voice-agent-roi-calculator">AI voice agent ROI calculator</a> and see the trade-offs in <a href="/compare/ai-voice-agent-vs-human-setter">AI voice agent vs human setter</a>.</p>`,
       },
       {
@@ -72,6 +86,22 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
       {
         h2: "Industry and regional versions",
         html: `<p>We have written up setups for specific markets: the <a href="/ai-appointment-setter/real-estate">AI appointment setter for real estate</a>, the <a href="/ai-appointment-setter/insurance">AI appointment setter for insurance</a>, <a href="/ai-voice-agents/dental-clinics">AI voice agents for dental clinics</a> and the <a href="/ai-voice-agent-dubai">AI voice agent for Dubai businesses</a>. Our scripts start from the <a href="/templates/ai-voice-agent-script">AI voice agent script</a> template, and the background is in <a href="/glossary/ai-voice-agent">what is an AI voice agent</a>.</p>`,
+      },
+      {
+        h2: "AI sales tools you subscribe to vs a done-for-you setup",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th></th><th>AI sales software you subscribe to</th><th>Done-for-you AI sales tools</th></tr></thead>
+<tbody>
+<tr><td>What you get</td><td>A software licence and settings to configure</td><td>Working agents inside your CRM, scripted and tested</td></tr>
+<tr><td>Who sets it up</td><td>Your team</td><td>Us, with your approval at each step</td></tr>
+<tr><td>Cost</td><td>Usually a monthly subscription</td><td>A one-time build, $999 to $1,999, plus usage at platform rates</td></tr>
+<tr><td>Best for</td><td>Sales teams with time to configure and test</td><td>Owners who want leads called, answered and booked now</td></tr>
+</tbody></table></div>
+<p>All prices are on the <a href="/pricing">pricing</a> page. The tools run on the <a href="/crm-automation">GoHighLevel CRM</a> in most of our builds.</p>`,
+      },
+      {
+        h2: "AI agents for business: the same tools by another name",
+        html: `<p>Many people search for <strong>AI agents for business</strong> when they mean the same thing: software that holds a conversation and then takes an action, such as booking a call or updating a deal. Ours are built for selling, which is why we group them as AI sales tools. Each one is described on its own page: <a href="/ai-voice-agents">AI outbound calling</a>, <a href="/ai-chat-agent">AI customer service</a>, the <a href="/ai-appointment-setter">AI appointment setter</a>, the <a href="/ai-receptionist">AI receptionist</a> and <a href="/lead-reactivation">lead reactivation</a>.</p>`,
       },
     ],
     proof: {
@@ -91,33 +121,49 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
       { q: "How much does it cost to build AI agents?", a: "The builds are included in our $1,999 complete suite, alongside the CRM setup, automation, AI booking agent and tracking. Ongoing usage, such as voice minutes, phone numbers and messages, is paid by you directly to the platforms. Voice typically costs $0.10 to $0.25 per minute of talk time." },
       { q: "Will customers know they are talking to AI?", a: "Yes. Our voice agents disclose that they are an AI assistant at the start of each call, and chat agents never claim to be a named human. Disclosure is the honest approach, it is required in a growing number of places, and a fast, useful conversation matters more to prospects than who answers." },
       { q: "How long does it take to launch an AI agent?", a: "A typical agent goes live in 5 to 10 business days. That covers the script or prompt, knowledge base, calendar and CRM connection, handoff rules and internal testing with at least 50 test conversations. After launch we review transcripts weekly for the first month and tighten anything that stalls or confuses people." },
+      { q: "What are the best AI sales tools for a small business?", a: "The best ones fix the step where you lose the most deals. For most small businesses that is speed: an agent that calls new leads within a minute and another that answers messages. Next come booking and reminders. Large prospecting databases and call analytics matter more for bigger sales teams with full-time reps." },
+      { q: "Are AI sales tools worth it?", a: "They are worth it when leads wait for a reply or go unanswered. In our deployments the running cost works out to roughly $3 to $9 per booked appointment, against about $40 to $120 for a human setter. If your team already reaches every lead within minutes and books them, the gain is smaller." },
     ],
     related: ["/ai-voice-agents", "/ai-appointment-setter", "/ai-chat-agent", "/ai-receptionist", "/lead-reactivation", "/ai-sales-funnels", "/compare/ai-voice-agent-vs-human-setter", "/answering-service/medical-offices", "/blog/how-to-choose-an-answering-service"],
     parent: HUB,
-    updated: U,
+    updated: "2026-12-01",
   },
   {
     path: "/ai-chat-agent",
     kind: "service",
-    keyword: "ai chatbot for lead generation",
-    serviceType: "AI chat agent for lead generation",
-    title: "AI Chatbot for Lead Generation: SMS, DMs and Web Chat",
-    description: "An AI chatbot for lead generation that replies on SMS, web chat, Messenger, Instagram and WhatsApp, qualifies leads, answers FAQs and books calls.",
-    eyebrow: "AI chat agent",
-    h1: "An AI chatbot for lead generation that replies on every channel",
+    keyword: "ai customer service",
+    serviceType: "AI customer service agent",
+    title: "AI Customer Service: Chat, SMS and DM Replies 24/7",
+    description: "AI customer service that answers website chat, SMS, Messenger, Instagram and WhatsApp in seconds, from answers you approve, and books calls 24/7.",
+    eyebrow: "AI customer service",
+    h1: "AI customer service that answers chats, texts and DMs in seconds",
     intro:
-      "An <strong>AI chatbot for lead generation</strong> answers the messages that usually sit unread: website chat, SMS replies, Facebook Messenger, Instagram DMs and WhatsApp. Our AI chat agent replies within seconds, asks your qualifying questions, answers common questions from a knowledge base you approve, books a call on your live calendar and hands the conversation to a person whenever it should. It runs inside your CRM, so every message lands on the contact record.",
+      "<strong>AI customer service</strong> answers the messages that usually sit unread: website chat, SMS replies, Facebook Messenger, Instagram DMs and WhatsApp. Our AI chat agent replies within seconds at any hour, answers common questions from a knowledge base you approve, asks your qualifying questions, books calls on your live calendar and hands the conversation to a person whenever it should. It runs inside your CRM, so every message lands on the contact record.",
     quick: {
-      q: "What does an AI chat agent do for lead generation?",
-      a: "It replies to inbound messages on SMS, website chat, Messenger, Instagram and WhatsApp within seconds, at any hour. It asks two to four qualifying questions, answers frequent questions from an approved knowledge base, offers times from your calendar, books the call and alerts your team, or hands the thread to a person when needed.",
+      q: "What is AI customer service?",
+      a: "AI customer service is software that answers customer messages on website chat, SMS and social DMs. Ours replies within seconds at any hour, answers only from a knowledge base you approve, books calls on your calendar and hands anything unusual to a person. It is part of our one-time $1,999 suite and goes live in 5 to 10 days.",
     },
+    features: {
+      eyebrow: "What you get",
+      heading: "Every message answered,",
+      accent: "day and night.",
+      items: [
+        { icon: "chat", title: "Replies in seconds", text: "Website chat, SMS, Messenger, Instagram and WhatsApp answered at any hour." },
+        { icon: "shield", title: "Approved answers only", text: "It answers from a knowledge base you review. Anything else goes to a person." },
+        { icon: "target", title: "Qualifies new leads", text: "Asks two to four of your questions, one at a time, before offering a call." },
+        { icon: "calendar", title: "Books and reschedules", text: "Offers real times from your calendar and confirms the booking by text." },
+        { icon: "swap", title: "Hands off to your team", text: "Complaints, refunds and unusual requests go to a person with a summary." },
+        { icon: "layers", title: "One record per customer", text: "Every conversation is saved on the contact in your CRM." },
+      ],
+    },
+    planner: { sell: "local" },
     sections: [
       {
-        h2: "Why messages need an instant reply",
+        h2: "Why do customer messages need an instant reply?",
         html: `<p>A prospect who sends a DM or texts back is at the same point as someone who just filled in a form: interested now, and probably asking competitors too. Across 60+ of our speed-to-lead deployments, contact rate was 84% when leads were reached in the first minute, the median first contact was 38 seconds and lead-to-booking rates rose 2.4x on the same ads. Those figures come from form and call follow-up, but the principle is the same for chat: the first useful reply usually wins. The background is in <a href="/glossary/speed-to-lead">what is speed to lead</a> and our <a href="/blog/speed-to-lead-statistics">speed to lead statistics</a>.</p>`,
       },
       {
-        h2: "Channels we connect",
+        h2: "Which channels can AI customer service answer?",
         html: `<div class="table-wrap"><table>
 <thead><tr><th>Channel</th><th>Typical use</th></tr></thead>
 <tbody>
@@ -130,7 +176,7 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
 <p>We build on GoHighLevel Conversation AI where it fits, or connect another AI model to the CRM when a client needs more control over prompts and logic. Either way the conversation, tags and booking live in one <a href="/gohighlevel-agency">GoHighLevel</a> account.</p>`,
       },
       {
-        h2: "How a chat conversation runs",
+        h2: "How does an AI customer service conversation work?",
         html: `<ol>
 <li><strong>Greet and anchor:</strong> reply to what the person actually asked, not a generic welcome.</li>
 <li><strong>Qualify:</strong> ask two to four questions from your <a href="/templates/lead-qualification-questions">lead qualification questions</a>, one at a time.</li>
@@ -140,16 +186,33 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
 </ol>`,
       },
       {
-        h2: "The knowledge base is the product",
+        h2: "Why is the knowledge base the most important part?",
         html: `<p>A chat agent is only as good as what it is allowed to say. We write approved answers covering services, process, service area, typical timelines, price ranges you are comfortable sharing and what happens on the call. You review every answer before launch. Anything not in the knowledge base is out of bounds: the agent says it will check with the team and creates a task. That rule is what stops a chatbot from inventing a discount or a guarantee. When your offer, prices or hours change, the knowledge base is updated once, so every channel gives the same answer. Copy for the follow-up messages comes from our <a href="/templates/sms-follow-up-templates">SMS follow-up templates</a>.</p>`,
       },
       {
-        h2: "Where chat agents fit best",
+        h2: "Who is AI customer service for?",
         html: `<p>Chat matters most where prospects message before they call: <a href="/funnels-for/med-spas">med spas</a> answering treatment questions from Instagram, <a href="/funnels-for/real-estate">real estate</a> teams replying to listing inquiries, <a href="/funnels-for/coaches">coaches</a> running DM campaigns and <a href="/funnels-for/home-services">home services</a> companies that get texts after hours. If most of your leads call instead, the <a href="/ai-receptionist">AI receptionist</a> is a better first step, and if they fill in forms, start with the <a href="/ai-voice-agents">AI voice agent</a>. All options are compared on our <a href="/ai-agents">AI agents</a> page.</p>`,
       },
       {
-        h2: "Pricing and launch",
+        h2: "How much does AI customer service cost?",
         html: `<p>The chat agent build is part of our $1,999 complete suite with the CRM, automation, AI booking agent and tracking. Message and AI usage fees are billed by the platforms to you. Launch takes 5 to 10 business days, including channel connections, the knowledge base and test conversations. <a href="/book-a-call">Book a call</a> and we will look at where your messages are going unanswered today.</p>`,
+      },
+      {
+        h2: "AI customer service vs a human support team",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th></th><th>Human support team</th><th>AI customer service</th></tr></thead>
+<tbody>
+<tr><td>Hours</td><td>Working hours, unless you staff shifts</td><td>24/7, including weekends</td></tr>
+<tr><td>First reply</td><td>Depends on how busy the team is</td><td>Within seconds</td></tr>
+<tr><td>Several conversations at once</td><td>One per person</td><td>Many at once</td></tr>
+<tr><td>Best for</td><td>Complaints, refunds and anything that needs judgment</td><td>Routine questions, booking, rescheduling and after-hours messages</td></tr>
+<tr><td>Cost</td><td>Wages for each person</td><td>A one-time build plus usage billed by the platforms</td></tr>
+</tbody></table></div>
+<p>Most businesses use both: AI for the routine share and the hours nobody is online, and people for the conversations that need them. For phone calls rather than messages, see the <a href="/ai-receptionist">AI receptionist</a> and the <a href="/ai-answering-service">AI answering service</a>.</p>`,
+      },
+      {
+        h2: "Is this the same as an AI chatbot for lead generation?",
+        html: `<p>It is the same agent with a wider job. As an <strong>AI chatbot for lead generation</strong>, it replies to new prospects, asks qualifying questions and books calls. As AI customer service, it also answers existing customers: opening hours, directions, what to bring, how to reschedule, and the questions your team answers every day. Both run from the same knowledge base and the same CRM, so a prospect who becomes a customer keeps one conversation history. The calling side of the same system is <a href="/ai-voice-agents">AI outbound calling</a>, and the full set of tools is on our <a href="/ai-agents">AI sales tools</a> page.</p>`,
       },
     ],
     proof: {
@@ -169,10 +232,12 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
       { q: "Does it work with Instagram and WhatsApp?", a: "Yes, through the CRM's connected channels, as long as the accounts are business accounts linked to the CRM and the messaging platforms' policies are followed. WhatsApp has its own rules for templates and for messaging people outside an open conversation window, which we set up during the build." },
       { q: "Which AI powers the chat agent?", a: "We use GoHighLevel Conversation AI when the use case fits its built-in features, because it is simplest to maintain. When a client needs more complex logic or tighter control over prompts, we connect another AI model to the CRM. Either way the knowledge base, booking and handoff rules work the same." },
       { q: "How do you stop the bot from saying something wrong?", a: "Three controls. The agent answers only from an approved knowledge base, it hands off on any topic it is not cleared for, and we review conversation logs every week during the first month. When a question comes up repeatedly, we add an approved answer rather than letting the agent improvise." },
+      { q: "Can AI customer service replace my support team?", a: "No, and it should not try. It takes the routine share: hours, prices you approve, booking and rescheduling, and replies outside office hours. Anything emotional, complex or outside the knowledge base goes to a person with a summary of the conversation, so your team spends its time on the messages that need judgment." },
+      { q: "How much does AI customer service cost?", a: "The build is part of our $1,999 complete suite, a one-time price that also covers the CRM, automation, AI booking agent and tracking. Message and AI usage fees are billed to you by the platforms at their own rates. We charge no monthly fee, and launch takes 5 to 10 business days." },
     ],
     related: ["/ai-agents", "/ai-receptionist", "/speed-to-lead", "/crm-automation", "/funnels-for/med-spas", "/templates/lead-qualification-questions", "/answering-service/medical-offices", "/blog/business-calls-going-to-voicemail"],
     parent: HUB,
-    updated: U,
+    updated: "2026-12-01",
   },
   {
     path: "/ai-receptionist",

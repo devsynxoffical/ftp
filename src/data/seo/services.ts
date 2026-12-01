@@ -319,21 +319,46 @@ export const SERVICE_PAGES: SeoPage[] = [
   {
     path: "/crm-automation",
     kind: "service",
-    keyword: "crm automation agency",
-    serviceType: "CRM automation",
-    title: "CRM Automation Agency: Pipelines, Reminders and Nurture",
-    description: "A CRM automation agency that builds pipelines, lead routing, reminders, nurture and reactivation workflows so no lead is forgotten and more calls show up.",
-    eyebrow: "CRM automation",
-    h1: "A CRM automation agency for pipelines, reminders and nurture",
+    keyword: "gohighlevel crm",
+    serviceType: "GoHighLevel CRM setup",
+    title: "GoHighLevel CRM Setup: Pipelines and Automation",
+    description: "GoHighLevel CRM setup done for you: pipelines, lead routing, reminders, nurture and reactivation workflows, built in your own account in 5 to 10 days.",
+    eyebrow: "GoHighLevel CRM",
+    h1: "GoHighLevel CRM setup with pipelines, reminders and automation",
     intro:
-      "As a <strong>CRM automation agency</strong>, we build the workflows that move every lead from first contact to closed deal without manual chasing: pipeline stages, lead routing, appointment reminders, nurture sequences and reactivation. We build most systems in GoHighLevel and also automate HubSpot and other CRMs.",
+      "We set up the <strong>GoHighLevel CRM</strong>, also written Go High Level CRM, for businesses that sell through booked calls: pipeline stages that match how you sell, lead routing, appointment reminders, nurture sequences and reactivation. Every workflow moves leads from first contact to closed deal without manual chasing. We also work as a CRM automation agency on other CRMs, including HubSpot, but most of our builds run on GoHighLevel.",
     quick: {
-      q: "What does CRM automation include?",
-      a: "CRM automation covers the rules that act on leads without someone remembering to: instant follow-up after a form, assigning leads to reps, moving deals between pipeline stages, appointment confirmations and reminders, nurture emails and texts for leads not ready to buy, no-show recovery, and reactivation campaigns for old contacts.",
+      q: "What is GoHighLevel CRM?",
+      a: "GoHighLevel CRM is the contact and pipeline part of the GoHighLevel platform. It stores every lead with its calls, texts and emails, shows deals by stage, and runs workflows such as instant follow-up, reminders and nurture. As listed in November 2026, plans start at $97 a month. Our done-for-you setup is a one-time $999 to $1,999.",
     },
+    features: {
+      eyebrow: "What you get",
+      heading: "A GoHighLevel CRM",
+      accent: "that follows up for you.",
+      items: [
+        { icon: "flow", title: "Pipelines that match your sales", text: "Stages from new lead to won, each one triggering the next step." },
+        { icon: "bolt", title: "Instant follow-up", text: "Text, call and email within 60 seconds of every new lead." },
+        { icon: "users", title: "Lead routing", text: "New leads assigned to the right person by source, area or service." },
+        { icon: "calendar", title: "Reminders that lift show rate", text: "Confirmations and reminders before every booked call." },
+        { icon: "swap", title: "Nurture and reactivation", text: "Sequences for leads not ready yet, and campaigns for old contacts." },
+        { icon: "chart", title: "Dashboards", text: "Speed to contact, booking, show and close rates in one view." },
+      ],
+    },
+    planner: { sell: "local" },
     sections: [
       {
-        h2: "The workflows we build",
+        h2: "How does a GoHighLevel CRM setup work?",
+        html: `<ol>
+<li><strong>Map your sales process.</strong> We list every step from enquiry to paid, and who does what.</li>
+<li><strong>Build the pipeline.</strong> Six to eight stages that match those steps, with a lost reason on every closed deal.</li>
+<li><strong>Connect the channels.</strong> Phone numbers, email domain, forms, calendars and ad accounts.</li>
+<li><strong>Build the workflows.</strong> Speed to lead, routing, reminders, nurture, no-show recovery and reactivation.</li>
+<li><strong>Test with real numbers.</strong> Every text, call, booking and stage move is checked before live leads arrive.</li>
+<li><strong>Hand over.</strong> A walkthrough for your team and a dashboard you can read in a minute. Most setups are live in 5 to 10 business days.</li>
+</ol>`,
+      },
+      {
+        h2: "Which GoHighLevel CRM workflows do we build?",
         html: `<div class="table-wrap"><table><thead><tr><th>Workflow</th><th>Trigger</th><th>What it does</th></tr></thead><tbody>
 <tr><td>Speed-to-lead</td><td>Form submitted</td><td>SMS, call and email within 60 seconds; see <a href="/speed-to-lead">speed-to-lead automation</a>.</td></tr>
 <tr><td>Lead routing</td><td>New lead</td><td>Round-robin or rules-based assignment to the right rep.</td></tr>
@@ -348,12 +373,46 @@ export const SERVICE_PAGES: SeoPage[] = [
         html: `<p>Most businesses lose leads through gaps, not bad ads: the call that happens three hours late, the appointment nobody confirmed, the lead who said "not yet" and never heard back. On the <a href="/milliondollarcasestudy">$1.52M consulting funnel</a>, automated follow-up and reminders lifted show rates from 62% to 88.4% and cut cost per booked call from $280 to $112 without changing the ads. Our guide to <a href="/blog/reduce-sales-call-no-show-rate-reminder-automation">reducing no-shows</a> shows the exact sequence.</p>`,
       },
       {
-        h2: "Pipelines that match how you sell",
+        h2: "How should a GoHighLevel CRM pipeline be set up?",
         html: `<p>A pipeline is only useful if its stages mean something. We define stages from your real process, for example new lead, contacted, qualified, booked, attended, proposal, won, and attach automations to each move. Those same stages feed reporting and the <a href="/meta-conversions-api-setup">Conversions API</a>, so the ad platform learns which leads become customers. Read more in <a href="/glossary/crm-pipeline">what is a CRM pipeline</a>.</p>`,
       },
       {
-        h2: "Industries we automate",
+        h2: "Who is a GoHighLevel CRM setup for?",
         html: `<p>CRM automation pays back fastest where leads are valuable and time-sensitive: <a href="/funnels-for/med-spas">med spas</a>, <a href="/funnels-for/dentists">dental practices</a>, <a href="/funnels-for/real-estate">real estate</a>, <a href="/funnels-for/insurance">insurance agencies</a> and <a href="/funnels-for/home-services">home services</a>.</p>`,
+      },
+      {
+        h2: "What does GoHighLevel CRM cost?",
+        html: `<p>There are two costs: the GoHighLevel subscription, paid to GoHighLevel, and the setup.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>GoHighLevel plan</th><th>Price a month</th><th>Built for</th></tr></thead>
+<tbody>
+<tr><td>Starter</td><td>$97</td><td>One business</td></tr>
+<tr><td>Unlimited</td><td>$297</td><td>Agencies with several client accounts</td></tr>
+<tr><td>Agency Pro</td><td>$497</td><td>Agencies that resell the software</td></tr>
+</tbody></table></div>
+<p>Plan prices are as listed in November 2026, with usage for SMS, calls and email billed on top. Confirm current prices on <a href="https://www.gohighlevel.com/pricing" rel="nofollow noopener" target="_blank">GoHighLevel's pricing page</a>, and see our <a href="/blog/gohighlevel-pricing">GoHighLevel pricing</a> guide for which plan fits.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Package</th><th>Price</th><th>Includes</th></tr></thead>
+<tbody>
+<tr><td>Design only</td><td>$999 one-time</td><td>Funnel design, desktop and mobile layouts, wireframes, developer handoff.</td></tr>
+<tr><td>Design, copy and build</td><td>$1,499 one-time</td><td>Design, copy, the full build and 14 days of QA.</td></tr>
+<tr><td>Complete suite</td><td>$1,999 one-time</td><td>Everything above plus CRM pipelines, email and SMS workflows, booking and reminders, AI voice booking agent, tracking and 30 days of support.</td></tr>
+</tbody></table></div><p>Our setup is a one-time price, and CRM pipelines and workflows are part of the complete suite. All packages are on the <a href="/pricing">pricing</a> page.</p>`,
+      },
+      {
+        h2: "GoHighLevel CRM vs HubSpot",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th></th><th>GoHighLevel CRM</th><th>HubSpot</th></tr></thead>
+<tbody>
+<tr><td>Starting price used in our comparison</td><td>$97 a month (Starter)</td><td>Around $890 a month (Marketing Hub Professional)</td></tr>
+<tr><td>In one account</td><td>CRM, funnels, calendar, SMS, email and workflows</td><td>CRM and marketing tools, with other parts added as separate hubs</td></tr>
+<tr><td>Best fit</td><td>Businesses that sell through booked calls, and agencies</td><td>B2B teams with a sales department and a larger budget</td></tr>
+</tbody></table></div>
+<p>Prices are as published on this site in November 2026. The full comparison is in <a href="/compare/gohighlevel-vs-hubspot">GoHighLevel vs HubSpot</a>, and the platform itself is explained in <a href="/glossary/gohighlevel">what is GoHighLevel</a>.</p>`,
+      },
+      {
+        h2: "Need a CRM automation agency for another CRM?",
+        html: `<p>We started as a <strong>CRM automation agency</strong>, and the same work applies outside GoHighLevel: pipeline stages, routing, reminders and nurture can be built in HubSpot and other CRMs that support workflows. If you are happy with your current CRM, we automate it rather than move you. If your tools are spread across a page builder, a calendar app and a separate texting tool, moving to one GoHighLevel account usually removes the gaps where leads get lost. Our <a href="/gohighlevel-agency">GoHighLevel agency</a> page covers the wider builds.</p>`,
       },
     ],
     proof: {
@@ -371,29 +430,45 @@ export const SERVICE_PAGES: SeoPage[] = [
       { q: "Will automated messages feel robotic?", a: "Not when they are written as one person texting another, sent from a real name, and short. We write every message for your business, branch on replies so the sequence stops when a lead responds, and keep templates plain rather than salesy, which also improves reply rates." },
       { q: "Can automation work with my sales team?", a: "Yes. Automation handles the repetitive steps, such as first contact, reminders and chasing no-shows, and hands leads to people at the right moment. Reps get tasks and notifications when a lead replies or books, so they spend their time on conversations instead of admin." },
       { q: "How do I know the automations are working?", a: "We build a dashboard with the numbers that matter: speed to first contact, contact rate, booking rate, show rate and close rate by source. Every workflow is tested end to end before launch, and we review the numbers after the first weeks of real traffic, then fix the weakest step first." },
+      { q: "Is GoHighLevel a good CRM?", a: "For businesses that book appointments, yes. The CRM, calendar, SMS, email, forms and workflows share one account, so a form submission can trigger a text, a call, a booking and a pipeline move without connecting separate tools. Teams that need deep reporting for a large B2B sales department may prefer HubSpot." },
+      { q: "How long does a GoHighLevel CRM setup take?", a: "Most setups are live in 5 to 10 business days. That covers the pipeline stages, lead routing, calendars, reminder and nurture workflows, the phone and email connection, and testing with real numbers before any lead goes through it. If you are moving contacts from another CRM, we confirm the timing before we start." },
     ],
     related: ["/gohighlevel-agency", "/speed-to-lead", "/funnels-for/med-spas", "/funnels-for/dentists", "/funnels-for/insurance", "/compare/gohighlevel-vs-hubspot", "/tools/no-show-cost-calculator", "/gohighlevel-expert", "/blog/lead-nurturing-strategies", "/lead-reactivation", "/blog/gohighlevel-pricing", "/pricing"],
     parent: HUB,
-    updated: U,
+    updated: "2026-12-01",
   },
   {
     path: "/ai-voice-agents",
     kind: "service",
-    keyword: "ai voice agents for lead qualification",
-    serviceType: "AI voice agent setup",
-    title: "AI Voice Agents for Lead Qualification: Setup and Scripts",
-    description: "AI voice agents for lead qualification that call new leads within 60 seconds, ask your criteria, handle objections and book calls into your CRM.",
-    eyebrow: "AI voice agents",
-    h1: "AI voice agents for lead qualification",
+    keyword: "ai outbound calling",
+    serviceType: "AI outbound calling setup",
+    title: "AI Outbound Calling: Voice Agents That Call Leads",
+    description: "AI outbound calling that phones each new lead within 60 seconds, asks your qualifying questions and books the call in your CRM, from $0.10 a minute.",
+    eyebrow: "AI outbound calling",
+    h1: "AI outbound calling that reaches every new lead within a minute",
     intro:
-      "<strong>AI voice agents for lead qualification</strong> call every new lead within about a minute, ask the questions your best salesperson would ask, answer common objections and book qualified prospects onto your calendar. We design the script, build the knowledge base, connect the agent to your CRM and test it before it speaks to a real lead.",
+      "<strong>AI outbound calling</strong> means an AI voice agent phones your new leads for you, seconds after they ask to be contacted. It confirms who they are, says it is an AI assistant, asks the questions your best salesperson would ask, answers common objections and books qualified prospects onto your calendar. We design the script, build the knowledge base, connect the agent to your CRM and test it before it speaks to a real lead.",
     quick: {
-      q: "What does an AI voice agent do for lead qualification?",
-      a: "It phones each new lead seconds after they submit a form, confirms who they are, discloses it is an AI assistant, asks two to four qualifying questions such as budget, timeline and situation, answers common questions, then books qualified leads into an open slot and logs the outcome and a call summary in your CRM.",
+      q: "What is AI outbound calling?",
+      a: "AI outbound calling is an AI voice agent that phones leads for you. Ours calls each new lead within about 60 seconds of a form or ad submission, says it is an AI assistant, asks two to four qualifying questions and books qualified leads into your calendar. Talk time usually costs $0.10 to $0.25 per minute.",
     },
+    features: {
+      eyebrow: "What you get",
+      heading: "Every new lead called,",
+      accent: "within a minute.",
+      items: [
+        { icon: "bolt", title: "Calls in about 60 seconds", text: "The agent dials as soon as the form or ad lead lands in your CRM." },
+        { icon: "chat", title: "Your script, your questions", text: "Two to four qualifying questions in the order your best closer asks them." },
+        { icon: "shield", title: "Clear AI disclosure", text: "The agent says it is an AI assistant in its opening lines." },
+        { icon: "calendar", title: "Books qualified leads", text: "Offers two open slots and books the call straight into your calendar." },
+        { icon: "swap", title: "Transfers hot leads", text: "Leads who want a person now are passed to your team live." },
+        { icon: "layers", title: "Logged in your CRM", text: "Outcome, recording and a summary are saved on every contact." },
+      ],
+    },
+    planner: { sell: "local" },
     sections: [
       {
-        h2: "What we set up",
+        h2: "How does AI outbound calling work?",
         html: `<ol>
 <li><strong>Trigger.</strong> The form or ad lead fires a webhook from your CRM to the voice platform.</li>
 <li><strong>Script.</strong> A four-part structure: confirm and anchor to the form, disclose, qualify, offer two slots. Our <a href="/templates/ai-voice-agent-script">AI voice agent script</a> template shows it in full.</li>
@@ -413,12 +488,28 @@ export const SERVICE_PAGES: SeoPage[] = [
 <p>We cover latency, voices and objection handling in detail in <a href="/blog/ai-appointment-setter-voice-agent-cost-setup-results">AI appointment setter cost and setup</a>.</p>`,
       },
       {
-        h2: "Results and costs",
+        h2: "What does AI outbound calling cost, and what results does it get?",
         html: `<p>Across 60+ deployments: median first contact at 38 seconds, 84% of leads reached in the first minute, 2.4x more bookings from the same ads, and every after-hours lead worked. Running costs are typically $0.10 to $0.25 per minute of talk time. Run your own numbers in the <a href="/tools/ai-voice-agent-roi-calculator">AI voice agent ROI calculator</a> and see the trade-offs in <a href="/compare/ai-voice-agent-vs-human-setter">AI voice agent vs human setter</a>.</p>`,
       },
       {
-        h2: "Where voice agents fit",
+        h2: "Who is AI outbound calling for?",
         html: `<p>Voice agents earn their keep where leads call several companies at once and speed decides the winner: <a href="/funnels-for/personal-injury-lawyers">personal injury intake</a>, <a href="/funnels-for/solar">solar</a>, <a href="/funnels-for/home-services">home services</a>, <a href="/funnels-for/insurance">insurance</a> and <a href="/funnels-for/mortgage">mortgage</a>. For a full-calendar booking setup, see our <a href="/ai-appointment-setter">AI appointment setter</a> service.</p>`,
+      },
+      {
+        h2: "AI voice agents for lead qualification",
+        html: `<p>This page used to be called AI voice agents for lead qualification, and that is still the core of it. The agent's job on each call is to find out whether the lead fits: who they are, what they need, when, and whether the budget is there. Leads who fit are booked. Leads who do not are tagged with the reason and moved to a nurture sequence, so your team only talks to people worth a call. The questions we start from are in our <a href="/templates/lead-qualification-questions">lead qualification questions</a> template.</p>`,
+      },
+      {
+        h2: "AI outbound calling vs an auto dialer or predictive dialer",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th></th><th>Auto dialer</th><th>Predictive dialer</th><th>AI outbound calling</th></tr></thead>
+<tbody>
+<tr><td>What it does</td><td>Dials numbers from a list one after another</td><td>Dials several numbers at once and connects answered calls to free reps</td><td>Dials and holds the conversation itself</td></tr>
+<tr><td>Who talks to the lead</td><td>A recorded message or your rep</td><td>Your rep</td><td>The AI agent, with transfer to a person</td></tr>
+<tr><td>Needs a sales team on the phones</td><td>Usually</td><td>Yes</td><td>No</td></tr>
+<tr><td>Best for</td><td>Working through call lists</td><td>Large outbound teams</td><td>Calling new inbound leads within a minute</td></tr>
+</tbody></table></div>
+<p>We do not build cold calling campaigns to bought lists. The agent calls people who asked to be contacted, with the consent source stored on the record, and calling-hour and consent rules apply to AI calls just as they do to human ones. For incoming calls, see the <a href="/ai-receptionist">AI receptionist</a>, and for the booking side, the <a href="/ai-appointment-setter">AI appointment setter</a>.</p>`,
       },
     ],
     proof: {
@@ -436,10 +527,12 @@ export const SERVICE_PAGES: SeoPage[] = [
       { q: "Can the AI handle objections?", a: "Yes, within limits. Each common objection, such as price, timing or 'just looking', gets a short approved answer that acknowledges it, responds from the knowledge base and returns to booking. Anything outside the knowledge base triggers the handoff rule rather than an improvised answer." },
       { q: "Do I need to tell people they are speaking to an AI?", a: "We always disclose it in the first lines of the call. It is the honest approach, many jurisdictions require it, and in our experience clear disclosure followed by a quick, useful conversation keeps more prospects on the line than trying to pass as human." },
       { q: "How do you test the agent before launch?", a: "We run at least 50 internal test calls covering normal bookings, objections, interruptions, wrong numbers and requests for a human, then fix the script and knowledge base before the agent touches a real lead. After launch we review transcripts weekly for the first month." },
+      { q: "Is AI outbound calling the same as cold calling?", a: "No. We set it up to call people who asked to be contacted, such as a form or ad lead, within a minute of their request, with the consent source stored on the contact. We do not build cold calling campaigns to bought lists. Calling hours and consent rules apply to AI calls just as they do to human ones." },
+      { q: "Can AI outbound calling replace a predictive dialer?", a: "For new inbound leads, usually yes, because the agent both dials and holds the conversation, so nobody has to wait on the phones for connected calls. For large outbound campaigns to existing customers with a full sales floor, a predictive dialer may still suit you. Many clients use AI for speed and people for closing." },
     ],
     related: ["/ai-appointment-setter", "/ai-sales-funnels", "/funnels-for/personal-injury-lawyers", "/funnels-for/solar", "/funnels-for/insurance", "/compare/ai-voice-agent-vs-human-setter", "/tools/ai-voice-agent-roi-calculator", "/blog/ai-calling-for-lead-generation", "/ai-voice-agents/dental-clinics", "/ai-voice-agent-dubai", "/ai-agents", "/ai-receptionist", "/answering-service/medical-offices", "/blog/business-calls-going-to-voicemail", "/blog/how-to-choose-an-answering-service"],
     parent: HUB,
-    updated: U,
+    updated: "2026-12-01",
   },
   {
     path: "/ai-appointment-setter",
@@ -975,7 +1068,7 @@ export const SERVICE_PAGES: SeoPage[] = [
 <li><strong>Offline CRM events</strong> for booked, attended and won deals.</li>
 <li><strong>Google Enhanced Conversions</strong> mirrored where Google Ads is used.</li>
 </ol>
-<p>The full technical walkthrough is in our <a href="/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026">Conversions API guide for lead generation</a>.</p>`,
+`,
       },
       {
         h2: "Who needs it most",
@@ -985,10 +1078,59 @@ export const SERVICE_PAGES: SeoPage[] = [
         h2: "What to expect after setup",
         html: `<p>Expect a learning period of about 14 days while Meta adjusts to the new signals. Cost per lead can rise slightly at first when the campaign optimizes for qualified leads instead of all leads; cost per signed client or purchase is the number that should fall. Platform choices that affect tracking are discussed in <a href="/compare/gohighlevel-vs-hubspot">GoHighLevel vs HubSpot</a>.</p>`,
       },
+      {
+        h2: "Which events should a lead funnel send to Meta?",
+        html: `<p>Most lead generation accounts send one event. Strong accounts send a ladder of events that mirrors the CRM pipeline, so Meta learns from booked and closed leads, not only form fills:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Pipeline stage</th><th>Meta event</th><th>Sent from</th><th>Use as the optimization event?</th></tr></thead>
+<tbody>
+<tr><td>Form submitted</td><td>Lead</td><td>Pixel and Conversions API, deduplicated</td><td>Only while volume builds</td></tr>
+<tr><td>Budget and timeline confirmed</td><td>QualifiedLead (custom)</td><td>CRM workflow</td><td>Yes, once there are 50 or more a week</td></tr>
+<tr><td>Call booked</td><td>Schedule</td><td>CRM workflow</td><td>The main target for most accounts</td></tr>
+<tr><td>Call attended</td><td>Contact or a custom ShowedUp event</td><td>CRM workflow</td><td>Secondary signal</td></tr>
+<tr><td>Contract signed or payment taken</td><td>Purchase with a value</td><td>CRM or payment processor</td><td>Yes, for value-based bidding at scale</td></tr>
+</tbody></table></div>
+<p>The stages come from your <a href="/glossary/crm-pipeline">sales pipeline</a>, which is why we build the tracking together with the <a href="/crm-automation">GoHighLevel CRM</a> setup.</p>`,
+      },
+      {
+        h2: "How do you set up the Meta Conversions API, step by step?",
+        html: `<ol>
+<li><strong>Capture the click and browser IDs at opt-in.</strong> Hidden form fields read the _fbc and _fbp cookies and the landing URL, and store them on the contact in your CRM.</li>
+<li><strong>Create an access token and note the dataset ID</strong> in Meta Events Manager. These are the two credentials the connection needs.</li>
+<li><strong>Send the Lead event from both the Pixel and the server with one shared event ID,</strong> so Meta keeps one and discards the duplicate.</li>
+<li><strong>Send later events from pipeline stage changes.</strong> When a contact moves to booked, a CRM workflow sends a Schedule event with the hashed email, phone, name, fbc and fbp.</li>
+<li><strong>Check every event in Test Events, then switch the optimization event.</strong> Once you have 50 or more Schedule events in seven days, change the campaign from Lead to Schedule and expect a learning period.</li>
+</ol>`,
+      },
+      {
+        h2: "How do you raise Event Match Quality above 8?",
+        html: `<p>Event Match Quality is Meta's 1 to 10 score for how well your server events match real accounts. What moves it:</p>
+<ol>
+<li><strong>Hashed email:</strong> the baseline.</li>
+<li><strong>Hashed phone number in international format:</strong> the biggest single lift for lead generation.</li>
+<li><strong>fbc and fbp:</strong> the click and browser IDs that tie the event to the ad.</li>
+<li><strong>Hashed first name, last name, city, state, zip and country:</strong> each adds a little.</li>
+<li><strong>IP address and user agent</strong> from the original submission, where you have them.</li>
+</ol>
+<p>Normalize before hashing: lowercase and trim emails, and strip spaces and punctuation from phone numbers. A badly formatted phone hash matches nothing.</p>`,
+      },
+      {
+        h2: "Which mistakes break Conversions API tracking?",
+        html: `<ul>
+<li><strong>No deduplication.</strong> The Pixel and the server both send Lead without a shared event ID, so leads are counted twice.</li>
+<li><strong>Sending events late.</strong> The event time should be the time of the action. Events older than seven days are dropped for attribution.</li>
+<li><strong>Hashing twice, or not at all.</strong> Both fail without an error message.</li>
+<li><strong>Optimizing for Schedule too early.</strong> Under 50 events a week keeps the ad set stuck in learning.</li>
+<li><strong>Losing fbc on multi-step funnels.</strong> If the quiz and the booking page are on different subdomains, pass the click ID in the URL.</li>
+<li><strong>No consent handling</strong> in regions that require it.</li>
+<li><strong>No value on Purchase events,</strong> which blocks value-based bidding. That is how <a href="/scalelowticket">our $847K low-ticket funnel</a> scaled.</li>
+</ul>
+<p>The browser side is explained in our <a href="/glossary/meta-pixel">Meta Pixel</a> guide.</p>`,
+      },
     ],
     proof: {
       items: [
-        { value: "+31%", label: "Events recovered vs pixel only", href: "/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026" },
+        { value: "+31%", label: "Events recovered vs pixel only", href: "/compare/meta-pixel-vs-conversions-api" },
         { value: "19.09x", label: "ROAS on a signed-case optimized MVA campaign", href: "/case-studies/mva-388k-revenue-on-20k-ad-spend" },
         { value: "$280 → $112", label: "Cost per booked call with offline events", href: "/milliondollarcasestudy" },
         { value: "$2.3M", label: "Shopify sales at 11.6x ROAS", href: "/case-studies/shopify-store-2-3m-in-sales-at-11-6x-roas" },
@@ -1001,9 +1143,10 @@ export const SERVICE_PAGES: SeoPage[] = [
       { q: "Can my CRM send events to Meta?", a: "Yes. GoHighLevel workflows can send pipeline stage changes, such as qualified, booked, attended and won, to Meta as server events through a webhook or native integration. HubSpot and other CRMs can do the same through integrations or a server-side tag manager." },
       { q: "How long until results improve?", a: "Allow about 14 days of learning after the new events start flowing, longer at low volume. In our lead generation accounts, cost per qualified lead fell 37% after 21 days of offline events, but the first week can look worse as the campaign re-optimizes." },
       { q: "Is the Conversions API privacy compliant?", a: "Customer data is hashed before it is sent, and only data the customer provided and consented to sharing should be used. You still need a privacy policy covering advertising measurement, and consent rules in your region apply. We set it up to send the minimum data needed." },
+      { q: "What is a good Event Match Quality score for lead generation?", a: "Aim for 8 or higher on the event you optimize for. Scores below 6 usually mean only an email hash is being sent. Adding the hashed phone number, first and last name, city and zip, plus the fbc and fbp IDs, typically moves a lead generation account from the 5 to 6 range into the 8 to 9 range." },
     ],
-    related: ["/crm-automation", "/funnels-for/ecommerce", "/funnels-for/personal-injury-lawyers", "/funnels-for/mortgage", "/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026", "/compare/gohighlevel-vs-hubspot", "/tools/roas-calculator", "/blog/facebook-lead-ads-vs-funnels", "/compare/meta-pixel-vs-conversions-api", "/funnels-for/skincare-brands", "/funnels-for/supplement-brands", "/funnels-for/fashion-brands", "/facebook-ads-agency"],
+    related: ["/crm-automation", "/funnels-for/ecommerce", "/funnels-for/personal-injury-lawyers", "/funnels-for/mortgage", "/compare/gohighlevel-vs-hubspot", "/tools/roas-calculator", "/blog/facebook-lead-ads-vs-funnels", "/compare/meta-pixel-vs-conversions-api", "/funnels-for/skincare-brands", "/funnels-for/supplement-brands", "/funnels-for/fashion-brands", "/facebook-ads-agency", "/glossary/meta-pixel"],
     parent: HUB,
-    updated: U,
+    updated: "2026-12-01",
   },
 ];

@@ -103,7 +103,7 @@ export const PLAN_POSTS_D: BlogPost[] = [
       "med-spa-patient-acquisition",
       "how-to-reduce-cost-per-lead",
       "facebook-lead-ads-vs-funnels",
-      "meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026",
+      "how-to-increase-funnel-conversion-rate",
       "roofing-lead-generation-funnel-cost-per-lead-playbook",
     ],
     contentHtml: `

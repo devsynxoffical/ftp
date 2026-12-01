@@ -246,17 +246,17 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
   {
     path: "/ai-receptionist/contractors",
     kind: "service",
-    keyword: "ai receptionist for contractors",
-    serviceType: "AI receptionist for contractors",
-    title: "AI Receptionist for Contractors: Book More Estimates 24/7",
-    description: "An AI receptionist for contractors that answers every call, qualifies project, budget and timeline, books on-site estimates and texts back missed callers.",
-    eyebrow: "AI receptionist for contractors",
-    h1: "AI receptionist for contractors that turns calls into booked estimates",
+    keyword: "answering service for contractors",
+    serviceType: "Answering service for contractors",
+    title: "Answering Service for Contractors: Book Estimates 24/7",
+    description: "Answering service for contractors that picks up every call, qualifies the project, books on-site estimates and texts back missed callers, 24/7.",
+    eyebrow: "Answering service for contractors",
+    h1: "Answering service for contractors that books estimates 24/7",
     intro:
-      "An <strong>AI receptionist for contractors</strong> answers your phone while you are on site, so remodelling, roofing, painting, flooring and general contracting leads are not lost to voicemail. It asks about the project, the address, the timeline and the budget range, books an on-site estimate into your calendar, sends hot leads to you by transfer or text, and logs every call in your CRM. You stop paying for ads and leads that ring out.",
+      "Our <strong>answering service for contractors</strong> is an AI receptionist for contractors that answers your phone while you are on site, so remodelling, roofing, painting, flooring and general contracting leads are not lost to voicemail. It asks about the project, the address, the timeline and the budget range, books an on-site estimate into your calendar, sends hot leads to you by transfer or text, and logs every call in your CRM. You stop paying for ads and leads that ring out.",
     quick: {
-      q: "What does an AI receptionist for contractors do?",
-      a: "It answers every inbound call 24/7, finds out what project the caller wants, checks the address against your service area, asks about timeline and budget, books an on-site estimate into your calendar, transfers urgent or large jobs to you, and texts back missed callers. Each call is summarised in your CRM with the project details.",
+      q: "What is an answering service for contractors?",
+      a: "An answering service for contractors picks up your calls while you are on site. Ours is an AI receptionist: it answers 24/7, asks about the project, address, timeline and budget, books an on-site estimate and transfers urgent or large jobs to you. It is part of our one-time $1,999 suite and goes live in 5 to 10 days.",
     },
     features: {
       eyebrow: "Built for contractors",
@@ -320,8 +320,25 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
 <p>Many contractors use both: the person answers first during office hours, and the AI handles overflow, evenings and weekends.</p>`,
       },
       {
-        h2: "How much does an AI receptionist for contractors cost?",
+        h2: "How much does an answering service for contractors cost?",
         html: `${COST}<p>Compare that with the value of one extra booked estimate per week. See the full feature list on our <a href="/ai-receptionist">AI receptionist</a> page, or let an <a href="/ai-appointment-setter">AI appointment setter</a> call your web and ad leads back within 60 seconds as well.</p>`,
+      },
+      {
+        h2: "Answering service for contractors: AI or a human service?",
+        html: `<p>Many searches for an answering service for contractors are looking for a human service, and that is a fair option. The honest comparison, using <a href="https://www.patlive.com/pricing/" rel="nofollow noopener" target="_blank">PATLive's published prices</a> for a fully human, US-based service as listed in November 2026:</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Human answering service (PATLive)</th><th>AI answering service (our build)</th></tr></thead>
+<tbody>
+<tr><td>200 minutes a month</td><td>$349 plan</td><td>About $20 to $50 in usage at $0.10 to $0.25 per minute</td></tr>
+<tr><td>Setup</td><td>Free trial, monthly plan</td><td>One-time build in the $1,999 complete suite</td></tr>
+<tr><td>On the call</td><td>Takes a message or follows a script</td><td>Books the estimate in your live calendar</td></tr>
+<tr><td>Busy periods</td><td>Depends on staffing</td><td>Every call answered at once</td></tr>
+</tbody></table></div>
+<p>Calls that need a person still transfer to you. The full comparison is on our <a href="/ai-answering-service">AI answering service</a> page, and night and weekend coverage is on the <a href="/after-hours-answering-service">after hours answering service</a> page.</p>`,
+      },
+      {
+        h2: "Construction answering service for builders and general contractors",
+        html: `<p>The same setup works as a <strong>construction answering service</strong>. For builders and general contractors it answers calls about new builds, additions and remodels, collects the address, scope and target start date, and books a site visit. Larger or commercial jobs go straight to the owner or estimator, and calls from subcontractors and suppliers can be routed to the office instead of the booking flow. Estimate requests that come in through forms rather than calls are followed up by <a href="/ai-voice-agents">AI outbound calling</a> within a minute.</p>`,
       },
     ],
     proof: {
@@ -334,16 +351,18 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
       more: { label: "See roofing results", href: "/case-studies/roofing-lead-generation" },
     },
     faqs: [
-      { q: "Can an AI receptionist book on-site estimates for contractors?", a: "Yes. It checks the address against your service area, asks about the project, and offers estimate slots from your calendar sized for that type of job. The homeowner gets a text confirmation and a reminder before the visit." },
-      { q: "Will it tell homeowners a price?", a: "Only ranges or fees you approve, such as a trip charge or a typical price range for a standard job. For anything custom it explains that the price is set after the on-site estimate and books the visit." },
+      { q: "Can an AI receptionist book on-site estimates for contractors?", a: "Yes. It checks the address against your service area, asks about the project, and offers estimate slots from your calendar sized for that type of job. The homeowner gets a text confirmation and a reminder before the visit, and the booking, project notes and address land on the contact in your CRM, so you can plan the route and the estimate before you arrive." },
+      { q: "Will it tell homeowners a price?", a: "Only ranges or fees you approve, such as a trip charge or a typical price range for a standard job. For anything custom it explains that the price is set after the on-site estimate and books the visit. It never invents a discount or a quote, because it only answers from the wording you approve before launch." },
       { q: "Can it handle insurance claim calls for roofing?", a: "It can collect the basic claim details, such as the date of the storm, the insurer and whether an adjuster has visited, and book an inspection. It does not give insurance advice, and complex claim questions are transferred to you." },
-      { q: "What if I only want it after hours?", a: "That is common. Calls ring your phone or office first during the day and forward to the AI receptionist when unanswered, after hours and at weekends. You can change the rules at any time." },
-      { q: "Do I keep my business number?", a: "Yes. You forward calls to the receptionist from your existing number, or use a separate tracked number for ads so you can see which campaigns bring booked estimates." },
-      { q: "How do I know it is working?", a: "Every call gets a summary and outcome in your CRM, and you see weekly counts of answered calls, booked estimates, transfers and after-hours calls. That makes it easy to compare with the calls you were missing before." },
+      { q: "What if I only want it after hours?", a: "That is common. Calls ring your phone or office first during the day and forward to the AI receptionist when unanswered, after hours and at weekends. You can change the rules at any time, for example to cover lunch breaks, busy seasons or the days you are on a large job, without changing your number or telling your customers." },
+      { q: "Do I keep my business number?", a: "Yes. You forward calls to the receptionist from your existing number, or use a separate tracked number for ads so you can see which campaigns bring booked estimates. Nothing changes for your existing customers, who keep calling the number on your truck, website and invoices." },
+      { q: "How do I know it is working?", a: "Every call gets a summary and outcome in your CRM, and you see weekly counts of answered calls, booked estimates, transfers and after-hours calls. That makes it easy to compare with the calls you were missing before, and to see how many booked estimates came from calls that would otherwise have gone to voicemail." },
+      { q: "How much does an answering service for contractors cost?", a: "A fully human service such as PATLive lists $349 a month for 200 minutes as of November 2026. Our AI answering service is a one-time build in the $1,999 complete suite, with call minutes usually $0.10 to $0.25 each, paid to the voice platform. We charge no monthly fee for it." },
+      { q: "Is there a construction answering service for general contractors?", a: "Yes. The same setup answers calls about new builds, additions and remodels, collects the address, scope and start date, books a site visit and sends larger or commercial jobs straight to the owner or estimator. Calls from subcontractors and suppliers can be routed to the office instead of the booking flow." },
     ],
     related: ["/ai-receptionist", "/ai-receptionist/hvac", "/ai-receptionist/plumbers", "/funnels-for/roofing", "/funnels-for/home-services", "/lead-generation-agency", "/ai-appointment-setter", "/gohighlevel-expert", "/blog/business-calls-going-to-voicemail", "/blog/how-to-choose-an-answering-service", "/blog/answering-service-cost", "/pricing"],
     parent: RECEPTIONIST,
-    updated: U,
+    updated: "2026-12-01",
   },
   {
     path: "/ai-receptionist/real-estate",

@@ -391,7 +391,7 @@ export const CASE_INDUSTRIES: CaseIndustry[] = [
       { q: "How long does it take to launch?", a: "Landing pages, offer structure, upsells and server-side tracking are live in 5 to 10 business days. Scaling comes after that and depends on creative testing. Brands with existing winning ads move faster, while new products usually need a few weeks of testing hooks and offers before budgets increase meaningfully." },
       { q: "Why does server-side tracking matter for eCommerce?", a: "Browser pixels miss purchases because of ad blockers, iOS privacy settings and cookie limits. Sending purchase events with value through the Meta Conversions API gives the algorithm more complete data. In our setups, CAPI recovered 31% more events, which makes reported ROAS more accurate and helps campaigns find buyers at scale." },
     ],
-    guides: ["meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026", "low-ticket-self-liquidating-offer-funnel-847k-breakdown"],
+    guides: ["how-to-increase-funnel-conversion-rate", "low-ticket-self-liquidating-offer-funnel-847k-breakdown"],
   },
   {
     slug: "beauty-skincare-ecommerce",
@@ -424,7 +424,7 @@ export const CASE_INDUSTRIES: CaseIndustry[] = [
       { q: "How much does a skincare funnel cost?", a: "Builds are a one-time fee: $999 for design only, $1,499 for design, copy and the full build, or $1,999 for the complete suite with CRM, automation, an AI booking agent and tracking. Ad spend is separate and runs through your own Meta account, which you keep." },
       { q: "How long does a build take?", a: "Landing pages, bundle and subscription offers, retention flows and server-side tracking are live in 5 to 10 business days. Scaling follows creative testing, so brands with existing customer content and reviews usually move faster than brands that need to produce their first round of UGC before launch." },
     ],
-    guides: ["meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026", "low-ticket-self-liquidating-offer-funnel-847k-breakdown"],
+    guides: ["how-to-increase-funnel-conversion-rate", "low-ticket-self-liquidating-offer-funnel-847k-breakdown"],
   },
   {
     slug: "fashion-apparel-ecommerce",
@@ -457,7 +457,7 @@ export const CASE_INDUSTRIES: CaseIndustry[] = [
       { q: "How much does a fashion funnel cost?", a: "Builds are a one-time fee: $999 for design only, $1,499 for design, copy and the full build, or $1,999 for the complete suite with CRM, automation, an AI booking agent and tracking. Ad spend is separate and runs through your own Meta account, so budget and data stay with you." },
       { q: "How long does a build take?", a: "Landing pages, bundle offers, post-purchase add-ons and server-side tracking are live in 5 to 10 business days. If you are planning a collection drop, start the build a few weeks ahead so pre-launch audiences, creator content and tracking are ready before launch day rather than built under deadline pressure." },
     ],
-    guides: ["meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026", "low-ticket-self-liquidating-offer-funnel-847k-breakdown"],
+    guides: ["how-to-increase-funnel-conversion-rate", "low-ticket-self-liquidating-offer-funnel-847k-breakdown"],
   },
   {
     slug: "supplements-fitness-ecommerce",
@@ -489,7 +489,7 @@ export const CASE_INDUSTRIES: CaseIndustry[] = [
       { q: "How much does a supplement funnel cost?", a: "Builds are a one-time fee: $999 for design only, $1,499 for design, copy and the full build, or $1,999 for the complete suite with CRM, automation, an AI booking agent and tracking. Ad spend is separate and runs through your own Meta account, which stays under your control." },
       { q: "How long does a build take?", a: "Advertorials, landing pages, subscription offers, retention flows and server-side tracking are live in 5 to 10 business days. Compliance review of claims is built into that window, so the brand should have ingredient documentation ready at kickoff to avoid delays before creative testing begins on the new funnel." },
     ],
-    guides: ["meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026", "low-ticket-self-liquidating-offer-funnel-847k-breakdown"],
+    guides: ["how-to-increase-funnel-conversion-rate", "low-ticket-self-liquidating-offer-funnel-847k-breakdown"],
   },
 ];
 
