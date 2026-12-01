@@ -44,6 +44,7 @@ RewriteRule ^case-leadgen\.html$ /case-leadgen [L,R=301]
 RewriteRule ^case\.html$ /case-studies [L,R=301]
 RewriteRule ^contact\.html$ /contact [L,R=301]
 RewriteRule ^index\.html$ / [L,R=301]
+RewriteRule ^blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026$ /meta-conversions-api-setup [L,R=301]
 
 # Old case viewer links: /case?set=..&id=<post>
 RewriteCond %{QUERY_STRING} (^|&)id=DfBrxnMy4Yf(&|$)

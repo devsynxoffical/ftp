@@ -365,17 +365,6 @@
       <enclosure url="https://www.funnelsthatprint.com/img/blog/speed-to-lead-automation.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>Meta Conversions API Setup for Lead Gen: 2026 CAPI Guide</title>
-      <link>https://www.funnelsthatprint.com/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026</link>
-      <guid isPermaLink="true">https://www.funnelsthatprint.com/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026</guid>
-      <pubDate>Tue, 12 May 2026 08:00:00 GMT</pubDate>
-      <dc:creator>Rahul Kapoor</dc:creator>
-      <category>Tracking &amp; Attribution</category>
-      <description>How to set up Meta Conversions API (CAPI) for lead gen in 5 steps: CRM events, deduplication, Event Match Quality above 8, and 31% more events recovered.</description>
-      <content:encoded><![CDATA[<p>Browser pixels now miss up to a third of conversions. This step-by-step Meta CAPI guide shows lead gen businesses how to set up server-side tracking, map CRM pipeline stages to conversion events, and improve Event Match Quality so Meta optimizes for booked calls, not clicks.</p><ul><li>Browser pixels alone now miss roughly a third of conversions. Adding the Conversions API recovered 31% more events in our lead gen accounts.</li><li>Map CRM stages to an event ladder (Lead, QualifiedLead, Schedule, Purchase) and send them server-side with the Meta click ID plus hashed email and phone.</li><li>Deduplicate browser and server events with a shared event ID, and push Event Match Quality above 8 so Meta optimizes for booked calls instead of form fills.</li><li>Expect a learning reset of about 14 days. Cost per qualified lead dropped 37% after 21 days of offline events.</li></ul><p><a href="https://www.funnelsthatprint.com/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026">Read the full guide</a></p>]]></content:encoded>
-      <enclosure url="https://www.funnelsthatprint.com/img/blog/server-side-capi-tracking.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
       <title>AI Lead Qualification: Voice Agents and Speed-to-Lead</title>
       <link>https://www.funnelsthatprint.com/blog/ai-sales-funnels-voice-lead-qualification-2026</link>
       <guid isPermaLink="true">https://www.funnelsthatprint.com/blog/ai-sales-funnels-voice-lead-qualification-2026</guid>

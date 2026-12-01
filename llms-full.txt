@@ -20,8 +20,8 @@
 - [Done-for-you sales funnels for offers that sell on a call or a checkout](https://www.funnelsthatprint.com/sales-funnel-agency): Done-for-you sales funnels: strategy, copy, design, build, automation and tracking in one project, live in 5 to 10 business days. 275+ documented results.
 - [AI sales funnels that qualify leads before they reach your calendar](https://www.funnelsthatprint.com/ai-sales-funnels): AI sales funnels that qualify every lead with interactive questions and AI voice or chat follow-up within 60 seconds, then book qualified calls for you.
 - [GoHighLevel agency for setup, automation and white label builds](https://www.funnelsthatprint.com/gohighlevel-agency): GoHighLevel agency for setup, automation, snapshots and white label builds. Hire a GHL expert for a fixed one-time price, live in 5 to 10 business days.
-- [A CRM automation agency for pipelines, reminders and nurture](https://www.funnelsthatprint.com/crm-automation): A CRM automation agency that builds pipelines, lead routing, reminders, nurture and reactivation workflows so no lead is forgotten and more calls show up.
-- [AI voice agents for lead qualification](https://www.funnelsthatprint.com/ai-voice-agents): AI voice agents for lead qualification that call new leads within 60 seconds, ask your criteria, handle objections and book calls into your CRM.
+- [GoHighLevel CRM setup with pipelines, reminders and automation](https://www.funnelsthatprint.com/crm-automation): GoHighLevel CRM setup done for you: pipelines, lead routing, reminders, nurture and reactivation workflows, built in your own account in 5 to 10 days.
+- [AI outbound calling that reaches every new lead within a minute](https://www.funnelsthatprint.com/ai-voice-agents): AI outbound calling that phones each new lead within 60 seconds, asks your qualifying questions and books the call in your CRM, from $0.10 a minute.
 - [An AI Appointment Setter That Books Qualified Calls 24/7](https://www.funnelsthatprint.com/ai-appointment-setter): AI appointment setter that replies in seconds, qualifies leads and books calls 24/7. Running cost roughly $3 to $9 per booked appointment in our builds.
 - [Speed to lead automation: every lead contacted in under a minute](https://www.funnelsthatprint.com/speed-to-lead): Speed to lead automation that texts, calls and emails new leads within 60 seconds, with missed-call text-back and a 5-day nurture for unreached leads.
 - [VSL funnel builds that book calls for high-ticket offers](https://www.funnelsthatprint.com/vsl-funnels): VSL funnel builds that book calls: the script, VSL page, application, calendar, reminders and tracking, built for you in 5 to 10 business days. From $999.
@@ -34,8 +34,8 @@
 - [An AI appointment setter for real estate agents, teams and brokerages](https://www.funnelsthatprint.com/ai-appointment-setter/real-estate): An AI appointment setter for real estate that calls portal and Meta leads in seconds, qualifies buyers and sellers, and books showings into your CRM.
 - [An AI appointment setter for insurance agents and agencies](https://www.funnelsthatprint.com/ai-appointment-setter/insurance): An AI appointment setter for insurance that calls final expense, life, Medicare and P&C leads in seconds, pre-qualifies and books licensed agents.
 - [Dental Answering Service for Bookings and Emergencies](https://www.funnelsthatprint.com/ai-voice-agents/dental-clinics): Dental answering service that answers missed and after-hours calls, books new patients, runs recall and hands clinical questions to your team.
-- [AI agents for business: which one you need and how they work together](https://www.funnelsthatprint.com/ai-agents): AI agents for business that answer calls, reply to chats, book appointments and revive old leads, built into your CRM with clear costs and compliance.
-- [An AI chatbot for lead generation that replies on every channel](https://www.funnelsthatprint.com/ai-chat-agent): An AI chatbot for lead generation that replies on SMS, web chat, Messenger, Instagram and WhatsApp, qualifies leads, answers FAQs and books calls.
+- [AI sales tools that call, text and book your leads for you](https://www.funnelsthatprint.com/ai-agents): AI sales tools built into your CRM: voice agents that call new leads, chat agents that reply, appointment setters that book and reactivation for old leads.
+- [AI customer service that answers chats, texts and DMs in seconds](https://www.funnelsthatprint.com/ai-chat-agent): AI customer service that answers website chat, SMS, Messenger, Instagram and WhatsApp in seconds, from answers you approve, and books calls 24/7.
 - [An AI Receptionist That Answers Every Call and Books the Job](https://www.funnelsthatprint.com/ai-receptionist): AI receptionist for small businesses that answers every call, books jobs into your calendar and logs each call in your CRM. Part of our $1,999 suite.
 - [A database reactivation campaign for the leads you already paid for](https://www.funnelsthatprint.com/lead-reactivation): A database reactivation campaign that uses AI SMS and voice to re-engage old leads and past customers in your CRM, with consent and opt-outs built in.
 - [Facebook ads agency for lead generation and eCommerce brands](https://www.funnelsthatprint.com/facebook-ads-agency): Facebook ads agency for lead generation and eCommerce: account structure, creative testing, OTP-verified forms, Conversions API and cost per booked call.
@@ -45,7 +45,7 @@
 - [GoHighLevel White Label Setup, Done for Your Agency](https://www.funnelsthatprint.com/gohighlevel-white-label): Done-for-you GoHighLevel white label setup: your brand, domain, snapshots and SaaS pricing, ready to sell. Agency results: $15,900 closed in 10 days.
 - [HVAC Answering Service for No-Heat and No-Cool Calls](https://www.funnelsthatprint.com/ai-receptionist/hvac): HVAC answering service that answers every call 24/7, triages no-heat and no-cool emergencies, books service windows and texts back missed callers.
 - [Plumbing Answering Service for Emergency and Routine Calls](https://www.funnelsthatprint.com/ai-receptionist/plumbers): Plumbing answering service that answers every call 24/7, triages burst pipes and backups, books the job and texts back missed callers within seconds.
-- [AI receptionist for contractors that turns calls into booked estimates](https://www.funnelsthatprint.com/ai-receptionist/contractors): An AI receptionist for contractors that answers every call, qualifies project, budget and timeline, books on-site estimates and texts back missed callers.
+- [Answering service for contractors that books estimates 24/7](https://www.funnelsthatprint.com/ai-receptionist/contractors): Answering service for contractors that picks up every call, qualifies the project, books on-site estimates and texts back missed callers, 24/7.
 - [Real Estate Answering Service That Qualifies Every Lead](https://www.funnelsthatprint.com/ai-receptionist/real-estate): Real estate answering service that answers listing and sign calls 24/7, qualifies buyers and sellers, books showings and logs every lead in your CRM.
 - [An AI answering service that books the call, not just the message](https://www.funnelsthatprint.com/ai-answering-service): AI answering service that picks up every call 24/7, answers questions and books the appointment instead of taking a message. Built in 5 to 10 days.
 - [After Hours Answering Service That Books Jobs Overnight](https://www.funnelsthatprint.com/after-hours-answering-service): After hours answering service that picks up nights, weekends and holidays, books jobs into your calendar and routes emergencies to the on-call person.
@@ -122,7 +122,7 @@
 - [Show rate: definition, formula and how to improve it](https://www.funnelsthatprint.com/glossary/show-rate): Show rate is the share of booked calls that happen. The formula, what counts as good, how 3-channel reminders reach up to 88%, and mistakes to avoid.
 - [What is Conversions API? Definition and how it works](https://www.funnelsthatprint.com/glossary/conversions-api): What is Conversions API? Meta's server-side tracking explained: how it works with the Pixel, which events to send, deduplication, and a 31% event lift.
 - [Meta Pixel: what it is and how it tracks your funnel](https://www.funnelsthatprint.com/glossary/meta-pixel): The Meta Pixel is browser code that reports funnel events to Meta. Definition, standard events, how it pairs with Conversions API, and setup mistakes.
-- [CRM pipeline: definition, stages and examples](https://www.funnelsthatprint.com/glossary/crm-pipeline): A CRM pipeline tracks every lead from new to won. Definition, stages for a booked-call funnel, conversion math between stages, and the mistakes to avoid.
+- [Sales pipeline: stages, examples and how to build one](https://www.funnelsthatprint.com/glossary/crm-pipeline): A sales pipeline shows every deal by stage, from new lead to won. Stages, worked examples, pipeline math, how to build one and the mistakes to avoid.
 - [What is an AI voice agent? Definition and examples](https://www.funnelsthatprint.com/glossary/ai-voice-agent): What is an AI voice agent? Software that calls, qualifies and books leads by phone. How it works, real costs per booking, and the mistakes to avoid.
 - [GoHighLevel snapshot: definition and how agencies use it](https://www.funnelsthatprint.com/glossary/gohighlevel-snapshot): A GoHighLevel snapshot copies a full account setup into a new sub-account. What it includes, how agencies use it, a real example and common mistakes.
 - [What is cost per lead? Formula, benchmarks and examples](https://www.funnelsthatprint.com/glossary/cost-per-lead): What is cost per lead? The CPL formula, real benchmarks from $4.27 roofing leads to $24 at volume, and why the cheapest lead is not always the best lead.
@@ -325,18 +325,18 @@ A: No. The receptionist answers people who call you. An AI appointment setter ca
 Q: Will it work for a whole brokerage?
 A: Yes. Calls can be routed by listing, by area or by round-robin across agents, with separate calendars and an office line for everything else. Brokers see a summary of every call across the team.
 
-### AI Receptionist for Contractors: Book More Estimates 24/7
+### Answering Service for Contractors: Book Estimates 24/7
 URL: https://www.funnelsthatprint.com/ai-receptionist/contractors
-Last updated: 2026-11-20
-What does an AI receptionist for contractors do? It answers every inbound call 24/7, finds out what project the caller wants, checks the address against your service area, asks about timeline and budget, books an on-site estimate into your calendar, transfers urgent or large jobs to you, and texts back missed callers. Each call is summarised in your CRM with the project details.
+Last updated: 2026-12-01
+What is an answering service for contractors? An answering service for contractors picks up your calls while you are on site. Ours is an AI receptionist: it answers 24/7, asks about the project, address, timeline and budget, books an on-site estimate and transfers urgent or large jobs to you. It is part of our one-time $1,999 suite and goes live in 5 to 10 days.
 Q: Can an AI receptionist book on-site estimates for contractors?
-A: Yes. It checks the address against your service area, asks about the project, and offers estimate slots from your calendar sized for that type of job. The homeowner gets a text confirmation and a reminder before the visit.
+A: Yes. It checks the address against your service area, asks about the project, and offers estimate slots from your calendar sized for that type of job. The homeowner gets a text confirmation and a reminder before the visit, and the booking, project notes and address land on the contact in your CRM, so you can plan the route and the estimate before you arrive.
 Q: Will it tell homeowners a price?
-A: Only ranges or fees you approve, such as a trip charge or a typical price range for a standard job. For anything custom it explains that the price is set after the on-site estimate and books the visit.
+A: Only ranges or fees you approve, such as a trip charge or a typical price range for a standard job. For anything custom it explains that the price is set after the on-site estimate and books the visit. It never invents a discount or a quote, because it only answers from the wording you approve before launch.
 Q: Can it handle insurance claim calls for roofing?
 A: It can collect the basic claim details, such as the date of the storm, the insurer and whether an adjuster has visited, and book an inspection. It does not give insurance advice, and complex claim questions are transferred to you.
 Q: What if I only want it after hours?
-A: That is common. Calls ring your phone or office first during the day and forward to the AI receptionist when unanswered, after hours and at weekends. You can change the rules at any time.
+A: That is common. Calls ring your phone or office first during the day and forward to the AI receptionist when unanswered, after hours and at weekends. You can change the rules at any time, for example to cover lunch breaks, busy seasons or the days you are on a large job, without changing your number or telling your customers.
 
 ### Answering Service for Law Firms: AI Legal Intake
 URL: https://www.funnelsthatprint.com/answering-service/law-firms
@@ -442,10 +442,10 @@ A: GoHighLevel's multi-step forms and surveys handle most quiz funnels and conne
 Q: Can a quiz funnel work for eCommerce?
 A: Yes. Product finder quizzes recommend the right product, bundle or routine based on the answers, which lifts conversion and average order value, especially in skincare, supplements and apparel where buyers are unsure what fits them. The answers also segment email and SMS follow-up by need.
 
-### AI Voice Agents for Lead Qualification: Setup and Scripts
+### AI Outbound Calling: Voice Agents That Call Leads
 URL: https://www.funnelsthatprint.com/ai-voice-agents
-Last updated: 2026-11-05
-What does an AI voice agent do for lead qualification? It phones each new lead seconds after they submit a form, confirms who they are, discloses it is an AI assistant, asks two to four qualifying questions such as budget, timeline and situation, answers common questions, then books qualified leads into an open slot and logs the outcome and a call summary in your CRM.
+Last updated: 2026-12-01
+What is AI outbound calling? AI outbound calling is an AI voice agent that phones leads for you. Ours calls each new lead within about 60 seconds of a form or ad submission, says it is an AI assistant, asks two to four qualifying questions and books qualified leads into your calendar. Talk time usually costs $0.10 to $0.25 per minute.
 Q: How quickly does the AI agent call a new lead?
 A: Within about 60 seconds of the form submission during allowed calling hours, at the same moment an SMS goes out. Outside allowed hours the text is sent immediately and the call is queued for the morning. Unanswered calls retry after 10 minutes and again after two hours.
 Q: What does an AI voice agent cost?
@@ -455,10 +455,10 @@ A: Yes, within limits. Each common objection, such as price, timing or 'just loo
 Q: Do I need to tell people they are speaking to an AI?
 A: We always disclose it in the first lines of the call. It is the honest approach, many jurisdictions require it, and in our experience clear disclosure followed by a quick, useful conversation keeps more prospects on the line than trying to pass as human.
 
-### CRM Automation Agency: Pipelines, Reminders and Nurture
+### GoHighLevel CRM Setup: Pipelines and Automation
 URL: https://www.funnelsthatprint.com/crm-automation
-Last updated: 2026-11-05
-What does CRM automation include? CRM automation covers the rules that act on leads without someone remembering to: instant follow-up after a form, assigning leads to reps, moving deals between pipeline stages, appointment confirmations and reminders, nurture emails and texts for leads not ready to buy, no-show recovery, and reactivation campaigns for old contacts.
+Last updated: 2026-12-01
+What is GoHighLevel CRM? GoHighLevel CRM is the contact and pipeline part of the GoHighLevel platform. It stores every lead with its calls, texts and emails, shows deals by stage, and runs workflows such as instant follow-up, reminders and nurture. As listed in November 2026, plans start at $97 a month. Our done-for-you setup is a one-time $999 to $1,999.
 Q: Which CRMs do you automate?
 A: Mostly GoHighLevel, because the CRM, SMS, email, calendar and workflows live in one account. We also automate HubSpot, Pipedrive and other CRMs with native workflows or tools like Zapier and Make, and we connect calendars, payment systems and ad platforms to whichever CRM you use.
 Q: How much does CRM automation cost?
@@ -496,7 +496,7 @@ A: Mostly service businesses that sell through a call or appointment: roofing, H
 
 ### Meta Conversions API Setup for Lead Gen and eCommerce
 URL: https://www.funnelsthatprint.com/meta-conversions-api-setup
-Last updated: 2026-11-05
+Last updated: 2026-12-01
 What does a Meta Conversions API setup involve? It connects your website and CRM to Meta's servers: events such as Lead, QualifiedLead, Schedule and Purchase are sent server-side with hashed email and phone, deduplicated against the pixel with a shared event ID, and checked for Event Match Quality. Ads can then optimize for real outcomes instead of form fills.
 Q: Do I still need the Meta pixel with the Conversions API?
 A: Yes. Meta recommends running both: the pixel captures browser events in real time, the Conversions API sends the same events from the server plus events that never happen in a browser, such as a signed contract. A shared event ID deduplicates them so nothing is counted twice.
@@ -679,7 +679,6 @@ A: Yes, for small businesses that sell through calls or appointments, such as lo
 ## Journal
 - [AI Lead Qualification: Voice Agents and Speed-to-Lead](https://www.funnelsthatprint.com/blog/ai-sales-funnels-voice-lead-qualification-2026): How 2026 AI sales funnels pair interactive front ends with sub-second voice agents, 60-second follow-up and Meta CAPI to cut cost per booked call by 42%.
 - [High-Ticket VSL vs Quiz Funnel: Which Converts Better?](https://www.funnelsthatprint.com/blog/high-ticket-vsl-vs-interactive-quiz-funnel-2026): VSL or quiz funnel for your high-ticket offer? Conversion data from 275+ split-tested funnels, the psychology behind each, and the hybrid stack that wins.
-- [Meta Conversions API Setup for Lead Gen: 2026 CAPI Guide](https://www.funnelsthatprint.com/blog/meta-conversions-api-capi-lead-gen-funnel-setup-guide-2026): How to set up Meta Conversions API (CAPI) for lead gen in 5 steps: CRM events, deduplication, Event Match Quality above 8, and 31% more events recovered.
 - [GoHighLevel Speed-to-Lead Workflow: 60-Second Follow-Up](https://www.funnelsthatprint.com/blog/speed-to-lead-automation-gohighlevel-60-second-follow-up): Build a 60-second speed-to-lead system in GoHighLevel: instant SMS, AI voice call, email, missed-call text-back and 5-day nurture, with templates.
 - [Self-Liquidating Offer Funnel: $847K Low-Ticket Breakdown](https://www.funnelsthatprint.com/blog/low-ticket-self-liquidating-offer-funnel-847k-breakdown): Inside the $27 self-liquidating offer funnel that collected $847,307: page sequence, order bump and upsell math, backend offers and value-based tracking.
 - [How to Reduce Sales Call No-Show Rates to Under 12%](https://www.funnelsthatprint.com/blog/reduce-sales-call-no-show-rate-reminder-automation): Cut sales call no-shows from 38% to under 12%: booking page fixes, a 7-touch reminder sequence, pre-call video, confirmation gate and no-show follow-up.
