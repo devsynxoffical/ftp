@@ -3,6 +3,15 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import SmoothScroll from "@/components/SmoothScroll";
 import Navbar from "@/components/Navbar";
+import { CASE_INDUSTRIES } from "@/data/caseIndustries";
+import { CASE_INDEX } from "@/data/casePages";
+
+/** Case study hubs for the header menu, computed once on the server. */
+const CASE_HUBS = CASE_INDUSTRIES.map((i) => ({
+  href: `/case-studies/${i.slug}`,
+  label: i.hubTitle.replace(/ Case Studies$/, "").replace(/ Lead Generation$/, ""),
+  count: CASE_INDEX.filter((c) => c.industry === i.slug).length,
+}));
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import Analytics from "@/components/Analytics";
@@ -318,7 +327,7 @@ fbq('track', 'PageView');`}
           />
         </noscript>
         <SmoothScroll>
-          <Navbar />
+          <Navbar caseHubs={CASE_HUBS} />
           <main>{children}</main>
           <Footer />
         </SmoothScroll>
