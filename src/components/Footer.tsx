@@ -1,17 +1,13 @@
 import { BLOG_POSTS } from "@/data/blogPosts";
-import { CASE_INDUSTRIES } from "@/data/caseIndustries";
 import FooterClient, { type FooterLink } from "./FooterClient";
 
-// Server component: works out the footer link lists from the data files and
-// hands only those links to the client footer.
+// Server component: works out the latest guides from the data files and hands
+// only those links to the client footer. The service, resource and case study
+// link lists moved to the header menus on 3 Dec 2026 (src/data/navMenu.ts).
 export default function Footer() {
   const latestGuides: FooterLink[] = [...BLOG_POSTS]
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
     .slice(0, 4)
     .map((post) => ({ href: `/blog/${post.slug}`, label: post.metaTitle }));
-  const industries: FooterLink[] = CASE_INDUSTRIES.map((i) => ({
-    href: `/case-studies/${i.slug}`,
-    label: i.hubTitle.replace(/ Case Studies$/, "").replace(/ Lead Generation$/, ""),
-  }));
-  return <FooterClient latestGuides={latestGuides} industries={industries} />;
+  return <FooterClient latestGuides={latestGuides} />;
 }

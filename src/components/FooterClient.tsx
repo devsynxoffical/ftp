@@ -17,13 +17,7 @@ export interface FooterLink {
  * ship to the browser.
  */
 
-export default function FooterClient({
-  latestGuides,
-  industries,
-}: {
-  latestGuides: FooterLink[];
-  industries: FooterLink[];
-}) {
+export default function FooterClient({ latestGuides }: { latestGuides: FooterLink[] }) {
   const footRef = useRef<HTMLElement>(null);
   const fwRef = useRef<HTMLDivElement>(null);
   const fstartRef = useRef<HTMLAnchorElement>(null);
@@ -180,7 +174,7 @@ export default function FooterClient({
           <Link href="/case-studies">
             Case studies <i>&#8599;</i>
           </Link>
-          <Link href="/#pricing">
+          <Link href="/pricing">
             Pricing <i>&#8599;</i>
           </Link>
           <Link href="/blog">
@@ -249,67 +243,6 @@ export default function FooterClient({
             )}
           </form>
         </div>
-      </div>
-
-      <div className="fdir">
-        <nav aria-label="Services">
-          <span className="fdh">Services</span>
-          <ul>
-            {[
-              ["/funnel-builder", "Funnel builder"],
-              ["/gohighlevel-agency", "GoHighLevel support"],
-              ["/ai-agents", "AI sales tools"],
-              ["/ai-voice-agents", "AI outbound calling"],
-              ["/ai-receptionist", "Answering service"],
-              ["/facebook-ads-agency", "Facebook ads"],
-              ["/ai-appointment-setter", "AI appointment setter"],
-              ["/speed-to-lead", "Speed to lead"],
-              ["/vsl-funnels", "VSL funnels"],
-              ["/meta-conversions-api-setup", "Meta CAPI setup"],
-              ["/gohighlevel-white-label", "White label software"],
-              ["/lead-generation-agency-dubai", "Lead generation in Dubai"],
-              ["/services", "All services"],
-            ].map(([href, label]) => (
-              <li key={href}>
-                <Link href={href}>{label}</Link>
-              </li>
-            ))}
-          </ul>
-        </nav>
-
-        <nav aria-label="Resources">
-          <span className="fdh">Resources</span>
-          <ul>
-            {[
-              ["/funnels-for", "Funnels by industry"],
-              ["/ai-answering-service", "AI answering service"],
-              ["/case-studies", "Case studies"],
-              ["/tools", "Free calculators"],
-              ["/templates", "Free templates"],
-              ["/compare", "Comparisons"],
-              ["/glossary", "Glossary"],
-              ["/blog", "Journal"],
-            ].map(([href, label]) => (
-              <li key={href}>
-                <Link href={href}>{label}</Link>
-              </li>
-            ))}
-          </ul>
-        </nav>
-
-        <nav aria-label="Case studies by industry" className="fdir-wide">
-          <span className="fdh">Case studies by industry</span>
-          <ul>
-            {industries.map((i) => (
-              <li key={i.href}>
-                <Link href={i.href}>{i.label}</Link>
-              </li>
-            ))}
-            <li>
-              <Link href="/case-studies/all">All case studies</Link>
-            </li>
-          </ul>
-        </nav>
       </div>
 
       <div className="freach">
