@@ -1,0 +1,49 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "name": "funnelsthatprint",
+  "title": "Funnels That Print",
+  "description": "Read-only MCP server for funnelsthatprint.com: services, pricing, contact details, site search and the full text of any page as Markdown.",
+  "protocolVersion": "2025-11-25",
+  "serverInfo": {
+    "name": "funnelsthatprint",
+    "title": "Funnels That Print",
+    "version": "1.0.0"
+  },
+  "websiteUrl": "https://www.funnelsthatprint.com",
+  "documentationUrl": "https://www.funnelsthatprint.com/llms.txt",
+  "iconUrl": "https://www.funnelsthatprint.com/favicon-512.png",
+  "endpoint": "https://www.funnelsthatprint.com/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://www.funnelsthatprint.com/mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.funnelsthatprint.com/mcp",
+      "supportedProtocolVersions": ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"],
+      "authentication": { "required": false, "schemes": [] }
+    }
+  ],
+  "capabilities": {
+    "tools": { "listChanged": false },
+    "resources": { "listChanged": false, "subscribe": false }
+  },
+  "authentication": { "required": false, "schemes": [] },
+  "instructions": "Read-only access to public information about Funnels That Print. Use search_site to find a page and get_page to read it as Markdown.",
+  "tools": [
+    { "name": "get_pricing", "description": "Build packages and prices (USD, one-time), usage costs and setup time." },
+    { "name": "list_services", "description": "All services, grouped, with page URLs." },
+    { "name": "search_site", "description": "Find pages matching a query. Returns titles, summaries and URLs." },
+    { "name": "get_page", "description": "The full content of one page as Markdown." },
+    { "name": "get_contact", "description": "How to contact Funnels That Print or book a call. Returns links only." }
+  ],
+  "resources": [
+    { "uri": "https://www.funnelsthatprint.com/llms.txt", "name": "llms.txt", "mimeType": "text/plain" },
+    { "uri": "https://www.funnelsthatprint.com/llms-full.txt", "name": "llms-full.txt", "mimeType": "text/plain" },
+    { "uri": "https://www.funnelsthatprint.com/md/index.md", "name": "home", "mimeType": "text/markdown" },
+    { "uri": "https://www.funnelsthatprint.com/md/pricing.md", "name": "pricing", "mimeType": "text/markdown" }
+  ],
+  "prompts": []
+}

@@ -215,6 +215,10 @@ ${msg.trim()}`;
           ref={formRef}
           className={`cxf ${isSent ? "sent" : ""}`}
           id="cform"
+          // WebMCP (declarative): lets an in-browser agent fill this brief for the
+          // visitor. No toolautosubmit, so the visitor still presses send.
+          toolname="send_project_brief"
+          tooldescription="Fill in a project brief for Funnels That Print with the visitor's name, email, website, phone, package and message. The visitor reviews and sends it."
           data-s={step}
           noValidate
           onSubmit={handleSubmit}
@@ -272,6 +276,7 @@ ${msg.trim()}`;
                   <input
                     type="radio"
                     name="pkg"
+                    toolparamdescription="Package of interest: design only ($999), design, copy and build ($1,499) or complete suite ($1,999)"
                     value="Design Only"
                     checked={packageChoice === "Design Only"}
                     onChange={() => setPackageChoice("Design Only")}
@@ -286,6 +291,7 @@ ${msg.trim()}`;
                   <input
                     type="radio"
                     name="pkg"
+                    toolparamdescription="Package of interest: design only ($999), design, copy and build ($1,499) or complete suite ($1,999)"
                     value="Design + Copy Build"
                     checked={packageChoice === "Design + Copy Build"}
                     onChange={() => setPackageChoice("Design + Copy Build")}
@@ -301,6 +307,7 @@ ${msg.trim()}`;
                   <input
                     type="radio"
                     name="pkg"
+                    toolparamdescription="Package of interest: design only ($999), design, copy and build ($1,499) or complete suite ($1,999)"
                     value="Full AC Funnel Suite"
                     checked={packageChoice === "Full AC Funnel Suite"}
                     onChange={() => setPackageChoice("Full AC Funnel Suite")}
@@ -315,6 +322,7 @@ ${msg.trim()}`;
                   <input
                     type="radio"
                     name="pkg"
+                    toolparamdescription="Package of interest: design only ($999), design, copy and build ($1,499) or complete suite ($1,999)"
                     value="Not sure yet"
                     checked={packageChoice === "Not sure yet"}
                     onChange={() => setPackageChoice("Not sure yet")}
@@ -361,6 +369,7 @@ ${msg.trim()}`;
                   Your name
                   <input
                     name="name"
+                    toolparamdescription="Visitor's full name"
                     autoComplete="name"
                     placeholder="Jane Smith"
                     value={name}
@@ -376,6 +385,7 @@ ${msg.trim()}`;
                   Email
                   <input
                     name="email"
+                    toolparamdescription="Visitor's email address for the reply"
                     type="email"
                     autoComplete="email"
                     placeholder="jane@company.com"
@@ -394,6 +404,7 @@ ${msg.trim()}`;
                   Company or website
                   <input
                     name="site"
+                    toolparamdescription="Visitor's website or business URL (optional)"
                     placeholder="company.com"
                     value={site}
                     onChange={(e) => setSite(e.target.value)}
@@ -403,6 +414,7 @@ ${msg.trim()}`;
                   WhatsApp or phone (optional)
                   <input
                     name="phone"
+                    toolparamdescription="Visitor's phone number (optional)"
                     type="tel"
                     autoComplete="tel"
                     placeholder="+1 555 000 0000"
@@ -446,6 +458,7 @@ ${msg.trim()}`;
                 What are you selling?
                 <textarea
                   name="msg"
+                  toolparamdescription="What the visitor wants built or needs help with"
                   placeholder="Offer, price point, audience, and what is not working right now."
                   value={msg}
                   onChange={(e) => setMsg(e.target.value)}

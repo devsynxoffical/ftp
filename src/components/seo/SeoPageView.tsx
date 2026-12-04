@@ -27,7 +27,7 @@ export function seoMetadata(path: string): Metadata {
   return {
     title: { absolute: p.title },
     description: p.description,
-    alternates: { canonical: url },
+    alternates: { canonical: url, types: { "text/markdown": `${BASE_URL}/md${path}.md` } },
     openGraph: {
       title: p.title,
       description: p.description,

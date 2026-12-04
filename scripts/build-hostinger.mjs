@@ -67,6 +67,8 @@ fs.cpSync(path.join(TMP, "out"), OUT, { recursive: true });
 // 5. PHP lead handler (replaces /api/contact and /api/newsletter).
 fs.mkdirSync(path.join(OUT, "api"), { recursive: true });
 fs.copyFileSync(path.join(ROOT, "scripts/hostinger/contact.php"), path.join(OUT, "api/contact.php"));
+// MCP server (read-only), served at /mcp. Reads /agent-data.json and /md/*.md.
+fs.copyFileSync(path.join(ROOT, "scripts/hostinger/mcp.php"), path.join(OUT, "api/mcp.php"));
 if (!fs.existsSync(path.join(OUT, "api/config.php"))) fs.copyFileSync(path.join(ROOT, "scripts/hostinger/config.php"), path.join(OUT, "api/config.php"));
 
 // 6. .htaccess
@@ -92,12 +94,22 @@ const lines = [
   "# Lead forms",
   "RewriteRule ^api/(contact|newsletter)$ api/contact.php [L]",
   "",
+  "# MCP server for AI agents (card: /.well-known/mcp/server-card.json)",
+  "RewriteRule ^mcp$ api/mcp.php [L]",
+  "",
   "# Permanent redirects (from next.config.ts)",
   ...redirects.map(([s, d]) => `RewriteRule ^${rx(s)}$ ${d} [L,R=301]`),
   "",
   "# Old case viewer links: /case?set=..&id=<post>",
   ...caseMap.flatMap(([id, slug]) => [`RewriteCond %{QUERY_STRING} (^|&)id=${rx(id)}(&|$)`, `RewriteRule ^case$ /case-studies/${slug}? [L,R=301]`]),
   "RewriteRule ^case$ /case-studies? [L,R=301]",
+  "",
+  "# Markdown for AI agents that ask for it (Accept: text/markdown)",
+  "RewriteCond %{HTTP:Accept} text/markdown [NC]",
+  "RewriteRule ^$ md/index.md [L]",
+  "RewriteCond %{HTTP:Accept} text/markdown [NC]",
+  "RewriteCond %{DOCUMENT_ROOT}/md/$1.md -f",
+  "RewriteRule ^(.+)$ md/$1.md [L]",
   "",
   "# Clean URLs: /about serves about.html",
   "RewriteCond %{REQUEST_FILENAME} !-f",
@@ -115,6 +127,20 @@ const lines = [
   "  </FilesMatch>",
   '  <FilesMatch "\\.html$">',
   '    Header set Cache-Control "public, max-age=0, must-revalidate"',
+  '    Header append Link "</llms.txt>; rel=\\"describedby\\"; type=\\"text/plain\\""',
+  "  </FilesMatch>",
+  "  # Pages and their Markdown copies differ by the Accept header",
+  '  <FilesMatch "\\.(html|md)$">',
+  '    Header append Vary "Accept"',
+  "  </FilesMatch>",
+  '  <Files "index.html">',
+  '    Header append Link "</md/index.md>; rel=\\"alternate\\"; type=\\"text/markdown\\""',
+  "  </Files>",
+  '  <FilesMatch "^(server-card|agent-data)\\.json$">',
+  '    Header set Access-Control-Allow-Origin "*"',
+  '    Header set Access-Control-Allow-Methods "GET"',
+  '    Header set Access-Control-Allow-Headers "Content-Type"',
+  '    Header set Cache-Control "public, max-age=3600"',
   "  </FilesMatch>",
   "</IfModule>",
   "",
@@ -124,6 +150,8 @@ const lines = [
   "",
   'AddType "application/rss+xml; charset=utf-8" .rss',
   'AddType "text/plain; charset=utf-8" .txt',
+  'AddType "text/markdown; charset=utf-8" .md',
+  'AddType "application/json; charset=utf-8" .json',
   "",
   "# Protect the lead handler config",
   '<Files "config.php">',
