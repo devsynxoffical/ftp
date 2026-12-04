@@ -47,6 +47,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     keywords: post.keywords,
     alternates: {
       canonical: url,
+      types: { "text/markdown": `https://www.funnelsthatprint.com/md/blog/${post.slug}.md` },
     },
     openGraph: {
       title: post.metaTitle,

@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import SmoothScroll from "@/components/SmoothScroll";
 import Navbar from "@/components/Navbar";
+import WebMcpTools from "@/components/WebMcpTools";
 import { CASE_INDUSTRIES } from "@/data/caseIndustries";
 import { CASE_INDEX } from "@/data/casePages";
 
@@ -62,6 +63,7 @@ export const metadata: Metadata = {
     canonical: BASE_URL,
     types: {
       "application/rss+xml": `${BASE_URL}/feed.xml`,
+      "text/markdown": `${BASE_URL}/md/index.md`,
     },
   },
   openGraph: {
@@ -148,9 +150,14 @@ const jsonLd = {
       foundingDate: "2019",
       // sameAs intentionally omitted: linkedin.com/company/funnelsthatprint and
       // x.com/funnelsthatprint return 404. Add real profile URLs here once they exist.
+      // The phone number is the WhatsApp line already published on every page
+      // (src/lib/whatsapp.ts) and in llms.txt.
+      telephone: "+91-96256-95456",
+      email: "info@funnelsthatprint.com",
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "sales & client strategy",
+        telephone: "+91-96256-95456",
         email: "info@funnelsthatprint.com",
         availableLanguage: ["English"],
         url: `${BASE_URL}/book-a-call`,
@@ -255,7 +262,9 @@ const jsonLd = {
       name: "Funnels That Print: Acquisition & Automation Agency",
       url: BASE_URL,
       image: `${BASE_URL}/img/og/funnels-that-print-og.jpg`,
-      priceRange: "$$$",
+      priceRange: "$999 to $1,999 one-time builds",
+      telephone: "+91-96256-95456",
+      email: "info@funnelsthatprint.com",
       description:
         "Custom conversion journeys built around your offer, audience, and sales process. From first click to booked call.",
       address: {
@@ -328,6 +337,7 @@ fbq('track', 'PageView');`}
         </noscript>
         <SmoothScroll>
           <Navbar caseHubs={CASE_HUBS} />
+          <WebMcpTools />
           <main>{children}</main>
           <Footer />
         </SmoothScroll>
