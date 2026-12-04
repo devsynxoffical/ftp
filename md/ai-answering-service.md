@@ -1,0 +1,112 @@
+# An AI answering service that books the call, not just the message
+
+URL: https://www.funnelsthatprint.com/ai-answering-service
+Last updated: 2026-12-01
+
+An **AI answering service** picks up your business line on the first ring, day or night, answers the questions callers usually ask, collects their details and books them into your calendar. A traditional answering service takes a message and passes it on; an AI phone answering service finishes the job. We build it inside your CRM as part of our $1,999 complete suite, and most setups are live in 5 to 10 business days.
+
+## What is an AI answering service?
+
+An AI answering service is a voice agent that answers your business phone 24/7, handles common questions, qualifies the caller and books an appointment in your live calendar, then texts your team a summary. Unlike a human message service, it never puts callers on hold and books the job during the call. Our build is included in the $1,999 complete suite and goes live in 5 to 10 business days.
+
+## An answering service that books the job.
+
+- **Every call answered**: First ring, 24/7, with your business name and a natural voice.
+- **Appointments, not messages**: The caller hangs up with a booked time instead of a promise of a callback.
+- **Many calls at once**: No hold queue when ten calls arrive together after a storm or a promotion.
+- **Human handover**: Urgent, sensitive or high-value calls transfer to the person you choose.
+- **No per-call fee from us**: A one-time build; call minutes are paid to the voice platform at its usage rates.
+- **Logged in your CRM**: A summary, recording and outcome for every call, ready before anyone calls back.
+
+## AI answering service vs a live answering service
+
+Live answering services are a real option, and for some businesses they are the right one. The honest comparison looks like this. Human pricing below is from [PATLive's public pricing page](https://www.patlive.com/pricing/), a 100% human, US-based service, as listed in November 2026.
+
+|  | Live answering service (PATLive) | AI answering service (our build) |
+| --- | --- | --- |
+| Pricing model | Monthly plan by the minute: $99 for 50 minutes (about 20 calls), $349 for 200 minutes (about 80 calls) | One-time build inside the $1,999 complete suite; call minutes paid to the voice platform at its usage rates |
+| Extra minutes | $2.29 per minute on the 50-minute plan, $1.99 on the 200-minute plan | Usage billed by the platform, no per-call fee from us |
+| What happens on the call | A trained receptionist answers, takes a message or follows your script | The agent answers, asks your qualifying questions and books the appointment |
+| Busy periods | Depends on staffing | Every call answered at once, even when many come in together |
+| Best for | Sensitive or complex calls that need human judgment | High call volume, after-hours calls and calls that should end in a booking |
+
+Many of our clients use both: the AI answers and books routine calls, and anything sensitive transfers to a person. You choose the rules.
+
+## What the AI answering service does on every call
+
+1. Answers on the first ring with your business name and a natural voice.
+2. Answers common questions from a knowledge base you approve: hours, service area, prices you publish, what to expect.
+3. Asks your qualifying questions, such as the job type, address, urgency or budget.
+4. Checks your live calendar and books the appointment, then sends a text confirmation.
+5. Transfers urgent or high-value calls to the person you choose, or books a callback if nobody answers.
+6. Logs the call, a summary and the recording in your CRM, so your team sees everything before they call back.
+
+Missed calls get a text back within seconds through our [speed-to-lead automation](https://www.funnelsthatprint.com/speed-to-lead), and leads who do not book are followed up by the [AI appointment setter](https://www.funnelsthatprint.com/ai-appointment-setter).
+
+## Cost and setup
+
+The AI answering service is part of our complete suite: a one-time $1,999 for the funnel, CRM, AI receptionist and automations. Smaller builds start at $999 (design only) and $1,499 (design, copy and full build). Call minutes are paid directly to the voice platform, so you are never charged a markup per call by us.
+
+Setup takes 5 to 10 business days: a kickoff call to map how your calls go today, a script and knowledge base, calendar and CRM connection, and internal test calls before the agent speaks to a real customer.
+
+## Who uses an AI phone answering service
+
+It works best for businesses where the phone call is the sale and a missed call goes to a competitor:
+
+- HVAC companies that need emergency triage after hours: [HVAC answering service](https://www.funnelsthatprint.com/ai-receptionist/hvac).
+- Plumbers who are on a job when the phone rings: [plumbing answering service](https://www.funnelsthatprint.com/ai-receptionist/plumbers).
+- Contractors booking estimates: [AI receptionist for contractors](https://www.funnelsthatprint.com/ai-receptionist/contractors).
+- Real estate teams qualifying buyers and sellers: [real estate answering service](https://www.funnelsthatprint.com/ai-receptionist/real-estate).
+- Clinics and med spas booking consults: [med spa lead generation](https://www.funnelsthatprint.com/funnels-for/med-spas).
+- Law firms that need intake on every call: [answering service for law firms](https://www.funnelsthatprint.com/answering-service/law-firms).
+- Dental clinics covering the front desk: [dental answering service](https://www.funnelsthatprint.com/ai-voice-agents/dental-clinics).
+- Any business that closes at night: [after hours answering service](https://www.funnelsthatprint.com/after-hours-answering-service).
+
+For the full feature list, see our [AI receptionist](https://www.funnelsthatprint.com/ai-receptionist) page.
+
+## Cities we serve
+
+We work remotely with businesses across the US. These city pages cover local call patterns and nearby areas:
+
+- [AI answering service in Houston, TX](https://www.funnelsthatprint.com/ai-answering-service/houston-tx)
+- [AI answering service in New York, NY](https://www.funnelsthatprint.com/ai-answering-service/new-york-ny)
+
+## Call answering service and inbound call center services
+
+A **call answering service** picks up your business calls when your team cannot. **Inbound call center services** are the larger version, with teams of agents handling high call volumes for support or sales. Both are usually staffed by people and billed by the minute or the call. An AI answering service covers the same ground for routine calls: it answers every call at once, books appointments and routes the rest. The price difference is shown in the comparison above, and the full breakdown is in our [answering service cost](https://www.funnelsthatprint.com/blog/answering-service-cost) guide.
+
+## Published results
+
+- 337: home services appointments booked on $1,621 (https://www.funnelsthatprint.com/case-studies/home-services-337-appointments-booked)
+- 174: coaching appointments on $2,214 in ad spend (https://www.funnelsthatprint.com/case-studies/coaching-116k-revenue-on-2214-ad-spend)
+- 5 to 10 days: typical build time from kickoff to live (https://www.funnelsthatprint.com/services)
+
+## Frequently asked questions
+
+### How much does an AI answering service cost?
+
+Our AI answering service is included in the $1,999 complete suite, a one-time build that also covers the funnel, CRM and automations. After launch you pay the voice platform directly for call minutes. A live service such as PATLive lists $99 a month for 50 minutes as of November 2026.
+
+### Is an AI answering service better than a live answering service?
+
+It is better for volume, after-hours calls and calls that should end in a booking, because it answers every call at once and books during the call. A live service is better for sensitive or complex conversations. Many businesses route routine calls to the AI and transfer the rest to a person.
+
+### Can callers tell it is AI?
+
+We set the agent to introduce itself as an AI assistant for your business. Callers mostly care that they get a fast answer and a booked time, and anyone who asks for a person is transferred or offered a callback.
+
+### Do I keep my business phone number?
+
+Yes. Most clients keep their number and forward unanswered or after-hours calls to the AI answering service. Forwarding rules can change by time of day, so your staff still take calls during business hours.
+
+### How long does setup take?
+
+Most builds are live in 5 to 10 business days, including the script, the knowledge base, calendar and CRM connection, and test calls before the agent answers real customers.
+
+### What happens with calls the AI cannot handle?
+
+It asks one clarifying question. If it still cannot help, it takes the caller's name, number and reason, promises a callback and creates a task for your team, or transfers the call live if you have set a transfer rule.
+
+## Next step
+
+Book a call: https://www.funnelsthatprint.com/book-a-call · Pricing: https://www.funnelsthatprint.com/pricing

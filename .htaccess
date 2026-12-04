@@ -18,6 +18,9 @@ RewriteRule ^(.+)/$ /$1 [L,R=301]
 # Lead forms
 RewriteRule ^api/(contact|newsletter)$ api/contact.php [L]
 
+# MCP server for AI agents (card: /.well-known/mcp/server-card.json)
+RewriteRule ^mcp$ api/mcp.php [L]
+
 # Permanent redirects (from next.config.ts)
 RewriteRule ^locations$ /ai-answering-service [L,R=301]
 RewriteRule ^locations/texas$ /ai-answering-service/houston-tx [L,R=301]
@@ -561,6 +564,13 @@ RewriteCond %{QUERY_STRING} (^|&)id=CaZWmNEMev9(&|$)
 RewriteRule ^case$ /case-studies/dtc-brand-4000-day-in-sales-at-4-2x-roas? [L,R=301]
 RewriteRule ^case$ /case-studies? [L,R=301]
 
+# Markdown for AI agents that ask for it (Accept: text/markdown)
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteRule ^$ md/index.md [L]
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteCond %{DOCUMENT_ROOT}/md/$1.md -f
+RewriteRule ^(.+)$ md/$1.md [L]
+
 # Clean URLs: /about serves about.html
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{DOCUMENT_ROOT}/$1.html -f
@@ -577,6 +587,20 @@ RewriteRule ^(.+)$ $1.html [L]
   </FilesMatch>
   <FilesMatch "\.html$">
     Header set Cache-Control "public, max-age=0, must-revalidate"
+    Header append Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  </FilesMatch>
+  # Pages and their Markdown copies differ by the Accept header
+  <FilesMatch "\.(html|md)$">
+    Header append Vary "Accept"
+  </FilesMatch>
+  <Files "index.html">
+    Header append Link "</md/index.md>; rel=\"alternate\"; type=\"text/markdown\""
+  </Files>
+  <FilesMatch "^(server-card|agent-data)\.json$">
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Methods "GET"
+    Header set Access-Control-Allow-Headers "Content-Type"
+    Header set Cache-Control "public, max-age=3600"
   </FilesMatch>
 </IfModule>
 
@@ -586,6 +610,8 @@ RewriteRule ^(.+)$ $1.html [L]
 
 AddType "application/rss+xml; charset=utf-8" .rss
 AddType "text/plain; charset=utf-8" .txt
+AddType "text/markdown; charset=utf-8" .md
+AddType "application/json; charset=utf-8" .json
 
 # Protect the lead handler config
 <Files "config.php">
