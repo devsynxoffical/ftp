@@ -3,7 +3,7 @@
 URL: https://www.funnelsthatprint.com/ai-answering-service/germany
 Last updated: 2026-12-07
 
-Looking for an **answering service in Germany** for a business that takes calls in German, English or both? Our AI answering service picks up every call in Central European time, answers common questions, books the appointment into your calendar and sends your team a summary. It suits international companies with German customers and German firms that want calls covered after hours. We work in English, the build is a one-time fee, and most setups are live within 5 to 10 business days.
+Looking for an **answering service in Germany** for a business that takes calls in German, English or both? Our AI answering service picks up every call in Central European time, answers common questions, books the appointment into your calendar and sends your team a summary. It suits international companies with German customers and German firms that want calls covered after hours. We work in English, the build is a one-time fee, and most setups are live within 5 to 10 business days. [Diese Seite auf Deutsch lesen](https://www.funnelsthatprint.com/ai-answering-service/deutschland).
 
 ## How does an AI answering service work for a business in Germany?
 
@@ -38,7 +38,7 @@ Pricing is the same for businesses in Germany as for our US clients, and it is c
 
 ## Our German experience, stated plainly
 
-We have not published a German client result, and we will not present US numbers as German ones. Most of our published case studies are US businesses, with some in Canada, the UK and Australia. Our team works with you in English, and this page is in English. If you need a German-speaking project contact or German contracts, say so on the first call so we can tell you honestly whether we are the right fit. The [AI answering service](https://www.funnelsthatprint.com/ai-answering-service) page explains the full service.
+We have not published a German client result, and we will not present US numbers as German ones. Most of our published case studies are US businesses, with some in Canada, the UK and Australia. Our team works with you in English. If you need a German-speaking project contact or German contracts, say so on the first call so we can tell you honestly whether we are the right fit. The [AI answering service](https://www.funnelsthatprint.com/ai-answering-service) page explains the full service.
 
 ## Published results
 
