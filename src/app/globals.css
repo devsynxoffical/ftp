@@ -5235,3 +5235,8 @@ main {
 .mexp-g a{font-size:14.5px;line-height:1.35;padding:6px 0;color:#c9c9c9;transition:color .2s}
 .mexp-g a:hover{color:var(--or)}
 @media (max-width:560px){.mexp-g{grid-template-columns:1fr}}
+
+/* Footer social profile links (7 Dec 2026) */
+.fsoc{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 4px}
+.fsoc a{font-size:14px;font-weight:500;color:#8a8a8a;transition:color .3s}
+.fsoc a:hover{color:var(--or)}

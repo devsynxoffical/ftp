@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { SOCIAL_PROFILES } from "@/data/brand";
 import Link from "next/link";
 import { submitLead } from "@/lib/submitLead";
 import { track } from "@/lib/track";
@@ -251,6 +252,13 @@ export default function FooterClient({ latestGuides }: { latestGuides: FooterLin
           <a className="femail" href="mailto:info@funnelsthatprint.com">
             info@funnelsthatprint.com
           </a>
+          <div className="fsoc" aria-label="Social profiles">
+            {SOCIAL_PROFILES.map((p) => (
+              <a key={p.name} href={p.url} target="_blank" rel="noopener me">
+                {p.name}
+              </a>
+            ))}
+          </div>
           <PreferredSourceButton className="gps-foot" />
         </div>
         <div className="fmeta">
