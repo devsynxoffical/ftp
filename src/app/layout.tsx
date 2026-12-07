@@ -1,4 +1,4 @@
-import { BRAND_DESCRIPTION } from "@/data/brand";
+import { BRAND_DESCRIPTION, SOCIAL_PROFILES } from "@/data/brand";
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import SmoothScroll from "@/components/SmoothScroll";
@@ -89,7 +89,6 @@ export const metadata: Metadata = {
     description:
       "Sales funnel builder and agency for done-for-you funnels, AI receptionists and GoHighLevel automation. 275+ documented results, live in 5 to 10 days.",
     images: ["/img/og/funnels-that-print-og.jpg"],
-    creator: "@funnelsthatprint",
   },
   robots: {
     index: true,
@@ -148,8 +147,7 @@ const jsonLd = {
       description: BRAND_DESCRIPTION,
       slogan: "Funnels, automation and AI calling, built around booked calls.",
       foundingDate: "2019",
-      // sameAs intentionally omitted: linkedin.com/company/funnelsthatprint and
-      // x.com/funnelsthatprint return 404. Add real profile URLs here once they exist.
+      sameAs: SOCIAL_PROFILES.map((s) => s.url),
       // The phone number is the WhatsApp line already published on every page
       // (src/lib/whatsapp.ts) and in llms.txt.
       telephone: "+91-96256-95456",

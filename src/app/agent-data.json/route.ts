@@ -1,5 +1,6 @@
 import { pageIndex } from "@/lib/markdown";
 import { SERVICE_COLUMNS } from "@/data/navMenu";
+import { SOCIAL_PROFILES } from "@/data/brand";
 
 export const dynamic = "force-static";
 
@@ -18,6 +19,7 @@ export function GET() {
       bookCall: "https://www.funnelsthatprint.com/book-a-call",
       contactPage: "https://www.funnelsthatprint.com/contact",
     },
+    socialProfiles: SOCIAL_PROFILES,
     pricing: {
       currency: "USD",
       note: "One-time build prices. Ad spend, software subscriptions and AI call minutes are paid by the client to each platform. No monthly fee from Funnels That Print.",
