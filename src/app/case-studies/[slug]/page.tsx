@@ -50,7 +50,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: page.titleUsesTemplate ? page.title : { absolute: page.title },
     description: page.description,
     alternates: { canonical: url },
-    ...(page.noindex ? { robots: { index: false, follow: true } } : {}),
+    ...(!page.indexed ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       title: page.title,
       description: page.description,

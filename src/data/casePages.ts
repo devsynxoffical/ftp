@@ -20,6 +20,8 @@ import {
   type CaseSet,
 } from "./caseIndustries";
 
+import { FEATURED_CASE_SLUGS } from "./caseFeatured";
+
 type RawCase = {
   id: string;
   i: number;
@@ -63,6 +65,8 @@ export interface CasePage extends CaseIndexEntry {
   /** The original post's opening line, cleaned. Shown under the H1. */
   headline: string;
   noindex: boolean;
+  /** False for case studies consolidated into their industry hub: live, but "noindex, follow" and not in the sitemap (see caseFeatured.ts). */
+  indexed: boolean;
   phrase: string | null;
   published: string;
   publishedLabel: string;
@@ -704,6 +708,7 @@ export function getCasePage(slug: string): CasePage | undefined {
     h1: searchTitle(d.title),
     headline,
     noindex: Boolean(d.override?.noindex),
+    indexed: !d.override?.noindex && FEATURED_CASE_SLUGS.has(d.slug),
     phrase: d.phrase?.phrase ?? null,
     published,
     publishedLabel: monthYear(published),
@@ -890,7 +895,7 @@ export function getCaseBenchmarks(slug: string): string[] {
     const pos = rank === 1 ? `the ${lowerIsBetter ? "lowest" : "highest"}` : `the ${ordinal(rank)} ${lowerIsBetter ? "lowest" : "highest"}`;
     const rel = mine === med ? "equal to" : (lowerIsBetter ? mine < med : mine > med) ? "better than" : "behind";
     out.push(
-      `Its ${noun} of ${show(mine)} is ${pos} of ${vals.length} ${word} campaigns we have published with this figure, ${rel} the median of ${show(med)}.`
+      `${noun[0].toUpperCase()}${noun.slice(1)} ${show(mine)}: ${pos.replace(/^the /, "")} of ${vals.length} published ${word} results, ${rel} the ${show(med)} median.`
     );
   };
   metric("Cost per lead", true, "money", "cost per lead");

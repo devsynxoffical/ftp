@@ -2,7 +2,7 @@ import fs from "node:fs";
 import { ORG_PUBLISHER } from "@/data/schemaOrg";
 import path from "node:path";
 import Link from "next/link";
-import { linkTitle, linkSummary } from "@/data/seo";
+import { linkTitle } from "@/data/seo";
 import {
   getAdjacentCases,
   getCaseCard,
@@ -13,7 +13,6 @@ import {
   getCaseNextSteps,
 } from "@/data/casePages";
 import { getIndustryBySlug, midSentence } from "@/data/caseIndustries";
-import { getBlogPostBySlug } from "@/data/blogPosts";
 import RoboSection from "@/components/RoboSection";
 import CaseVideo from "@/components/case/CaseVideo";
 import { CASE_DASHBOARDS } from "@/data/caseDashboards";
@@ -40,18 +39,14 @@ export default function CaseStudyView({ page }: { page: CasePage }) {
   const image = publicFileExists(page.image) ? page.image : OG_FALLBACK;
   const video = page.video && publicFileExists(page.video) ? page.video : null;
   const durationSec = (VIDEO_DURATIONS as Record<string, number>)[page.id];
-  const related = getRelatedCases(page.slug, 6)
+  const related = getRelatedCases(page.slug, 3)
     .map((c) => getCaseCard(c.slug))
     .filter((c): c is NonNullable<typeof c> => Boolean(c));
   const adjacent = getAdjacentCases(page.slug);
   const benchmarks = getCaseBenchmarks(page.slug);
   const nextSteps = getCaseNextSteps(page.slug).filter((h) => linkTitle(h));
-  const quickQ = `What did this ${page.niche.toLowerCase()} campaign achieve?`;
-  const quickA = [page.summary, benchmarks[0]].filter(Boolean).join(" ");
+  const quickA = page.summary.replace(/ It ran on [^.]*\.$/, "");
   const industryCount = getCasesForIndustry(industry.slug).length;
-  const guides = industry.guides
-    .map((g) => getBlogPostBySlug(g))
-    .filter((g): g is NonNullable<typeof g> => Boolean(g));
   const showHeadline =
     page.headline &&
     page.headline.toLowerCase().replace(/[^a-z0-9]/g, "") !== page.title.toLowerCase().replace(/[^a-z0-9]/g, "");
@@ -189,7 +184,7 @@ export default function CaseStudyView({ page }: { page: CasePage }) {
 
               <section className="case-quick" aria-labelledby="case-quick-h">
                 <span className="tag">Quick answer</span>
-                <h2 id="case-quick-h">{quickQ}</h2>
+                <h2 id="case-quick-h">{page.primary.value} {page.primary.label.toLowerCase()}</h2>
                 <p>{quickA}</p>
               </section>
 
@@ -235,10 +230,6 @@ export default function CaseStudyView({ page }: { page: CasePage }) {
           </div>
 
           <div className="case-sections">
-            <section className="case-card">
-              <h2>Result summary</h2>
-              <p>{page.summary}</p>
-            </section>
             {CASE_DASHBOARDS[page.id] && (
               <section className="case-card case-dash" aria-labelledby="case-dash-h">
                 <h2 id="case-dash-h">{video ? "What the dashboard in the video shows" : "What the dashboard screenshot shows"}</h2>
@@ -264,10 +255,6 @@ export default function CaseStudyView({ page }: { page: CasePage }) {
                     <li key={b}>{b}</li>
                   ))}
                 </ul>
-                <p className="case-bench-note">
-                  Compared with the other {midSentence(industry.hubTitle.replace(/ Case Studies$/, ""))} results published on this site. See them all
-                  on the <Link href={`/case-studies/${industry.slug}`}>{industry.hubTitle.toLowerCase()}</Link> page.
-                </p>
               </section>
             )}
             {nextSteps.length > 0 && (
@@ -278,24 +265,12 @@ export default function CaseStudyView({ page }: { page: CasePage }) {
                     <li key={h}>
                       <Link href={h}>
                         <b>{linkTitle(h)}</b>
-                        {linkSummary(h) && <span>{linkSummary(h)}</span>}
                       </Link>
                     </li>
                   ))}
                 </ul>
               </section>
             )}
-            <section className="case-card">
-              <h2>How {industry.label === "Shopify" ? "this eCommerce" : `this ${midSentence(industry.label)}`} system is built</h2>
-              <ol className="tl">
-                {industry.build.map((step) => (
-                  <li key={step.title}>
-                    <b>{step.title}</b>
-                    <p>{step.body}</p>
-                  </li>
-                ))}
-              </ol>
-            </section>
           </div>
 
           {related.length > 0 && (
@@ -310,25 +285,7 @@ export default function CaseStudyView({ page }: { page: CasePage }) {
                 {related.map((c) => (
                   <li key={c.slug}>
                     <Link href={c.href}>
-                      <span className="case-rel-fig">{c.primary.value}</span>
-                      <span className="case-rel-lbl">{c.primary.label}</span>
                       <span className="case-rel-t">{c.title}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
-
-          {guides.length > 0 && (
-            <section className="case-guides" aria-labelledby="case-guides-h">
-              <h2 id="case-guides-h">Guides behind this result</h2>
-              <ul>
-                {guides.map((g) => (
-                  <li key={g.slug}>
-                    <Link href={`/blog/${g.slug}`}>
-                      <b>{g.metaTitle}</b>
-                      <span>{g.metaDescription}</span>
                     </Link>
                   </li>
                 ))}
