@@ -1,4 +1,5 @@
 import type { SeoPage } from "./types";
+import { ANSWERING_COUNTRIES } from "./international";
 
 /**
  * AI answering service pillar and its US city pages (owner's US city page plan,
@@ -18,6 +19,8 @@ export const ANSWERING_CITIES = [
   { path: "/ai-answering-service/houston-tx", name: "Houston, TX" },
   { path: "/ai-answering-service/new-york-ny", name: "New York, NY" },
 ];
+
+const countriesList = ANSWERING_COUNTRIES.map((c) => `<li><a href="${c.path}">AI answering service in ${c.name}</a></li>`).join("\n");
 
 const citiesList = ANSWERING_CITIES.map((c) => `<li><a href="${c.path}">AI answering service in ${c.name}</a></li>`).join("\n");
 
@@ -104,6 +107,10 @@ export const ANSWERING_SERVICE_PAGES: SeoPage[] = [
         html: `<p>We work remotely with businesses across the US. These city pages cover local call patterns and nearby areas:</p>
 <ul>
 ${citiesList}
+</ul>
+<p>The United States is our main market. We also set the service up for businesses in these countries, with the script, hours and consent wording adapted to each one:</p>
+<ul>
+${countriesList}
 </ul>`,
       },
       {
