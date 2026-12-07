@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/2iy3_x7c0q8v_.css","style"]
+:HL["/_next/static/chunks/2cjx3rufrh7fk.css","style"]
 :HL["/_next/static/chunks/19rhlcx2srev9.css","style"]
 :HL["/img/cs2/DDrymP4oSh7.webp","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"fashion-brand-41k-in-14-days-at-5-49x-roas","s":["all"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"case-studies","h":131136,"c":"$Q2"}]]
-0:{"b":"zpp4NYP_RJE_ZkAeLaLSP","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"bp8llUN7LCpeUbKst8fqj","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
