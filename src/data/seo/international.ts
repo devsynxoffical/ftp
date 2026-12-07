@@ -1,4 +1,5 @@
 import type { SeoPage } from "./types";
+import { GERMANY_HREFLANG } from "./internationalDe";
 
 /**
  * Country pages for the AI answering service (owner request, 7 Dec 2026):
@@ -242,12 +243,13 @@ export const INTERNATIONAL_PAGES: SeoPage[] = [
     keyword: "answering service germany",
     serviceType: "AI answering service",
     area: { name: "Germany", type: "Country" },
+    alternates: GERMANY_HREFLANG,
     title: "AI Answering Service Germany: Calls Answered 24/7",
     description: "AI answering service for businesses in Germany: calls answered 24/7 in German or English and appointments booked, set up around German consent rules.",
     eyebrow: "Germany",
     h1: "AI Answering Service for Businesses in Germany",
     intro:
-      "Looking for an <strong>answering service in Germany</strong> for a business that takes calls in German, English or both? Our AI answering service picks up every call in Central European time, answers common questions, books the appointment into your calendar and sends your team a summary. It suits international companies with German customers and German firms that want calls covered after hours. We work in English, the build is a one-time fee, and most setups are live within 5 to 10 business days.",
+      "Looking for an <strong>answering service in Germany</strong> for a business that takes calls in German, English or both? Our AI answering service picks up every call in Central European time, answers common questions, books the appointment into your calendar and sends your team a summary. It suits international companies with German customers and German firms that want calls covered after hours. We work in English, the build is a one-time fee, and most setups are live within 5 to 10 business days. <a href=\"/ai-answering-service/deutschland\" hreflang=\"de\" lang=\"de\">Diese Seite auf Deutsch lesen</a>.",
     quick: {
       q: "How does an AI answering service work for a business in Germany?",
       a: "You forward missed or after-hours calls from your German number to the AI. It answers at once, follows your script in the language you choose, books the appointment in Central European time and sends a summary. Calls that need a person are transferred. Recording and outbound calls are set up around German consent rules.",
@@ -287,7 +289,7 @@ export const INTERNATIONAL_PAGES: SeoPage[] = [
       },
       {
         h2: "Our German experience, stated plainly",
-        html: `<p>We have not published a German client result, and we will not present US numbers as German ones. Most of our published case studies are US businesses, with some in Canada, the UK and Australia. Our team works with you in English, and this page is in English. If you need a German-speaking project contact or German contracts, say so on the first call so we can tell you honestly whether we are the right fit. The <a href="/ai-answering-service">AI answering service</a> page explains the full service.</p>`,
+        html: `<p>We have not published a German client result, and we will not present US numbers as German ones. Most of our published case studies are US businesses, with some in Canada, the UK and Australia. Our team works with you in English. If you need a German-speaking project contact or German contracts, say so on the first call so we can tell you honestly whether we are the right fit. The <a href="/ai-answering-service">AI answering service</a> page explains the full service.</p>`,
       },
     ],
     proof: PROOF,
