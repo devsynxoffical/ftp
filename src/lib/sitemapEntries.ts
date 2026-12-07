@@ -90,7 +90,7 @@ export function allSitemapEntries(): MetadataRoute.Sitemap {
   // and stay out of the sitemap.
   const caseEntries: MetadataRoute.Sitemap = getAllCaseSlugs()
     .map((slug) => getCasePage(slug)!)
-    .filter((p) => !p.noindex)
+    .filter((p) => p.indexed)
     .map((p) => ({
       url: `${BASE_URL}/case-studies/${p.slug}`,
       lastModified: new Date(CASE_DEFAULT_LASTMOD),
