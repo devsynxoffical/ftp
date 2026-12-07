@@ -23,6 +23,10 @@ export interface SeoProofItem {
 export interface SeoPage {
   path: string;
   kind: SeoKind;
+  /** Content language when it is not English. The page body gets this lang attribute and translated interface labels. */
+  lang?: "de";
+  /** hreflang set for pages that exist in more than one language (include the page itself and x-default). */
+  alternates?: { hreflang: string; path: string }[];
   /** Primary keyword. Unique across the whole site. */
   keyword: string;
   /** <title>, max 60 characters, contains the keyword. */
