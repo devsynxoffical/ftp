@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/2cjx3rufrh7fk.css","style"]
+:HL["/_next/static/chunks/2zr71hk-roxn2.css","style"]
 :HL["/_next/static/chunks/19rhlcx2srev9.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"agency-15900-closed-in-10-days","s":["all"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"case-studies","h":131136,"c":"$Q2"}]]
-0:{"b":"bp8llUN7LCpeUbKst8fqj","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"cqY6ODEAc_bQv9vO9qQDE","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
