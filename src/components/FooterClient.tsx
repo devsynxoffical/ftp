@@ -2,6 +2,27 @@
 
 import { useEffect, useRef, useState } from "react";
 import { SOCIAL_PROFILES } from "@/data/brand";
+import type { ReactNode } from "react";
+
+/** Simple brand marks for the footer social links, drawn on a 24px grid. */
+const SOCIAL_ICONS: Record<string, ReactNode> = {
+  LinkedIn: (
+    <path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6c.6-1.1 1.9-1.9 3.7-1.9 3.3 0 4 2.1 4 5V21h-4v-5.6c0-1.4-.4-2.4-1.7-2.4-1.4 0-1.8 1-1.8 2.4V21h-4z" />
+  ),
+  Facebook: (
+    <path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.5V21z" />
+  ),
+  Instagram: (
+    <g fill="none" stroke="currentColor" strokeWidth="1.9">
+      <rect x="3.5" y="3.5" width="17" height="17" rx="4.8" />
+      <circle cx="12" cy="12" r="3.9" />
+      <circle cx="17.1" cy="6.9" r="1.1" fill="currentColor" stroke="none" />
+    </g>
+  ),
+  YouTube: (
+    <path fill="currentColor" fillRule="evenodd" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z" />
+  ),
+};
 import Link from "next/link";
 import { submitLead } from "@/lib/submitLead";
 import { track } from "@/lib/track";
@@ -254,8 +275,10 @@ export default function FooterClient({ latestGuides }: { latestGuides: FooterLin
           </a>
           <div className="fsoc" aria-label="Social profiles">
             {SOCIAL_PROFILES.map((p) => (
-              <a key={p.name} href={p.url} target="_blank" rel="noopener me">
-                {p.name}
+              <a key={p.name} href={p.url} target="_blank" rel="noopener me" aria-label={`Funnels That Print on ${p.name}`} title={p.name}>
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+                  {SOCIAL_ICONS[p.name]}
+                </svg>
               </a>
             ))}
           </div>

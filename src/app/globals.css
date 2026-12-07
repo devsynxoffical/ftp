@@ -5237,6 +5237,6 @@ main {
 @media (max-width:560px){.mexp-g{grid-template-columns:1fr}}
 
 /* Footer social profile links (7 Dec 2026) */
-.fsoc{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 4px}
-.fsoc a{font-size:14px;font-weight:500;color:#8a8a8a;transition:color .3s}
-.fsoc a:hover{color:var(--or)}
+.fsoc{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 6px}
+.fsoc a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.16);color:#cfcfcf;transition:color .3s,border-color .3s,background .3s,transform .3s}
+.fsoc a:hover,.fsoc a:focus-visible{color:#fff;border-color:var(--or);background:var(--or);transform:translateY(-2px)}
