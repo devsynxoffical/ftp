@@ -14,6 +14,8 @@ import { NOV19_PAGES } from "./services-nov19";
 import { AI_RECEPTIONIST_PAGES } from "./aiReceptionistNiches";
 import { ANSWERING_SERVICE_PAGES } from "./answeringService";
 import { GROWTH_PAGES } from "./growth";
+import { SEARCH_EXPERT_PAGES } from "./searchExperts";
+import { INTERNATIONAL_PAGES } from "./international";
 import { BLOG_POSTS } from "../blogPosts";
 import { CASE_INDUSTRIES } from "../caseIndustries";
 import { getCasePage } from "../casePages";
@@ -36,6 +38,8 @@ export const SEO_PAGES: SeoPage[] = [
   ...AI_RECEPTIONIST_PAGES,
   ...ANSWERING_SERVICE_PAGES,
   ...GROWTH_PAGES,
+  ...SEARCH_EXPERT_PAGES,
+  ...INTERNATIONAL_PAGES,
 ];
 
 const BY_PATH = new Map(SEO_PAGES.map((p) => [p.path, p]));

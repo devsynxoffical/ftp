@@ -25,7 +25,7 @@ const FULL_TEXT_PATHS = [
   "/ai-receptionist", "/ai-appointment-setter", "/speed-to-lead", "/gohighlevel-agency", "/gohighlevel-white-label",
   "/ai-receptionist/plumbers", "/ai-receptionist/hvac", "/ai-receptionist/real-estate", "/ai-receptionist/contractors",
   "/answering-service/law-firms", "/answering-service/medical-offices", "/ai-voice-agents/dental-clinics",
-  "/ai-answering-service/houston-tx", "/ai-answering-service/new-york-ny", "/vsl-funnels", "/webinar-funnels", "/quiz-funnels",
+  "/ai-answering-service/houston-tx", "/ai-answering-service/new-york-ny", "/seo-expert", "/aeo-expert", "/geo-expert", "/vsl-funnels", "/webinar-funnels", "/quiz-funnels",
   "/ai-voice-agents", "/crm-automation", "/ai-sales-funnels", "/lead-generation-agency", "/meta-conversions-api-setup",
   "/funnels-for/med-spas", "/funnels-for/pressure-washing", "/funnels-for/marketing-agencies", "/funnels-for/home-services",
   "/tools/cost-per-lead-calculator", "/tools/funnel-conversion-calculator", "/tools/roas-calculator",

@@ -36,6 +36,9 @@ export const SERVICE_COLUMNS: NavColumn[] = [
       { href: "/gohighlevel-agency", label: "GoHighLevel support" },
       { href: "/gohighlevel-white-label", label: "White label software" },
       { href: "/lead-reactivation", label: "Database reactivation" },
+      { href: "/seo-expert", label: "SEO expert" },
+      { href: "/aeo-expert", label: "AEO expert" },
+      { href: "/geo-expert", label: "GEO expert" },
     ],
   },
   {
