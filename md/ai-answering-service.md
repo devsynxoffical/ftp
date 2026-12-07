@@ -71,6 +71,14 @@ We work remotely with businesses across the US. These city pages cover local cal
 - [AI answering service in Houston, TX](https://www.funnelsthatprint.com/ai-answering-service/houston-tx)
 - [AI answering service in New York, NY](https://www.funnelsthatprint.com/ai-answering-service/new-york-ny)
 
+The United States is our main market. We also set the service up for businesses in these countries, with the script, hours and consent wording adapted to each one:
+
+- [AI answering service in the United Kingdom](https://www.funnelsthatprint.com/ai-answering-service/united-kingdom)
+- [AI answering service in Australia](https://www.funnelsthatprint.com/ai-answering-service/australia)
+- [AI answering service in Canada](https://www.funnelsthatprint.com/ai-answering-service/canada)
+- [AI answering service in Germany](https://www.funnelsthatprint.com/ai-answering-service/germany)
+- [AI answering service in the United Arab Emirates](https://www.funnelsthatprint.com/ai-answering-service/uae)
+
 ## Call answering service and inbound call center services
 
 A **call answering service** picks up your business calls when your team cannot. **Inbound call center services** are the larger version, with teams of agents handling high call volumes for support or sales. Both are usually staffed by people and billed by the minute or the call. An AI answering service covers the same ground for routine calls: it answers every call at once, books appointments and routes the rest. The price difference is shown in the comparison above, and the full breakdown is in our [answering service cost](https://www.funnelsthatprint.com/blog/answering-service-cost) guide.

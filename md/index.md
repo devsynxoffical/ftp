@@ -40,6 +40,9 @@ Funnels That Print is a sales funnel builder and sales funnel agency for service
 - [GoHighLevel support](https://www.funnelsthatprint.com/gohighlevel-agency)
 - [White label software](https://www.funnelsthatprint.com/gohighlevel-white-label)
 - [Database reactivation](https://www.funnelsthatprint.com/lead-reactivation)
+- [SEO expert](https://www.funnelsthatprint.com/seo-expert)
+- [AEO expert](https://www.funnelsthatprint.com/aeo-expert)
+- [GEO expert](https://www.funnelsthatprint.com/geo-expert)
 
 ### Funnels
 
