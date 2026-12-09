@@ -239,7 +239,7 @@ export const GROWTH_PAGES: SeoPage[] = [
       { q: "Do you run the ads as well?", a: "The funnel builder service covers the funnel, the follow-up and the tracking. Ad management is a separate service for clients who want it, and many clients run their own ads or use their existing media buyer. Either way, we set up conversion tracking so the ad platform receives leads, bookings and sales." },
       { q: "Which funnel types do you build?", a: "We build VSL funnels, quiz funnels, webinar funnels, low-ticket and self-liquidating offer funnels, application funnels and lead funnels with instant quote forms. The type follows the offer. A premium offer that needs explaining suits a VSL, while a local service usually converts better with a short quiz and a fast callback." },
     ],
-    related: ["/pricing", "/vsl-funnels", "/quiz-funnels", "/webinar-funnels", "/gohighlevel-agency", "/sales-funnel-audit", "/blog/best-funnel-builder-2026"],
+    related: ["/pricing", "/vsl-funnels", "/quiz-funnels", "/webinar-funnels", "/gohighlevel-agency", "/sales-funnel-audit", "/blog/best-funnel-builder-2026", "/seo-expert"],
     parent: SERVICES,
     updated: U,
   },
