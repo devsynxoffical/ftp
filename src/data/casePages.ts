@@ -731,17 +731,11 @@ export function getAllCaseSlugs(): string[] {
 export function getRelatedCases(slug: string, limit = 6): CaseIndexEntry[] {
   const self = CASE_INDEX.find((c) => c.slug === slug);
   if (!self) return [];
-  const peers = CASE_INDEX.filter((c) => c.industry === self.industry);
-  const at = peers.findIndex((c) => c.slug === slug);
-  const out: CaseIndexEntry[] = [];
-  for (let step = 1; out.length < limit && step < peers.length; step++) {
-    for (const k of [at + step, at - step]) {
-      const c = peers[(k + peers.length) % peers.length];
-      if (c && c.slug !== slug && !out.includes(c)) out.push(c);
-      if (out.length >= limit) break;
-    }
-  }
-  return out;
+  const all = CASE_INDEX.filter((c) => c.industry === self.industry);
+  const at = all.findIndex((c) => c.slug === slug);
+  // Nearest neighbors, wrapping; indexed (featured) cases first so the kept pages link to each other.
+  const near = [...all.slice(at + 1), ...all.slice(0, at)];
+  return [...near.filter((c) => FEATURED_CASE_SLUGS.has(c.slug)), ...near.filter((c) => !FEATURED_CASE_SLUGS.has(c.slug))].slice(0, limit);
 }
 
 /** Previous and next case within the same industry (wrapping). */

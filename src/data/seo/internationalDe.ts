@@ -89,7 +89,7 @@ export const INTERNATIONAL_DE_PAGES: SeoPage[] = [
       { q: "Arbeiten Sie auf Deutsch?", a: "Unser Team arbeitet auf Englisch. Der Assistent selbst kann auf Deutsch eingerichtet werden, und der Leitfaden wird übersetzt und mit Muttersprachlern getestet. Wenn Sie einen deutschsprachigen Projektleiter oder Verträge auf Deutsch brauchen, sagen Sie es uns im ersten Gespräch, damit wir offen sagen können, ob wir passen." },
       { q: "Wird der Preis in Euro berechnet?", a: "Die Einrichtung wird in US-Dollar berechnet: 999, 1.499 oder 1.999 US-Dollar als einmaliger Festpreis. Ihre Bank oder Kreditkarte rechnet die Zahlung zum Tageskurs in Euro um. Gesprächsminuten rechnet die Sprachplattform nach ihrem Nutzungstarif ab, und wir berechnen keine monatliche Gebühr." },
     ],
-    related: ["/ai-answering-service/germany", "/ai-answering-service", "/ai-receptionist", "/after-hours-answering-service"],
+    related: ["/ai-answering-service/germany", "/ai-answering-service", "/ai-receptionist", "/after-hours-answering-service", "/ai-answering-service/united-kingdom", "/ai-answering-service/uae"],
     parent: { name: "AI answering service", path: "/ai-answering-service" },
     updated: "2026-12-07",
   },

@@ -287,7 +287,7 @@ export const GROWTH_SERVICE_PAGES: SeoPage[] = [
       { q: "Can my team implement the fixes ourselves?", a: "Yes. The fix plan is written so an in-house marketer or VA can handle the simpler items, such as shortening a form or adding reminders. Larger items like rebuilding a page, setting up the Conversions API or adding an AI appointment setter can be done by us as a separate project." },
       { q: "Do you audit eCommerce funnels too?", a: "Yes. For stores we review product and landing pages, offers and bundles, checkout friction, order bumps and upsells, abandoned cart flows and purchase tracking with value. The leaks differ from lead generation, but the method of measuring every step and fixing the costliest first is the same." },
     ],
-    related: ["/speed-to-lead", "/ai-appointment-setter", "/meta-conversions-api-setup", "/tools/no-show-cost-calculator", "/templates/funnel-kpi-dashboard", "/landing-page-design", "/blog/reduce-sales-call-no-show-rate-reminder-automation"],
+    related: ["/speed-to-lead", "/ai-appointment-setter", "/meta-conversions-api-setup", "/tools/no-show-cost-calculator", "/templates/funnel-kpi-dashboard", "/landing-page-design", "/blog/reduce-sales-call-no-show-rate-reminder-automation", "/seo-expert", "/aeo-expert", "/geo-expert"],
     parent: HUB,
     updated: U,
   },
