@@ -94,7 +94,7 @@ A fully human service such as PATLive lists $349 a month for 200 minutes as of N
 
 ### Can a dental answering service book appointments?
 
-Yes. It offers real openings from your schedule, books new and existing patients, sends confirmations and reminders, and rebooks no-shows.
+Yes. It offers real openings from your schedule, books new and existing patients, sends confirmations and reminders, and rebooks no-shows. It answers during treatment hours, at lunch and after closing, and it never gives clinical advice. Anything it cannot handle is passed to the front desk with a summary.
 
 ## Next step
 

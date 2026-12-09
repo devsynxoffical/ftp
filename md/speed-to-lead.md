@@ -96,15 +96,15 @@ Not when the lead has just asked to be contacted and the message is short, perso
 
 ### What is a good lead response time?
 
-Under one minute for a new form lead. In our campaigns the contact rate was 84% in the first minute and 27% after an hour, so every minute of delay costs conversations.
+Under one minute for a new form lead. In our campaigns the contact rate was 84% in the first minute and 27% after an hour, so every minute of delay costs conversations. A first reply by text or call inside five minutes is the minimum to aim for.
 
 ### How much does speed to lead automation cost?
 
-It is part of our builds, which are a one-time $999, $1,499 or $1,999 depending on scope. Texts, calls and CRM software are paid directly to the platform. Most builds are live in 5 to 10 business days.
+It is part of our builds, which are a one-time $999, $1,499 or $1,999 depending on scope. Texts, calls and CRM software are paid directly to the platform. Most builds are live in 5 to 10 business days. There is no monthly fee from us.
 
 ### What is missed call text back?
 
-When someone calls your business line and nobody answers, the system sends them a text within seconds asking how you can help. It keeps the conversation alive instead of losing the caller to the next company on their list.
+When someone calls your business line and nobody answers, the system sends them a text within seconds asking how you can help. It keeps the conversation alive instead of losing the caller to the next company on their list. Replies land in your CRM.
 
 ## Next step
 

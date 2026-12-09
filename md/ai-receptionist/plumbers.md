@@ -86,19 +86,19 @@ No. Many of our home service clients are owner-operators. The receptionist answe
 
 ### Will customers mind talking to an AI?
 
-Most care far more about getting through and getting a time booked than about who answers. The receptionist says it is an AI assistant for your business, and anyone who wants a person is transferred or promised a callback.
+Most care far more about getting through and getting a time booked than about who answers. The receptionist says it is an AI assistant for your business, and anyone who wants a person is transferred or promised a callback. We do not hide that it is AI.
 
 ### Can it take a deposit or card payment?
 
-We do not set receptionists up to take card details by voice. If you take deposits, the receptionist can text a secure payment link from your existing payment provider after the booking.
+We do not set receptionists up to take card details by voice. If you take deposits, the receptionist can text a secure payment link from your existing payment provider after the booking. Card numbers are never read out or stored in the call.
 
 ### What if a caller is outside my service area?
 
-It checks the ZIP code against your service area. Callers outside it are told politely, and you can choose to have it refer them on, take their details anyway or offer an out-of-area fee.
+It checks the ZIP code against your service area. Callers outside it are told politely, and you can choose to have it refer them on, take their details anyway or offer an out-of-area fee. You give us the ZIP code list on the kickoff call.
 
 ### How quickly can I go live?
 
-Five to ten business days, including at least 50 test calls covering emergencies, quotes, wrong numbers and unclear callers. Your real line is only forwarded once the test calls pass.
+Five to ten business days, including at least 50 test calls covering emergencies, quotes, wrong numbers and unclear callers. Your real line is only forwarded once the test calls pass. The work starts with a kickoff call about how you handle calls today.
 
 ### How much does a plumbing answering service cost?
 
@@ -106,7 +106,7 @@ A fully human service such as PATLive lists $349 a month for 200 minutes as of N
 
 ### Is an answering service for plumbers worth it?
 
-It is worth it when calls arrive while you are on a job and callers who reach voicemail ring the next plumber. One extra booked job a month usually covers the running cost.
+It is worth it when calls arrive while you are on a job and callers who reach voicemail ring the next plumber. One extra booked job a month usually covers the running cost. If you already answer nearly every call yourself, you may not need it.
 
 ## Next step
 

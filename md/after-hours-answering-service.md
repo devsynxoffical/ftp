@@ -82,27 +82,27 @@ Our AI after hours answering is a one-time build in the $1,999 complete suite, w
 
 ### Can an after hours answering service book appointments?
 
-Ours can. It checks your live calendar, offers open times, books the job and sends a text confirmation, so night and weekend callers do not wait until morning.
+Ours can. It checks your live calendar, offers open times, books the job and sends a text confirmation, so night and weekend callers do not wait until morning. The booking appears in your CRM with a call summary, so your team sees it first thing.
 
 ### What is a 24/7 answering service?
 
-It is a service that answers your business calls at any hour, including nights, weekends and holidays. With AI there is no shift pattern: the same assistant answers at 3 pm and 3 am.
+It is a service that answers your business calls at any hour, including nights, weekends and holidays. With AI there is no shift pattern: the same assistant answers at 3 pm and 3 am. It can also book appointments and transfer urgent calls at any of those hours.
 
 ### How are emergencies handled after hours?
 
-You set the rules. Calls that match them are transferred to the on-call phone, then a backup number. If nobody answers, the AI takes full details and alerts your team by text.
+You set the rules. Calls that match them are transferred to the on-call phone, then a backup number. If nobody answers, the AI takes full details and alerts your team by text. The caller is told what happens next, so they are not left guessing.
 
 ### Do I need a new phone number?
 
-No. You keep your number and forward calls to the AI after closing time or when nobody answers. Forwarding rules can change by time of day.
+No. You keep your number and forward calls to the AI after closing time or when nobody answers. Forwarding rules can change by time of day. Your staff keep answering during the day, and you can switch forwarding off yourself at any time.
 
 ### Is an after hours virtual receptionist different from an answering service?
 
-The terms overlap. A virtual receptionist usually means a person answering remotely, while an answering service can be human or AI. Ours is AI with transfer to a person when a call needs one.
+The terms overlap. A virtual receptionist usually means a person answering remotely, while an answering service can be human or AI. Ours is AI with transfer to a person when a call needs one. Both can cover nights and weekends.
 
 ### How fast can after hours answering be set up?
 
-Most builds are live in 5 to 10 business days, including the script, the knowledge base, emergency rules, calendar connection and test calls.
+Most builds are live in 5 to 10 business days, including the script, the knowledge base, emergency rules, calendar connection and test calls. It starts with a kickoff call where we map how your after-hours calls are handled today, and nothing goes live until the test calls pass.
 
 ## Next step
 

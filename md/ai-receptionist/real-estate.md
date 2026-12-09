@@ -89,7 +89,7 @@ Yes, from the listing details you approve: price, bedrooms, bathrooms, square fo
 
 ### Can it book showings?
 
-Yes. It offers showing slots from the listing agent's calendar, respects any showing instructions you set, and texts the buyer a confirmation and reminder. You can require pre-approval before it books a private showing.
+Yes. It offers showing slots from the listing agent's calendar, respects any showing instructions you set, and texts the buyer a confirmation and reminder. You can require pre-approval before it books a private showing. The agent gets a summary before the showing.
 
 ### Is an AI receptionist the same as an AI appointment setter?
 
@@ -97,15 +97,15 @@ No. The receptionist answers people who call you. An AI appointment setter calls
 
 ### Will it work for a whole brokerage?
 
-Yes. Calls can be routed by listing, by area or by round-robin across agents, with separate calendars and an office line for everything else. Brokers see a summary of every call across the team.
+Yes. Calls can be routed by listing, by area or by round-robin across agents, with separate calendars and an office line for everything else. Brokers see a summary of every call across the team. New agents can be added to the rotation without rebuilding the system.
 
 ### Does it handle fair housing correctly?
 
-It answers every caller from the same approved script and is set up not to discuss protected characteristics or steer callers. Your broker approves the script before launch, and you keep a record of every conversation.
+It answers every caller from the same approved script and is set up not to discuss protected characteristics or steer callers. Your broker approves the script before launch, and you keep a record of every conversation. This is general information, not legal advice.
 
 ### How fast can it go live?
 
-Five to ten business days: we write the scripts for buyers, sellers and listing questions, load your listings, connect calendars and transfer numbers, and run at least 50 test calls before your number is forwarded.
+Five to ten business days: we write the scripts for buyers, sellers and listing questions, load your listings, connect calendars and transfer numbers, and run at least 50 test calls before your number is forwarded. You approve the scripts before any real caller hears them.
 
 ### How much does a real estate answering service cost?
 

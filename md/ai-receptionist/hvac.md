@@ -96,7 +96,7 @@ It handles the first minute: it recognises emergency keywords, gives approved sa
 
 ### Will customers know they are talking to AI?
 
-Yes. The greeting says it is your company's AI assistant. Callers mostly care that someone answers, understands the problem and books a time. Anyone who asks for a person is transferred or promised a callback straight away.
+Yes. The greeting says it is your company's AI assistant. Callers mostly care that someone answers, understands the problem and books a time. Anyone who asks for a person is transferred or promised a callback straight away. We do not hide that it is AI.
 
 ### Can it book into ServiceTitan or Housecall Pro?
 
@@ -108,7 +108,7 @@ The AI receptionist answers many calls at the same time, so callers are not left
 
 ### Can it quote prices for repairs or new systems?
 
-Only what you approve. Most HVAC companies let it quote a diagnostic or trip fee and a maintenance plan price, and book an in-home estimate for replacements. It never invents a price that is not in the script.
+Only what you approve. Most HVAC companies let it quote a diagnostic or trip fee and a maintenance plan price, and book an in-home estimate for replacements. It never invents a price that is not in the script. If a caller pushes for a number, it offers the estimate visit.
 
 ### How long does setup take?
 
@@ -120,7 +120,7 @@ A fully human service such as PATLive lists $349 a month for 200 minutes as of N
 
 ### Does an HVAC answering service cover after hours?
 
-Yes. It answers nights, weekends and holidays, books routine calls for the next open window and transfers true emergencies such as no heat in winter to the on-call tech.
+Yes. It answers nights, weekends and holidays, books routine calls for the next open window and transfers true emergencies such as no heat in winter to the on-call tech. You decide which problems count as emergencies, and you can change the list by season.
 
 ## Next step
 

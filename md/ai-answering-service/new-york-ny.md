@@ -52,19 +52,19 @@ Yes, for booking and common questions. It books consults, answers questions abou
 
 ### Can it route calls by borough?
 
-Yes. The agent asks where the caller is or where the job is, then books the right location, agent or crew. Multi-location clinics can have a separate calendar for each site.
+Yes. The agent asks where the caller is or where the job is, then books the right location, agent or crew. Multi-location clinics can have a separate calendar for each site. You tell us the boroughs and neighborhoods each one covers on the kickoff call.
 
 ### Does it answer in Eastern time and on weekends?
 
-Yes. It follows your New York hours and booking rules in Eastern time and keeps answering nights, weekends and holidays, when many New Yorkers finally have time to call.
+Yes. It follows your New York hours and booking rules in Eastern time and keeps answering nights, weekends and holidays, when many New Yorkers finally have time to call. Urgent calls are transferred to the person you choose at any hour.
 
 ### Can I keep my 212 or 718 number?
 
-Yes. You keep your existing number and forward unanswered or after-hours calls to the AI. Your staff can still answer during the day, and the AI picks up whatever they miss.
+Yes. You keep your existing number and forward unanswered or after-hours calls to the AI. Your staff can still answer during the day, and the AI picks up whatever they miss. Nothing is ported, and you can switch forwarding off yourself at any time.
 
 ### How is this different from a New York virtual receptionist company?
 
-A virtual receptionist company uses people who take messages or follow a script, usually billed by the minute. Our AI books the appointment during the call and is a one-time build, with call minutes paid to the voice platform.
+A virtual receptionist company uses people who take messages or follow a script, usually billed by the minute. Our AI books the appointment during the call and is a one-time build, with call minutes paid to the voice platform. There is no monthly fee from us.
 
 ## Next step
 

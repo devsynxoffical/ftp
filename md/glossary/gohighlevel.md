@@ -71,7 +71,7 @@ Yes. GoHighLevel includes a full CRM with contacts, tags, custom fields, pipelin
 
 ### What is the difference between GoHighLevel and HighLevel?
 
-None. HighLevel is the company and product name, and GoHighLevel comes from its original domain. GHL is the common abbreviation. The GHL CRM, HighLevel CRM and GoHighLevel CRM all refer to the same platform.
+None. HighLevel is the company and product name, and GoHighLevel comes from its original domain. GHL is the common abbreviation. The GHL CRM, HighLevel CRM and GoHighLevel CRM all refer to the same platform. Search results and tutorials use the names interchangeably.
 
 ### How much does GoHighLevel cost?
 
@@ -87,7 +87,7 @@ It has a steep learning curve because it does so much. Most teams only use a few
 
 ### Can GoHighLevel replace ClickFunnels?
 
-For lead generation funnels, yes, and it adds SMS, calendars and a CRM. For complex info product funnels with many upsells, ClickFunnels is still more polished. Our ClickFunnels alternatives comparison covers when each one fits.
+For lead generation funnels, yes, and it adds SMS, calendars and a CRM. For complex info product funnels with many upsells, ClickFunnels is still more polished. Our ClickFunnels alternatives comparison covers when each one fits. Many businesses use only one of them.
 
 ## Next step
 

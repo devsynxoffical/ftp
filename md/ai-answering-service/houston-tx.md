@@ -51,23 +51,23 @@ We set up the service for businesses across Greater Houston, including Sugar Lan
 
 ### Is there an answering service in Houston that books appointments?
 
-Yes. Our AI answering service answers Houston calls 24/7 and books the appointment in your live calendar during the call, then texts you a summary. Traditional message services pass on a message that someone still has to return.
+Yes. Our AI answering service answers Houston calls 24/7 and books the appointment in your live calendar during the call, then texts you a summary. Traditional message services pass on a message that someone still has to return. That saves a callback.
 
 ### Does the AI work in Central time and after hours?
 
-Yes. It follows your Houston business hours and booking rules in Central time, and after hours it keeps answering and booking, or routes true emergencies to your on-call phone.
+Yes. It follows your Houston business hours and booking rules in Central time, and after hours it keeps answering and booking, or routes true emergencies to your on-call phone. The clock change is handled automatically, so bookings stay correct all year.
 
 ### Can it handle calls in Spanish?
 
-Houston callers speak many languages, so we plan for it in the script. Tell us which languages your customers use on the kickoff call and we will confirm what the voice platform supports for your setup before launch.
+Houston callers speak many languages, so we plan for it in the script. Tell us which languages your customers use on the kickoff call and we will confirm what the voice platform supports for your setup before launch. Unclear calls are transferred to your team.
 
 ### Do I need a Houston phone number for it?
 
-No. You keep your existing 713, 281, 832 or other number and forward unanswered or after-hours calls to the AI. If you want a separate number for ads or tracking, we can add one.
+No. You keep your existing 713, 281, 832 or other number and forward unanswered or after-hours calls to the AI. If you want a separate number for ads or tracking, we can add one. Either way, callers see the number they already know.
 
 ### Can it cover several service areas across the Houston metro?
 
-Yes. The agent asks for the zip code early, checks it against the areas you serve, and books the right crew or tells the caller politely when the address is outside your area.
+Yes. The agent asks for the zip code early, checks it against the areas you serve, and books the right crew or tells the caller politely when the address is outside your area. You give us the list of zip codes on the kickoff call.
 
 ## Next step
 

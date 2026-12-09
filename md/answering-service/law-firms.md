@@ -82,11 +82,11 @@ A **legal answering service** or **attorney answering service** is the same thin
 
 ### What is a legal intake answering service?
 
-It is a service that answers calls from potential clients, asks the firm's intake questions and passes the details to the firm, usually with a booked consultation. Ours is AI-powered and follows only the questions your firm approves.
+It is a service that answers calls from potential clients, asks the firm's intake questions and passes the details to the firm, usually with a booked consultation. Ours is AI-powered and follows only the questions your firm approves. It gives no legal advice.
 
 ### Can an AI receptionist for law firms give legal advice?
 
-No. It collects facts, books the consultation and hands off to your team. It does not assess cases, quote outcomes or advise callers.
+No. It collects facts, books the consultation and hands off to your team. It does not assess cases, quote outcomes or advise callers. If a caller asks for advice, it explains that an attorney will discuss the matter in the consultation and offers to book it.
 
 ### How much does an answering service for law firms cost?
 
@@ -94,15 +94,15 @@ Ours is a one-time build in the $1,999 complete suite, with call minutes usually
 
 ### Does it answer after hours and on weekends?
 
-Yes. It answers at any hour, completes intake and books the consultation for the next available time, with urgent matters transferred to the on-call person.
+Yes. It answers at any hour, completes intake and books the consultation for the next available time, with urgent matters transferred to the on-call person. Your firm defines what counts as urgent, such as an arrest or a filing deadline.
 
 ### Can it check for conflicts of interest?
 
-It can collect the names of the other parties so your staff can run the check before the consultation. It does not run the conflict check itself.
+It can collect the names of the other parties so your staff can run the check before the consultation. It does not run the conflict check itself. The names are logged in the intake record, and the consultation can be held as provisional until your staff clear it.
 
 ### How long does setup take?
 
-Most builds are live in 5 to 10 business days: intake questions, urgency rules, calendar and CRM connection, and test calls before the firm's line is forwarded.
+Most builds are live in 5 to 10 business days: intake questions, urgency rules, calendar and CRM connection, and test calls before the firm's line is forwarded. An attorney at your firm approves the intake script before any real caller hears it.
 
 ## Next step
 

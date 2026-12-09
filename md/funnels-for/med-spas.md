@@ -76,31 +76,31 @@ Cost per lead and per booking depend on your treatment and city, so treat these 
 
 ### How do med spas get more clients?
 
-Paid ads with a clear intro offer, fast follow-up and online booking with deposits bring the most predictable flow of new clients.
+Paid ads with a clear intro offer, fast follow-up and online booking with deposits bring the most predictable flow of new clients. Reactivation messages to past clients and referral rewards add bookings at low cost, and reminders protect the appointments you already have.
 
 ### What are good med spa marketing ideas?
 
-Seasonal treatment offers, before-and-after content with consent, referral rewards, and reactivation messages to past clients.
+Seasonal treatment offers, before-and-after content with consent, referral rewards, and reactivation messages to past clients. Choose one treatment per campaign, state the price clearly, and send every enquiry to online booking with a deposit so interest becomes an appointment right away.
 
 ### How much does med spa lead generation cost?
 
-Our funnel builds start at $999, plus your ad spend. Cost per lead and per booking depend on your treatment and city.
+Our funnel builds start at $999, plus your ad spend. Cost per lead and per booking depend on your treatment and city. Our published med spa case studies show what real campaigns paid, and we do not promise a fixed cost per lead before testing.
 
 ### How do I reduce no-shows at my med spa?
 
-Take a small deposit at booking and send SMS reminders the day before and on the day.
+Take a small deposit at booking and send SMS reminders the day before and on the day. Make rescheduling easy with a link in the reminder, and follow up no-shows the same day with an offer to rebook, so the slot is not lost twice.
 
 ### What is the best intro offer for a med spa?
 
-One treatment people already understand, at a clear price that removes hesitation: a first injectable session, a facial, an intro laser package or a consultation with a credit toward treatment. Use the first visit to build a treatment plan.
+One treatment people already understand, at a clear price that removes hesitation: a first injectable session, a facial, an intro laser package or a consultation with a credit toward treatment. Use the first visit to build a treatment plan. Keep it to one offer.
 
 ### How long does it take to launch a med spa funnel?
 
-Most builds are live in 5 to 10 business days: intro offer page, booking calendar with deposit, reminders and tracking.
+Most builds are live in 5 to 10 business days: intro offer page, booking calendar with deposit, reminders and tracking. The work starts with a kickoff call about your treatments, prices and booking rules, and we test the full booking path before ads go live.
 
 ### Do med spa ads need special compliance?
 
-Yes. Ad copy should not imply the viewer has a condition, before-and-after images must follow Meta's personal health policies, and treatment or health details should never be sent to ad platforms in events or URLs.
+Yes. Ad copy should not imply the viewer has a condition, before-and-after images must follow Meta's personal health policies, and treatment or health details should never be sent to ad platforms in events or URLs. This is general information, not legal advice.
 
 ### How do I track which med spa ads bring paying clients?
 

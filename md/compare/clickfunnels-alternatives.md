@@ -80,7 +80,7 @@ There is no one-click export between platforms, so pages are rebuilt. Copy, imag
 
 ### Which ClickFunnels alternative is best for courses?
 
-Kajabi is the strongest for courses, memberships and community, while Systeme.io is the budget option with courses included even on lower plans. ClickFunnels and GoHighLevel can host courses too, but course delivery is not their core strength.
+Kajabi is the strongest for courses, memberships and community, while Systeme.io is the budget option with courses included even on lower plans. ClickFunnels and GoHighLevel can host courses too, but course delivery is not their core strength. Check each plan's limits first.
 
 ### Do I need a funnel builder at all?
 
