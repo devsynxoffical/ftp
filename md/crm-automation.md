@@ -1,9 +1,9 @@
-# GoHighLevel CRM setup with pipelines, reminders and automation
+# CRM automation and GoHighLevel CRM setup with pipelines and reminders
 
 URL: https://www.funnelsthatprint.com/crm-automation
 Last updated: 2026-12-01
 
-We set up the **GoHighLevel CRM**, also written Go High Level CRM, for businesses that sell through booked calls: pipeline stages that match how you sell, lead routing, appointment reminders, nurture sequences and reactivation. Every workflow moves leads from first contact to closed deal without manual chasing. We also work as a CRM automation agency on other CRMs, including HubSpot, but most of our builds run on GoHighLevel.
+We build **CRM automation** on the **GoHighLevel CRM**, also written Go High Level CRM, for businesses that sell through booked calls: pipeline stages that match how you sell, lead routing, appointment reminders, nurture sequences and reactivation. Every workflow moves leads from first contact to closed deal without manual chasing. We also work as a CRM automation agency on other CRMs, including HubSpot, but most of our builds run on GoHighLevel.
 
 ## What is GoHighLevel CRM?
 

@@ -49,6 +49,30 @@ The AI answering service is part of our complete suite: a one-time $1,999 for th
 
 Setup takes 5 to 10 business days: a kickoff call to map how your calls go today, a script and knowledge base, calendar and CRM connection, and internal test calls before the agent speaks to a real customer.
 
+## AI answering service pricing: setup, monthly and per minute
+
+Most answering services charge a monthly plan plus a rate per minute. Ours is priced differently, so here is each part on its own line.
+
+| Cost | What you pay | Paid to |
+| --- | --- | --- |
+| Setup | One-time $1,999 for the complete suite: funnel, CRM, AI receptionist and automations | Funnels That Print |
+| Per month | No monthly fee from us. You keep your own CRM subscription; GoHighLevel plans start at $97 a month as listed in November 2026 | Your CRM provider |
+| Per minute | Call minutes at the voice platform's usage rates, with no markup from us. We confirm the current rate for your setup on the kickoff call | The voice platform |
+
+Because the build is yours, the monthly cost does not rise when we are no longer involved. All build prices are on the [pricing page](https://www.funnelsthatprint.com/pricing).
+
+## An AI receptionist for small business, connected to your CRM and calendar
+
+An **AI receptionist for small business** is only useful if the booking lands where your team already works. We build the agent inside GoHighLevel, so the phone, the calendar and the pipeline are one system:
+
+- **Calendar.** The agent reads live availability from your GoHighLevel calendar and books into it. Google and Outlook calendars can sync with that calendar, so personal appointments block the slot.
+- **Contact record.** Every caller becomes a contact with the call summary, the recording and the answers to your qualifying questions.
+- **Pipeline.** A booked call moves the contact to the right stage, and a call that did not book starts a follow-up sequence.
+- **Reminders.** Text and email reminders go out before the appointment to cut no-shows.
+- **Your phone number.** You keep your existing number and forward calls to the agent when you are busy or closed.
+
+The workflows behind this are described on our [CRM automation](https://www.funnelsthatprint.com/crm-automation) page. If you already use another CRM, tell us on the kickoff call and we will say plainly whether we can connect it.
+
 ## Who uses an AI phone answering service
 
 It works best for businesses where the phone call is the sale and a missed call goes to a competitor:
@@ -91,6 +115,22 @@ A **call answering service** picks up your business calls when your team cannot.
 
 ## Frequently asked questions
 
+### Can the AI receptionist book appointments?
+
+Yes. The AI receptionist checks your live calendar during the call, offers the caller open times and books the appointment before hanging up. The caller gets a text confirmation, and your team gets a summary in the CRM. If no time suits the caller, the agent books a callback for your team to handle.
+
+### Does an AI answering service work after hours?
+
+Yes. It answers at night, on weekends and on holidays in the same way it does during the day, with no extra charge from us for after-hours calls. You decide which after-hours calls are booked for the next working day and which are transferred to the person on call.
+
+### Which phone systems does it work with?
+
+It works with any business number that supports call forwarding, which covers most landlines, mobile numbers and internet phone systems. You keep your number and forward calls when the line is busy, unanswered or closed. We check forwarding on your carrier during setup, before the agent takes a real call.
+
+### How does the AI answering service handle emergencies?
+
+You define what counts as urgent, such as no heat, a burst pipe or a caller in distress. The agent recognizes those calls from your rules and transfers them to the on-call person right away, with a text summary. It is not a replacement for 911, and it tells callers with a life-threatening emergency to call 911.
+
 ### How much does an AI answering service cost?
 
 Our AI answering service is included in the $1,999 complete suite, a one-time build that also covers the funnel, CRM and automations. After launch you pay the voice platform directly for call minutes. A live service such as PATLive lists $99 a month for 50 minutes as of November 2026.
@@ -105,11 +145,11 @@ We set the agent to introduce itself as an AI assistant for your business. Calle
 
 ### Do I keep my business phone number?
 
-Yes. Most clients keep their number and forward unanswered or after-hours calls to the AI answering service. Forwarding rules can change by time of day, so your staff still take calls during business hours.
+Yes. Most clients keep their number and forward unanswered or after-hours calls to the AI answering service. Forwarding rules can change by time of day, so your staff still take calls during business hours. Nothing is ported or transferred, and you can switch forwarding off yourself at any time.
 
 ### How long does setup take?
 
-Most builds are live in 5 to 10 business days, including the script, the knowledge base, calendar and CRM connection, and test calls before the agent answers real customers.
+Most builds are live in 5 to 10 business days, including the script, the knowledge base, calendar and CRM connection, and test calls before the agent answers real customers. It starts with a kickoff call where we map how your calls are handled today.
 
 ### What happens with calls the AI cannot handle?
 

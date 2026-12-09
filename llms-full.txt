@@ -20,7 +20,7 @@
 ## Services
 - [AI sales funnels that qualify leads before they reach your calendar](https://www.funnelsthatprint.com/ai-sales-funnels): AI sales funnels that qualify every lead with interactive questions and AI voice or chat follow-up within 60 seconds, then book qualified calls for you.
 - [GoHighLevel support for setup, fixes and automation](https://www.funnelsthatprint.com/gohighlevel-agency): GoHighLevel support from a done-for-you team: account setup, broken workflow fixes, automation, snapshots and white label, at a fixed one-time price.
-- [GoHighLevel CRM setup with pipelines, reminders and automation](https://www.funnelsthatprint.com/crm-automation): GoHighLevel CRM setup done for you: pipelines, lead routing, reminders, nurture and reactivation workflows, built in your own account in 5 to 10 days.
+- [CRM automation and GoHighLevel CRM setup with pipelines and reminders](https://www.funnelsthatprint.com/crm-automation): CRM automation done for you on GoHighLevel: pipelines, lead routing, reminders, nurture and reactivation, built in your own account in 5 to 10 days.
 - [AI outbound calling that reaches every new lead within a minute](https://www.funnelsthatprint.com/ai-voice-agents): AI outbound calling that phones each new lead within 60 seconds, asks your qualifying questions and books the call in your CRM, from $0.10 a minute.
 - [An AI Appointment Setter That Books Qualified Calls 24/7](https://www.funnelsthatprint.com/ai-appointment-setter): AI appointment setter that replies in seconds, qualifies leads and books calls 24/7. Running cost roughly $3 to $9 per booked appointment in our builds.
 - [Speed to lead automation: every lead contacted in under a minute](https://www.funnelsthatprint.com/speed-to-lead): Speed to lead automation that texts, calls and emails new leads within 60 seconds, with missed-call text-back and a 5-day nurture for unreached leads.
@@ -46,7 +46,7 @@
 - [Plumbing Answering Service for Emergency and Routine Calls](https://www.funnelsthatprint.com/ai-receptionist/plumbers): Plumbing answering service that answers every call 24/7, triages burst pipes and backups, books the job and texts back missed callers within seconds.
 - [Answering service for contractors that books estimates 24/7](https://www.funnelsthatprint.com/ai-receptionist/contractors): Answering service for contractors that picks up every call, qualifies the project, books on-site estimates and texts back missed callers, 24/7.
 - [Real Estate Answering Service That Qualifies Every Lead](https://www.funnelsthatprint.com/ai-receptionist/real-estate): Real estate answering service that answers listing and sign calls 24/7, qualifies buyers and sellers, books showings and logs every lead in your CRM.
-- [An AI answering service that books the call, not just the message](https://www.funnelsthatprint.com/ai-answering-service): AI answering service that picks up every call 24/7, answers questions and books the appointment instead of taking a message. Built in 5 to 10 days.
+- [An AI answering service that books the call, not just the message](https://www.funnelsthatprint.com/ai-answering-service): AI answering service for small business: an AI receptionist answers every call 24/7, handles questions and books the appointment. Live in 5 to 10 days.
 - [After Hours Answering Service That Books Jobs Overnight](https://www.funnelsthatprint.com/after-hours-answering-service): After hours answering service that picks up nights, weekends and holidays, books jobs into your calendar and routes emergencies to the on-call person.
 - [Answering Service for Law Firms That Captures Every Intake](https://www.funnelsthatprint.com/answering-service/law-firms): Answering service for law firms that answers every call 24/7, runs your intake questions, screens urgency and books the consult with your team.
 - [Pricing for AI Receptionist, Answering and Funnel Builds](https://www.funnelsthatprint.com/pricing): AI receptionist pricing and funnel packages: one-time builds at $999, $1,499 and $1,999, usage from $0.10 a minute and no monthly fee from us.
@@ -177,18 +177,18 @@ A: Most of our funnels are live in 5 to 10 business days after the kickoff call.
 Q: Do I own the funnel after it is built?
 A: Yes. We build inside your own ClickFunnels or GoHighLevel account, so the pages, copy, workflows, contacts and data are yours. There is no lock-in and no license fee to us. If you later move to another team or manage it yourself, nothing needs to be transferred or bought back.
 
-### AI Answering Service That Books Calls | Funnels That Print
+### AI Answering Service for Small Business | Funnels That Print
 URL: https://www.funnelsthatprint.com/ai-answering-service
 Last updated: 2026-12-01
 What is an AI answering service? An AI answering service is a voice agent that answers your business phone 24/7, handles common questions, qualifies the caller and books an appointment in your live calendar, then texts your team a summary. Unlike a human message service, it never puts callers on hold and books the job during the call. Our build is included in the $1,999 complete suite and goes live in 5 to 10 business days.
-Q: How much does an AI answering service cost?
-A: Our AI answering service is included in the $1,999 complete suite, a one-time build that also covers the funnel, CRM and automations. After launch you pay the voice platform directly for call minutes. A live service such as PATLive lists $99 a month for 50 minutes as of November 2026.
-Q: Is an AI answering service better than a live answering service?
-A: It is better for volume, after-hours calls and calls that should end in a booking, because it answers every call at once and books during the call. A live service is better for sensitive or complex conversations. Many businesses route routine calls to the AI and transfer the rest to a person.
-Q: Can callers tell it is AI?
-A: We set the agent to introduce itself as an AI assistant for your business. Callers mostly care that they get a fast answer and a booked time, and anyone who asks for a person is transferred or offered a callback.
-Q: Do I keep my business phone number?
-A: Yes. Most clients keep their number and forward unanswered or after-hours calls to the AI answering service. Forwarding rules can change by time of day, so your staff still take calls during business hours.
+Q: Can the AI receptionist book appointments?
+A: Yes. The AI receptionist checks your live calendar during the call, offers the caller open times and books the appointment before hanging up. The caller gets a text confirmation, and your team gets a summary in the CRM. If no time suits the caller, the agent books a callback for your team to handle.
+Q: Does an AI answering service work after hours?
+A: Yes. It answers at night, on weekends and on holidays in the same way it does during the day, with no extra charge from us for after-hours calls. You decide which after-hours calls are booked for the next working day and which are transferred to the person on call.
+Q: Which phone systems does it work with?
+A: It works with any business number that supports call forwarding, which covers most landlines, mobile numbers and internet phone systems. You keep your number and forward calls when the line is busy, unanswered or closed. We check forwarding on your carrier during setup, before the agent takes a real call.
+Q: How does the AI answering service handle emergencies?
+A: You define what counts as urgent, such as no heat, a burst pipe or a caller in distress. The agent recognizes those calls from your rules and transfers them to the on-call person right away, with a text summary. It is not a replacement for 911, and it tells callers with a life-threatening emergency to call 911.
 
 ### After Hours Answering Service: 24/7 AI Call Answering
 URL: https://www.funnelsthatprint.com/after-hours-answering-service
@@ -476,7 +476,7 @@ A: Yes, within limits. Each common objection, such as price, timing or 'just loo
 Q: Do I need to tell people they are speaking to an AI?
 A: We always disclose it in the first lines of the call. It is the honest approach, many jurisdictions require it, and in our experience clear disclosure followed by a quick, useful conversation keeps more prospects on the line than trying to pass as human.
 
-### GoHighLevel CRM Setup: Pipelines and Automation
+### CRM Automation and GoHighLevel Setup | Funnels That Print
 URL: https://www.funnelsthatprint.com/crm-automation
 Last updated: 2026-12-01
 What is GoHighLevel CRM? GoHighLevel CRM is the contact and pipeline part of the GoHighLevel platform. It stores every lead with its calls, texts and emails, shows deals by stage, and runs workflows such as instant follow-up, reminders and nurture. As listed in November 2026, plans start at $97 a month. Our done-for-you setup is a one-time $999 to $1,999.
