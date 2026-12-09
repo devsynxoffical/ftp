@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { CASE_FUNNEL_NOTES } from "@/data/caseFunnelNotes";
 import { ORG_PUBLISHER } from "@/data/schemaOrg";
 import path from "node:path";
 import Link from "next/link";
@@ -31,6 +32,12 @@ const publicFileExists = (p: string) => fs.existsSync(path.join(process.cwd(), "
 const ORIGINALS: Record<string, { label: string; url: string }> = {
   "De-Ky4BJwCb": { label: "Brand Scaling Hacks", url: "https://www.brandscalinghacks.com/cases/376000-25-days-dtc-client-meta-ads" },
   DecOWXJvonp: { label: "Brand Scaling Hacks", url: "https://www.brandscalinghacks.com/cases/307950-revenue-fitness-brand-2053-units-30-days" },
+};
+
+/** Keyword anchors for the two service pages every lead generation case links to. */
+const MONEY_ANCHOR: Record<string, string> = {
+  "/ai-answering-service": "AI answering service for the calls these leads make",
+  "/crm-automation": "CRM automation that follows up every lead",
 };
 
 export default function CaseStudyView({ page }: { page: CasePage }) {
@@ -207,6 +214,13 @@ export default function CaseStudyView({ page }: { page: CasePage }) {
                 )}
               </div>
 
+              {CASE_FUNNEL_NOTES[page.slug] && (
+                <section className="case-quick case-funnel" aria-labelledby="case-funnel-h">
+                  <h2 id="case-funnel-h">The funnel behind this result</h2>
+                  <p>{CASE_FUNNEL_NOTES[page.slug]}</p>
+                </section>
+              )}
+
               {ORIGINALS[page.id] && (
                 <p className="case-original">
                   Original case study:{" "}
@@ -264,7 +278,7 @@ export default function CaseStudyView({ page }: { page: CasePage }) {
                   {nextSteps.map((h) => (
                     <li key={h}>
                       <Link href={h}>
-                        <b>{linkTitle(h)}</b>
+                        <b>{MONEY_ANCHOR[h] ?? linkTitle(h)}</b>
                       </Link>
                     </li>
                   ))}

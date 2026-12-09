@@ -547,7 +547,9 @@ export default function LiveAutomation() {
             <a href="/ai-receptionist">AI receptionist</a>,{" "}
             <a href="/ai-appointment-setter">AI appointment setter</a> and follow-up
             across SMS, email and WhatsApp. Leads get an answer in seconds, day or
-            night, and qualified ones land on your calendar. Agencies can resell the
+            night, and qualified ones land on your calendar. Missed calls go to our{" "}
+            <a href="/ai-answering-service">AI answering service</a>, and{" "}
+            <a href="/crm-automation">CRM automation</a> keeps every lead moving. Agencies can resell the
             same system with a <a href="/gohighlevel-white-label">GoHighLevel white label</a> setup.
           </p>
           <div className="lbt">

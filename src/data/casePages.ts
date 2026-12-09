@@ -906,6 +906,15 @@ export function getCaseBenchmarks(slug: string): string[] {
 }
 
 /** Where a reader of this case goes next: the industry funnel page and the service behind the result. */
+const PHONE_LED = new Set([
+  "roofing-lead-generation",
+  "hvac-lead-generation",
+  "solar-home-services-lead-generation",
+  "med-spa-marketing",
+  "real-estate-lead-generation",
+  "mva-personal-injury-lead-generation",
+]);
+
 export function getCaseNextSteps(slug: string): string[] {
   const page = getCasePage(slug);
   if (!page) return [];
@@ -928,7 +937,10 @@ export function getCaseNextSteps(slug: string): string[] {
   };
   const base = byIndustry[page.industry] ?? ["/services"];
   const extra = CASE_EXTRA_LINKS[slug] ?? [];
-  return [...base, ...extra.filter((h) => !base.includes(h))];
+  // Money page for the lane: phone-led service businesses get the answering service, the rest CRM automation.
+  const money = PHONE_LED.has(page.industry) ? "/ai-answering-service" : /ecommerce|low-ticket/.test(page.industry) ? null : "/crm-automation";
+  const out = [...base, ...extra.filter((h) => !base.includes(h))];
+  return money && !out.includes(money) ? [...out, money] : out;
 }
 
 /** Cases tied to a place (from the original posts) or to a newer industry page. */
