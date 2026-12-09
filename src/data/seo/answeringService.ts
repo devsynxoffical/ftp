@@ -30,8 +30,8 @@ export const ANSWERING_SERVICE_PAGES: SeoPage[] = [
     kind: "service",
     keyword: "ai answering service",
     serviceType: "AI answering service",
-    title: "AI Answering Service That Books Calls | Funnels That Print",
-    description: "AI answering service that picks up every call 24/7, answers questions and books the appointment instead of taking a message. Built in 5 to 10 days.",
+    title: "AI Answering Service for Small Business | Funnels That Print",
+    description: "AI answering service for small business: an AI receptionist answers every call 24/7, handles questions and books the appointment. Live in 5 to 10 days.",
     eyebrow: "AI answering service",
     h1: "An AI answering service that books the call, not just the message",
     intro:
@@ -88,6 +88,31 @@ export const ANSWERING_SERVICE_PAGES: SeoPage[] = [
 <p>Setup takes 5 to 10 business days: a kickoff call to map how your calls go today, a script and knowledge base, calendar and CRM connection, and internal test calls before the agent speaks to a real customer.</p>`,
       },
       {
+        h2: "AI answering service pricing: setup, monthly and per minute",
+        html: `<p>Most answering services charge a monthly plan plus a rate per minute. Ours is priced differently, so here is each part on its own line.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Cost</th><th>What you pay</th><th>Paid to</th></tr></thead>
+<tbody>
+<tr><td>Setup</td><td>One-time $1,999 for the complete suite: funnel, CRM, AI receptionist and automations</td><td>Funnels That Print</td></tr>
+<tr><td>Per month</td><td>No monthly fee from us. You keep your own CRM subscription; GoHighLevel plans start at $97 a month as listed in November 2026</td><td>Your CRM provider</td></tr>
+<tr><td>Per minute</td><td>Call minutes at the voice platform's usage rates, with no markup from us. We confirm the current rate for your setup on the kickoff call</td><td>The voice platform</td></tr>
+</tbody>
+</table></div>
+<p>Because the build is yours, the monthly cost does not rise when we are no longer involved. All build prices are on the <a href="/pricing">pricing page</a>.</p>`,
+      },
+      {
+        h2: "An AI receptionist for small business, connected to your CRM and calendar",
+        html: `<p>An <strong>AI receptionist for small business</strong> is only useful if the booking lands where your team already works. We build the agent inside GoHighLevel, so the phone, the calendar and the pipeline are one system:</p>
+<ul>
+<li><strong>Calendar.</strong> The agent reads live availability from your GoHighLevel calendar and books into it. Google and Outlook calendars can sync with that calendar, so personal appointments block the slot.</li>
+<li><strong>Contact record.</strong> Every caller becomes a contact with the call summary, the recording and the answers to your qualifying questions.</li>
+<li><strong>Pipeline.</strong> A booked call moves the contact to the right stage, and a call that did not book starts a follow-up sequence.</li>
+<li><strong>Reminders.</strong> Text and email reminders go out before the appointment to cut no-shows.</li>
+<li><strong>Your phone number.</strong> You keep your existing number and forward calls to the agent when you are busy or closed.</li>
+</ul>
+<p>The workflows behind this are described on our <a href="/crm-automation">CRM automation</a> page. If you already use another CRM, tell us on the kickoff call and we will say plainly whether we can connect it.</p>`,
+      },
+      {
         h2: "Who uses an AI phone answering service",
         html: `<p>It works best for businesses where the phone call is the sale and a missed call goes to a competitor:</p>
 <ul>
@@ -127,11 +152,15 @@ ${countriesList}
       ],
     },
     faqs: [
+      { q: "Can the AI receptionist book appointments?", a: "Yes. The AI receptionist checks your live calendar during the call, offers the caller open times and books the appointment before hanging up. The caller gets a text confirmation, and your team gets a summary in the CRM. If no time suits the caller, the agent books a callback for your team to handle." },
+      { q: "Does an AI answering service work after hours?", a: "Yes. It answers at night, on weekends and on holidays in the same way it does during the day, with no extra charge from us for after-hours calls. You decide which after-hours calls are booked for the next working day and which are transferred to the person on call." },
+      { q: "Which phone systems does it work with?", a: "It works with any business number that supports call forwarding, which covers most landlines, mobile numbers and internet phone systems. You keep your number and forward calls when the line is busy, unanswered or closed. We check forwarding on your carrier during setup, before the agent takes a real call." },
+      { q: "How does the AI answering service handle emergencies?", a: "You define what counts as urgent, such as no heat, a burst pipe or a caller in distress. The agent recognizes those calls from your rules and transfers them to the on-call person right away, with a text summary. It is not a replacement for 911, and it tells callers with a life-threatening emergency to call 911." },
       { q: "How much does an AI answering service cost?", a: "Our AI answering service is included in the $1,999 complete suite, a one-time build that also covers the funnel, CRM and automations. After launch you pay the voice platform directly for call minutes. A live service such as PATLive lists $99 a month for 50 minutes as of November 2026." },
       { q: "Is an AI answering service better than a live answering service?", a: "It is better for volume, after-hours calls and calls that should end in a booking, because it answers every call at once and books during the call. A live service is better for sensitive or complex conversations. Many businesses route routine calls to the AI and transfer the rest to a person." },
       { q: "Can callers tell it is AI?", a: "We set the agent to introduce itself as an AI assistant for your business. Callers mostly care that they get a fast answer and a booked time, and anyone who asks for a person is transferred or offered a callback." },
-      { q: "Do I keep my business phone number?", a: "Yes. Most clients keep their number and forward unanswered or after-hours calls to the AI answering service. Forwarding rules can change by time of day, so your staff still take calls during business hours." },
-      { q: "How long does setup take?", a: "Most builds are live in 5 to 10 business days, including the script, the knowledge base, calendar and CRM connection, and test calls before the agent answers real customers." },
+      { q: "Do I keep my business phone number?", a: "Yes. Most clients keep their number and forward unanswered or after-hours calls to the AI answering service. Forwarding rules can change by time of day, so your staff still take calls during business hours. Nothing is ported or transferred, and you can switch forwarding off yourself at any time." },
+      { q: "How long does setup take?", a: "Most builds are live in 5 to 10 business days, including the script, the knowledge base, calendar and CRM connection, and test calls before the agent answers real customers. It starts with a kickoff call where we map how your calls are handled today." },
       { q: "What happens with calls the AI cannot handle?", a: "It asks one clarifying question. If it still cannot help, it takes the caller's name, number and reason, promises a callback and creates a task for your team, or transfers the call live if you have set a transfer rule." },
     ],
     related: ["/after-hours-answering-service", "/answering-service/law-firms", "/ai-receptionist", "/ai-appointment-setter", "/speed-to-lead", "/ai-answering-service/houston-tx", "/ai-answering-service/new-york-ny", "/ai-voice-agents/dental-clinics"],

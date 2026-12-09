@@ -283,14 +283,14 @@ export const SERVICE_PAGES: SeoPage[] = [
   {
     path: "/crm-automation",
     kind: "service",
-    keyword: "gohighlevel crm",
+    keyword: "crm automation",
     serviceType: "GoHighLevel CRM setup",
-    title: "GoHighLevel CRM Setup: Pipelines and Automation",
-    description: "GoHighLevel CRM setup done for you: pipelines, lead routing, reminders, nurture and reactivation workflows, built in your own account in 5 to 10 days.",
+    title: "CRM Automation and GoHighLevel Setup | Funnels That Print",
+    description: "CRM automation done for you on GoHighLevel: pipelines, lead routing, reminders, nurture and reactivation, built in your own account in 5 to 10 days.",
     eyebrow: "GoHighLevel CRM",
-    h1: "GoHighLevel CRM setup with pipelines, reminders and automation",
+    h1: "CRM automation and GoHighLevel CRM setup with pipelines and reminders",
     intro:
-      "We set up the <strong>GoHighLevel CRM</strong>, also written Go High Level CRM, for businesses that sell through booked calls: pipeline stages that match how you sell, lead routing, appointment reminders, nurture sequences and reactivation. Every workflow moves leads from first contact to closed deal without manual chasing. We also work as a CRM automation agency on other CRMs, including HubSpot, but most of our builds run on GoHighLevel.",
+      "We build <strong>CRM automation</strong> on the <strong>GoHighLevel CRM</strong>, also written Go High Level CRM, for businesses that sell through booked calls: pipeline stages that match how you sell, lead routing, appointment reminders, nurture sequences and reactivation. Every workflow moves leads from first contact to closed deal without manual chasing. We also work as a CRM automation agency on other CRMs, including HubSpot, but most of our builds run on GoHighLevel.",
     quick: {
       q: "What is GoHighLevel CRM?",
       a: "GoHighLevel CRM is the contact and pipeline part of the GoHighLevel platform. It stores every lead with its calls, texts and emails, shows deals by stage, and runs workflows such as instant follow-up, reminders and nurture. As listed in November 2026, plans start at $97 a month. Our done-for-you setup is a one-time $999 to $1,999.",

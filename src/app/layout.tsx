@@ -26,11 +26,11 @@ const BASE_URL = "https://www.funnelsthatprint.com";
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "Sales Funnel Builder and AI Automation | Funnels That Print",
+    default: "Sales Funnel Agency and AI Receptionist | Funnels That Print",
     template: "%s | Funnels That Print",
   },
   description:
-    "Sales funnel builder and agency for done-for-you funnels, AI receptionists and GoHighLevel automation. 275+ documented results, live in 5 to 10 days.",
+    "Sales funnel agency for US service businesses: done-for-you funnels, an AI receptionist for every call and GoHighLevel automation. Live in 5 to 10 days.",
   keywords: [
     "sales funnel builder",
     "sales funnel agency",
@@ -67,9 +67,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Sales Funnel Builder and AI Automation | Funnels That Print",
+    title: "Sales Funnel Agency and AI Receptionist | Funnels That Print",
     description:
-      "Sales funnel builder and agency for done-for-you funnels, AI receptionists and GoHighLevel automation. 275+ documented results, live in 5 to 10 days.",
+      "Sales funnel agency for US service businesses: done-for-you funnels, an AI receptionist for every call and GoHighLevel automation. Live in 5 to 10 days.",
     url: BASE_URL,
     siteName: "Funnels That Print",
     locale: "en_US",
@@ -85,9 +85,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sales Funnel Builder and AI Automation | Funnels That Print",
+    title: "Sales Funnel Agency and AI Receptionist | Funnels That Print",
     description:
-      "Sales funnel builder and agency for done-for-you funnels, AI receptionists and GoHighLevel automation. 275+ documented results, live in 5 to 10 days.",
+      "Sales funnel agency for US service businesses: done-for-you funnels, an AI receptionist for every call and GoHighLevel automation. Live in 5 to 10 days.",
     images: ["/img/og/funnels-that-print-og.jpg"],
   },
   robots: {
