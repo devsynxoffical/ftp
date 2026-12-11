@@ -17,6 +17,7 @@ import { GROWTH_PAGES } from "./growth";
 import { SEARCH_EXPERT_PAGES } from "./searchExperts";
 import { INTERNATIONAL_DE_PAGES } from "./internationalDe";
 import { INTERNATIONAL_PAGES } from "./international";
+import { ANSWERING_LOCATION_PAGES } from "./answeringLocations";
 import { BLOG_POSTS } from "../blogPosts";
 import { CASE_INDUSTRIES } from "../caseIndustries";
 import { getCasePage } from "../casePages";
@@ -41,6 +42,7 @@ export const SEO_PAGES: SeoPage[] = [
   ...GROWTH_PAGES,
   ...SEARCH_EXPERT_PAGES,
   ...INTERNATIONAL_PAGES,
+  ...ANSWERING_LOCATION_PAGES,
   ...INTERNATIONAL_DE_PAGES,
 ];
 

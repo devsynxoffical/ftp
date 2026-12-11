@@ -362,7 +362,7 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
       { q: "How long does it take to set up an AI receptionist?", a: "Setup takes 5 to 10 business days. That covers the call flow and script, the list of approved answers, calendar and transfer rules, and test calls before your real line is forwarded. You keep your existing number and can change forwarding rules by time of day at any point." },
       { q: "Is an AI receptionist better than an answering service?", a: "For volume, after-hours calls and calls that should end in a booking, yes: it answers every call at once and books during the call. A human service is better for sensitive or complex conversations, which is why we set transfer rules." },
     ],
-    related: ["/ai-agents", "/ai-chat-agent", "/speed-to-lead", "/ai-voice-agents/dental-clinics", "/funnels-for/hvac", "/funnels-for/home-services", "/tools/no-show-cost-calculator"],
+    related: ["/ai-agents", "/ai-chat-agent", "/speed-to-lead", "/ai-voice-agents/dental-clinics", "/funnels-for/hvac", "/funnels-for/home-services", "/tools/no-show-cost-calculator", "/ai-answering-service/texas", "/ai-answering-service/california", "/ai-answering-service/florida", "/ai-answering-service/los-angeles-ca", "/ai-answering-service/atlanta-ga"],
     parent: HUB,
     updated: "2026-12-01",
   },
