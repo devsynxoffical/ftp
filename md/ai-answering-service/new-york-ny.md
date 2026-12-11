@@ -42,7 +42,7 @@ New York pricing matches our national pricing: one-time builds of $999 (design o
 
 ## Areas we cover in and around New York
 
-We set up the service for businesses in Manhattan, Brooklyn, Queens, the Bronx and Staten Island, and across the wider metro, including Jersey City, Hoboken, Newark, Yonkers, Westchester County and Long Island's Nassau and Suffolk counties. The work is fully remote. We also serve [Houston businesses](https://www.funnelsthatprint.com/ai-answering-service/houston-tx); see the [AI answering service](https://www.funnelsthatprint.com/ai-answering-service) page for how the service works.
+We set up the service for businesses in Manhattan, Brooklyn, Queens, the Bronx and Staten Island, and across the wider metro, including Jersey City, Hoboken, Newark, Yonkers, Westchester County and Long Island's Nassau and Suffolk counties. The work is fully remote. We also serve [Houston](https://www.funnelsthatprint.com/ai-answering-service/houston-tx), [Chicago](https://www.funnelsthatprint.com/ai-answering-service/chicago-il) and [Los Angeles](https://www.funnelsthatprint.com/ai-answering-service/los-angeles-ca) businesses; see the [AI answering service](https://www.funnelsthatprint.com/ai-answering-service) page for how the service works.
 
 ## Frequently asked questions
 

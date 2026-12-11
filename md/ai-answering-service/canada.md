@@ -38,7 +38,7 @@ Pricing is the same for Canadian businesses as for our US clients, and it is cha
 
 ## Our Canadian experience, stated plainly
 
-Most of our published case studies are US businesses, with some in Canada, the UK and Australia. We do not present US figures as Canadian results. Because Canada and the US share a numbering plan and many of the same trade and software habits, the US system carries over closely; we adapt the time zones, postal codes, language and consent text. Pages for Toronto, Vancouver and other cities are being added. The [AI answering service](https://www.funnelsthatprint.com/ai-answering-service) page covers the full service.
+Most of our published case studies are US businesses, with some in Canada, the UK and Australia. We do not present US figures as Canadian results. Because Canada and the US share a numbering plan and many of the same trade and software habits, the US system carries over closely; we adapt the time zones, postal codes, language and consent text. We have a city page for [Toronto](https://www.funnelsthatprint.com/ai-answering-service/toronto). The [AI answering service](https://www.funnelsthatprint.com/ai-answering-service) page covers the full service.
 
 ## Published results
 

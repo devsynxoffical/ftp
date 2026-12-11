@@ -38,7 +38,7 @@ Pricing is the same for UK businesses as for our US clients, and it is charged i
 
 ## Our UK experience, stated plainly
 
-Funnels That Print has built funnels and follow-up systems since 2019. Most of our published case studies are US businesses, with some in Canada, the UK and Australia, and we do not present US numbers as UK results. The system is the same everywhere; what we adapt for the UK is the script wording, the hours, the number setup and the consent text. City pages for London and other UK cities are being added. The [AI answering service](https://www.funnelsthatprint.com/ai-answering-service) page explains the full service.
+Funnels That Print has built funnels and follow-up systems since 2019. Most of our published case studies are US businesses, with some in Canada, the UK and Australia, and we do not present US numbers as UK results. The system is the same everywhere; what we adapt for the UK is the script wording, the hours, the number setup and the consent text. We have a city page for [London](https://www.funnelsthatprint.com/ai-answering-service/london). The [AI answering service](https://www.funnelsthatprint.com/ai-answering-service) page explains the full service.
 
 ## Published results
 

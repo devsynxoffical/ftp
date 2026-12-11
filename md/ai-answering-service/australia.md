@@ -37,7 +37,7 @@ Pricing is the same for Australian businesses as for our US clients, and it is c
 
 ## Our Australian experience, stated plainly
 
-Most of our published case studies are US businesses, with some in Canada, the UK and Australia. We do not relabel US numbers as Australian results. The call flow, booking logic and follow-up are the same everywhere; for Australia we adapt the time zones, the wording, the number setup and the consent text. Pages for Sydney, Melbourne and other cities are being added. The [AI answering service](https://www.funnelsthatprint.com/ai-answering-service) page covers the full service.
+Most of our published case studies are US businesses, with some in Canada, the UK and Australia. We do not relabel US numbers as Australian results. The call flow, booking logic and follow-up are the same everywhere; for Australia we adapt the time zones, the wording, the number setup and the consent text. We have a city page for [Sydney](https://www.funnelsthatprint.com/ai-answering-service/sydney). The [AI answering service](https://www.funnelsthatprint.com/ai-answering-service) page covers the full service.
 
 ## Published results
 

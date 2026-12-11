@@ -45,7 +45,7 @@ Pricing is the same in Houston as everywhere: a one-time $999 for design only, $
 
 ## Areas we cover around Houston
 
-We set up the service for businesses across Greater Houston, including Sugar Land, The Woodlands, Katy, Pearland, Pasadena, Baytown, League City, Conroe, Spring, Cypress and Humble, and the nine metro counties named by the City of Houston: Austin, Brazoria, Chambers, Fort Bend, Galveston, Harris, Liberty, Montgomery and Waller. Everything runs remotely, so the location of your office does not matter. We also serve [New York businesses](https://www.funnelsthatprint.com/ai-answering-service/new-york-ny); the [AI answering service](https://www.funnelsthatprint.com/ai-answering-service) page has the full details.
+We set up the service for businesses across Greater Houston, including Sugar Land, The Woodlands, Katy, Pearland, Pasadena, Baytown, League City, Conroe, Spring, Cypress and Humble, and the nine metro counties named by the City of Houston: Austin, Brazoria, Chambers, Fort Bend, Galveston, Harris, Liberty, Montgomery and Waller. Everything runs remotely, so the location of your office does not matter. The [Texas page](https://www.funnelsthatprint.com/ai-answering-service/texas) covers the whole state, and we have a page for [Dallas](https://www.funnelsthatprint.com/ai-answering-service/dallas-tx) too. We also serve [New York businesses](https://www.funnelsthatprint.com/ai-answering-service/new-york-ny); the [AI answering service](https://www.funnelsthatprint.com/ai-answering-service) page has the full details.
 
 ## Frequently asked questions
 
