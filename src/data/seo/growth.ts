@@ -348,7 +348,7 @@ export const GROWTH_PAGES: SeoPage[] = [
       { q: "Does it answer after hours and on weekends?", a: "Yes. It answers at any hour, books routine appointments for the next open slot and transfers calls that match your urgency rules to the on-call number. If the on-call person does not answer, it tries a backup number, takes details and alerts your team by text." },
       { q: "Do we need to change our phone number or phone system?", a: "No. You keep your number. Calls forward to the assistant when the line is busy, unanswered or the office is closed, and forwarding rules can change by time of day. Setup, including the script, calendar connection and test calls, usually takes 5 to 10 business days." },
     ],
-    related: ["/ai-answering-service", "/after-hours-answering-service", "/ai-voice-agents/dental-clinics", "/funnels-for/med-spas", "/ai-receptionist", "/pricing", "/answering-service/law-firms"],
+    related: ["/ai-answering-service", "/after-hours-answering-service", "/ai-voice-agents/dental-clinics", "/funnels-for/med-spas", "/ai-receptionist", "/pricing", "/answering-service/law-firms", "/ai-answering-service/miami-fl", "/ai-answering-service/chicago-il", "/ai-answering-service/florida"],
     parent: HUB,
     updated: "2026-12-01",
   },

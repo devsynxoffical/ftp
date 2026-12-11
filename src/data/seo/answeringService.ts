@@ -1,5 +1,6 @@
 import type { SeoPage } from "./types";
 import { ANSWERING_COUNTRIES } from "./international";
+import { ANSWERING_CITIES_MORE, ANSWERING_STATES, ANSWERING_WORLD_CITIES } from "./answeringLocations";
 
 /**
  * AI answering service pillar and its US city pages (owner's US city page plan,
@@ -18,11 +19,16 @@ const PATLIVE = "https://www.patlive.com/pricing/";
 export const ANSWERING_CITIES = [
   { path: "/ai-answering-service/houston-tx", name: "Houston, TX" },
   { path: "/ai-answering-service/new-york-ny", name: "New York, NY" },
+  ...ANSWERING_CITIES_MORE,
 ];
 
 const countriesList = ANSWERING_COUNTRIES.map((c) => `<li><a href="${c.path}">AI answering service in ${c.name}</a></li>`).join("\n");
 
 const citiesList = ANSWERING_CITIES.map((c) => `<li><a href="${c.path}">AI answering service in ${c.name}</a></li>`).join("\n");
+
+const statesList = ANSWERING_STATES.map((c) => `<li><a href="${c.path}">AI answering service in ${c.name}</a></li>`).join("\n");
+
+const worldCitiesList = ANSWERING_WORLD_CITIES.map((c) => `<li><a href="${c.path}">AI answering service in ${c.name}</a></li>`).join("\n");
 
 export const ANSWERING_SERVICE_PAGES: SeoPage[] = [
   {
@@ -133,9 +139,17 @@ export const ANSWERING_SERVICE_PAGES: SeoPage[] = [
 <ul>
 ${citiesList}
 </ul>
+<p>State pages cover time zones, calling rules and results for the whole state:</p>
+<ul>
+${statesList}
+</ul>
 <p>The United States is our main market. We also set the service up for businesses in these countries, with the script, hours and consent wording adapted to each one:</p>
 <ul>
 ${countriesList}
+</ul>
+<p>And in these cities outside the US:</p>
+<ul>
+${worldCitiesList}
 </ul>`,
       },
       {
@@ -223,7 +237,7 @@ ${countriesList}
       },
       {
         h2: "Areas we cover around Houston",
-        html: `<p>We set up the service for businesses across Greater Houston, including Sugar Land, The Woodlands, Katy, Pearland, Pasadena, Baytown, League City, Conroe, Spring, Cypress and Humble, and the nine metro counties named by the City of Houston: Austin, Brazoria, Chambers, Fort Bend, Galveston, Harris, Liberty, Montgomery and Waller. Everything runs remotely, so the location of your office does not matter. We also serve <a href="/ai-answering-service/new-york-ny">New York businesses</a>; the <a href="/ai-answering-service">AI answering service</a> page has the full details.</p>`,
+        html: `<p>We set up the service for businesses across Greater Houston, including Sugar Land, The Woodlands, Katy, Pearland, Pasadena, Baytown, League City, Conroe, Spring, Cypress and Humble, and the nine metro counties named by the City of Houston: Austin, Brazoria, Chambers, Fort Bend, Galveston, Harris, Liberty, Montgomery and Waller. Everything runs remotely, so the location of your office does not matter. The <a href="/ai-answering-service/texas">Texas page</a> covers the whole state, and we have a page for <a href="/ai-answering-service/dallas-tx">Dallas</a> too. We also serve <a href="/ai-answering-service/new-york-ny">New York businesses</a>; the <a href="/ai-answering-service">AI answering service</a> page has the full details.</p>`,
       },
     ],
     faqs: [
@@ -233,7 +247,7 @@ ${countriesList}
       { q: "Do I need a Houston phone number for it?", a: "No. You keep your existing 713, 281, 832 or other number and forward unanswered or after-hours calls to the AI. If you want a separate number for ads or tracking, we can add one. Either way, callers see the number they already know." },
       { q: "Can it cover several service areas across the Houston metro?", a: "Yes. The agent asks for the zip code early, checks it against the areas you serve, and books the right crew or tells the caller politely when the address is outside your area. You give us the list of zip codes on the kickoff call." },
     ],
-    related: ["/ai-answering-service", "/ai-answering-service/new-york-ny", "/ai-receptionist/hvac", "/ai-receptionist/plumbers", "/ai-appointment-setter"],
+    related: ["/ai-answering-service", "/ai-answering-service/texas", "/ai-answering-service/dallas-tx", "/ai-answering-service/new-york-ny", "/ai-receptionist/hvac", "/ai-receptionist/plumbers", "/ai-appointment-setter"],
     parent: PILLAR,
     updated: U,
   },
@@ -291,7 +305,7 @@ ${countriesList}
       },
       {
         h2: "Areas we cover in and around New York",
-        html: `<p>We set up the service for businesses in Manhattan, Brooklyn, Queens, the Bronx and Staten Island, and across the wider metro, including Jersey City, Hoboken, Newark, Yonkers, Westchester County and Long Island's Nassau and Suffolk counties. The work is fully remote. We also serve <a href="/ai-answering-service/houston-tx">Houston businesses</a>; see the <a href="/ai-answering-service">AI answering service</a> page for how the service works.</p>`,
+        html: `<p>We set up the service for businesses in Manhattan, Brooklyn, Queens, the Bronx and Staten Island, and across the wider metro, including Jersey City, Hoboken, Newark, Yonkers, Westchester County and Long Island's Nassau and Suffolk counties. The work is fully remote. We also serve <a href="/ai-answering-service/houston-tx">Houston</a>, <a href="/ai-answering-service/chicago-il">Chicago</a> and <a href="/ai-answering-service/los-angeles-ca">Los Angeles</a> businesses; see the <a href="/ai-answering-service">AI answering service</a> page for how the service works.</p>`,
       },
     ],
     faqs: [
@@ -301,7 +315,7 @@ ${countriesList}
       { q: "Can I keep my 212 or 718 number?", a: "Yes. You keep your existing number and forward unanswered or after-hours calls to the AI. Your staff can still answer during the day, and the AI picks up whatever they miss. Nothing is ported, and you can switch forwarding off yourself at any time." },
       { q: "How is this different from a New York virtual receptionist company?", a: "A virtual receptionist company uses people who take messages or follow a script, usually billed by the minute. Our AI books the appointment during the call and is a one-time build, with call minutes paid to the voice platform. There is no monthly fee from us." },
     ],
-    related: ["/ai-answering-service", "/ai-answering-service/houston-tx", "/ai-receptionist/real-estate", "/funnels-for/med-spas", "/ai-appointment-setter"],
+    related: ["/ai-answering-service", "/ai-answering-service/houston-tx", "/ai-answering-service/chicago-il", "/ai-answering-service/los-angeles-ca", "/ai-receptionist/real-estate", "/funnels-for/med-spas", "/ai-appointment-setter"],
     parent: PILLAR,
     updated: U,
   },
@@ -408,7 +422,7 @@ ${countriesList}
       { q: "Is an after hours virtual receptionist different from an answering service?", a: "The terms overlap. A virtual receptionist usually means a person answering remotely, while an answering service can be human or AI. Ours is AI with transfer to a person when a call needs one. Both can cover nights and weekends." },
       { q: "How fast can after hours answering be set up?", a: "Most builds are live in 5 to 10 business days, including the script, the knowledge base, emergency rules, calendar connection and test calls. It starts with a kickoff call where we map how your after-hours calls are handled today, and nothing goes live until the test calls pass." },
     ],
-    related: ["/ai-answering-service", "/ai-receptionist", "/ai-receptionist/plumbers", "/ai-receptionist/hvac", "/answering-service/law-firms", "/speed-to-lead", "/ai-appointment-setter"],
+    related: ["/ai-answering-service", "/ai-receptionist", "/ai-receptionist/plumbers", "/ai-receptionist/hvac", "/answering-service/law-firms", "/speed-to-lead", "/ai-appointment-setter", "/ai-answering-service/texas", "/ai-answering-service/california", "/ai-answering-service/florida", "/ai-answering-service/phoenix-az", "/ai-answering-service/london", "/ai-answering-service/sydney"],
     parent: PILLAR,
     updated: "2026-12-01",
   },
@@ -516,7 +530,7 @@ ${countriesList}
       { q: "Can it check for conflicts of interest?", a: "It can collect the names of the other parties so your staff can run the check before the consultation. It does not run the conflict check itself. The names are logged in the intake record, and the consultation can be held as provisional until your staff clear it." },
       { q: "How long does setup take?", a: "Most builds are live in 5 to 10 business days: intake questions, urgency rules, calendar and CRM connection, and test calls before the firm's line is forwarded. An attorney at your firm approves the intake script before any real caller hears it." },
     ],
-    related: ["/ai-answering-service", "/after-hours-answering-service", "/ai-receptionist", "/ai-appointment-setter", "/speed-to-lead"],
+    related: ["/ai-answering-service", "/after-hours-answering-service", "/ai-receptionist", "/ai-appointment-setter", "/speed-to-lead", "/ai-answering-service/chicago-il", "/ai-answering-service/atlanta-ga", "/ai-answering-service/london", "/ai-answering-service/california"],
     parent: PILLAR,
     updated: "2026-12-01",
   },
