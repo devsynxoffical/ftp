@@ -26,6 +26,7 @@ const SOCIAL_ICONS: Record<string, ReactNode> = {
 import Link from "next/link";
 import { submitLead } from "@/lib/submitLead";
 import { track } from "@/lib/track";
+import { PHONE_HREF, PHONE_DISPLAY } from "@/lib/whatsapp";
 import PreferredSourceButton from "@/components/PreferredSourceButton";
 
 export interface FooterLink {
@@ -272,6 +273,9 @@ export default function FooterClient({ latestGuides }: { latestGuides: FooterLin
           <span className="fh">Direct reach</span>
           <a className="femail" href="mailto:info@funnelsthatprint.com">
             info@funnelsthatprint.com
+          </a>
+          <a className="fphone" href={PHONE_HREF}>
+            Call {PHONE_DISPLAY}
           </a>
           <div className="fsoc" aria-label="Social profiles">
             {SOCIAL_PROFILES.map((p) => (

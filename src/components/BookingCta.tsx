@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { whatsappHref, whatsappMessage } from "@/lib/whatsapp";
+import { whatsappHref, whatsappMessage, PHONE_HREF, PHONE_DISPLAY } from "@/lib/whatsapp";
 
 /**
  * Compact "book a call" band used across the site. The calendar itself lives
@@ -31,6 +31,9 @@ export default function BookingCta({ path = "/", topic = "" }: { path?: string; 
           </Link>
           <a className="btn wa" href={whatsappHref(whatsappMessage(path, topic))} target="_blank" rel="noopener">
             WhatsApp us <i>&#8599;</i>
+          </a>
+          <a className="bcta-link" href={PHONE_HREF}>
+            Call {PHONE_DISPLAY}
           </a>
           <Link className="bcta-link" href="/contact">
             Or send a project brief

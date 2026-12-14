@@ -15,6 +15,7 @@ declare global {
 /** GA4 event name → Meta standard event. */
 const META_EVENT: Record<string, string> = {
   whatsapp_click: "Contact",
+  phone_click: "Contact",
   booking_click: "Schedule",
   generate_lead: "Lead",
 };

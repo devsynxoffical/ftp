@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
+import { PHONE_HREF, PHONE_DISPLAY } from "@/lib/whatsapp";
 import { SERVICE_COLUMNS, RESOURCE_COLUMNS, type NavColumn, type CaseHubLink } from "@/data/navMenu";
 
 type MenuKey = "services" | "cases" | "resources";
@@ -409,6 +410,8 @@ export default function Navbar({ caseHubs = [] }: { caseHubs?: CaseHubLink[] }) 
               <div>
                 <span className="mono">Reach out</span>
                 <a href="mailto:info@funnelsthatprint.com">info@funnelsthatprint.com</a>
+                <br />
+                <a href={PHONE_HREF}>Call {PHONE_DISPLAY}</a>
               </div>
             </div>
           </div>

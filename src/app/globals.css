@@ -962,6 +962,8 @@ main:has(.uf-marquee-section){margin-bottom:0 !important;padding-bottom:0 !impor
 .freach .fh{margin-bottom:10px}
 .femail{font-family:var(--disp);font-weight:500;font-size:clamp(28px,5.5vw,96px);letter-spacing:-.04em;line-height:1;color:var(--or);display:block;word-break:break-all;transition:color .3s}
 .femail:hover{color:#fff}
+.fphone{display:inline-block;margin-top:14px;font-family:var(--disp);font-weight:500;font-size:clamp(18px,2vw,28px);letter-spacing:-.02em;color:#fff;transition:color .3s}
+.fphone:hover{color:var(--or)}
 .fmeta{font-size:13px;color:#8a8a8a;display:grid;gap:6px;text-align:right}
 #ftop{background:none;border:1px solid var(--line-d);color:#fff;border-radius:999px;padding:8px 16px;font-size:13px;transition:background .3s,color .3s}
 #ftop:hover{background:#fff;color:#111}

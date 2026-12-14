@@ -4,7 +4,7 @@ import { useState, useRef } from "react";
 import { LOGOS } from "@/data/siteContent";
 import BookingCta from "@/components/BookingCta";
 import { track } from "@/lib/track";
-import { whatsappHref } from "@/lib/whatsapp";
+import { whatsappHref, whatsappMessage, PHONE_HREF, PHONE_DISPLAY } from "@/lib/whatsapp";
 import { submitLead } from "@/lib/submitLead";
 
 export default function ContactPage() {
@@ -193,6 +193,16 @@ ${msg.trim()}`;
           </ol>
 
           <div className="cxch">
+            <a href={PHONE_HREF}>
+              <span>Call</span>
+              <b>{PHONE_DISPLAY}</b>
+              <i>&#8599;</i>
+            </a>
+            <a href={whatsappHref(whatsappMessage("/contact", ""))} target="_blank" rel="noopener">
+              <span>WhatsApp</span>
+              <b>Chat with us</b>
+              <i>&#8599;</i>
+            </a>
             <a href="mailto:info@funnelsthatprint.com">
               <span>Email</span>
               <b>info@funnelsthatprint.com</b>
