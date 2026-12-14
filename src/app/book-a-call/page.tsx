@@ -3,7 +3,7 @@ import Link from "next/link";
 import BookingSection from "@/components/BookingSection";
 import PageFaq from "@/components/PageFaq";
 import LogoTicker from "@/components/LogoTicker";
-import { whatsappHref, whatsappMessage } from "@/lib/whatsapp";
+import { whatsappHref, whatsappMessage, PHONE_HREF, PHONE_DISPLAY } from "@/lib/whatsapp";
 
 const BASE_URL = "https://www.funnelsthatprint.com";
 const URL = `${BASE_URL}/book-a-call`;
@@ -157,7 +157,7 @@ export default function BookACallPage() {
           </li>
         </ul>
         <p className="bkp-alt">
-          Not ready for a call? <a href={wa} target="_blank" rel="noopener">Message us on WhatsApp</a>, send a{" "}
+          Not ready for a call? <a href={wa} target="_blank" rel="noopener">Message us on WhatsApp</a>, call <a href={PHONE_HREF}>{PHONE_DISPLAY}</a>, send a{" "}
           <Link href="/contact">project brief</Link>, or browse <Link href="/case-studies">275+ client results</Link> first.
         </p>
       </section>

@@ -24,6 +24,8 @@ export default function Analytics() {
         track("whatsapp_click", { method: a.classList.contains("wa-float") ? "floating_button" : "inline_button", page_path });
       } else if (href.includes("calendar.app.google") || href.includes("calendar.google.com")) {
         track("booking_click", { method: "calendar_link", page_path });
+      } else if (href.startsWith("tel:")) {
+        track("phone_click", { page_path });
       } else if (href.startsWith("mailto:")) {
         track("email_click", { page_path });
       } else if (href === "/book-a-call") {
