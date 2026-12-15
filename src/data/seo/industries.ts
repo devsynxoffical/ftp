@@ -926,7 +926,7 @@ export const INDUSTRY_PAGES: SeoPage[] = [
       { q: "Why does ecommerce need the Conversions API?", a: "Ad blockers, browser privacy changes and app tracking limits mean the browser pixel misses purchases. Sending purchases from the server through the Conversions API gives Meta more complete data. In our audits, server-side setup recovered 31% more events, which improves optimization and reporting." },
       { q: "Do you build on Shopify?", a: "Most of our store clients run on Shopify, and we build landing pages, bundles, bumps, upsells and tracking around it. Digital products and low-ticket offers often run on ClickFunnels or GoHighLevel for the checkout flexibility. We choose the platform based on what the offer needs." },
     ],
-    related: ["/case-studies/shopify-dtc-ecommerce", "/meta-conversions-api-setup", "/funnel-builder", "/funnels-for/coaches", "/funnels-for/med-spas", "/funnels-for/gyms", "/templates/email-nurture-sequence", "/compare/meta-pixel-vs-conversions-api", "/compare/clickfunnels-vs-kajabi", "/funnels-for/skincare-brands", "/funnels-for/supplement-brands", "/funnels-for/fashion-brands", "/facebook-ads-agency"],
+    related: ["/case-studies/shopify-dtc-ecommerce", "/case-studies/skincare-brand-26k-in-sales-at-4-39x-roas", "/case-studies/fashion-brand-53k-month-in-sales-at-4-41x-roas", "/meta-conversions-api-setup", "/funnel-builder", "/funnels-for/coaches", "/funnels-for/med-spas", "/funnels-for/gyms", "/templates/email-nurture-sequence", "/compare/meta-pixel-vs-conversions-api", "/compare/clickfunnels-vs-kajabi", "/funnels-for/skincare-brands", "/funnels-for/supplement-brands", "/funnels-for/fashion-brands", "/facebook-ads-agency"],
     parent: HUB,
     updated: U,
   },
