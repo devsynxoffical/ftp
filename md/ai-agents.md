@@ -1,7 +1,7 @@
 # AI sales tools that call, text and book your leads for you
 
 URL: https://www.funnelsthatprint.com/ai-agents
-Last updated: 2026-12-01
+Last updated: 2026-12-15
 
 **AI sales tools** do the repetitive parts of selling: calling new leads, answering messages, booking appointments, sending reminders and reviving old contacts. We build five of them, all wired into one CRM, as a done-for-you setup rather than another subscription to learn. This page explains what each tool does, which one to start with, what it costs to run and the rules we follow so the agents stay honest. You will also see them called AI agents for business.
 
@@ -79,6 +79,17 @@ We have written up setups for specific markets: the [AI appointment setter for r
 
 All prices are on the [pricing](https://www.funnelsthatprint.com/pricing) page. The tools run on the [GoHighLevel CRM](https://www.funnelsthatprint.com/crm-automation) in most of our builds.
 
+## What does an AI sales agent do on a call?
+
+An **AI sales agent** is the voice tool in this set: it makes and takes **AI sales calls** so a new lead hears from you while they are still interested. People also call it an AI voice sales agent or conversational AI for sales. On a typical call it does four things:
+
+1. **Calls fast:** it dials a new form lead within about a minute and says it is an AI assistant in the opening lines.
+2. **Qualifies:** it asks your questions one at a time, such as the service needed, the timeline and the location.
+3. **Books or transfers:** qualified leads get a time on your live calendar or a warm transfer to your team.
+4. **Writes it down:** the answers, a short summary and the outcome are saved to the contact in your CRM.
+
+It does not close deals on its own or quote prices you have not approved. Your team still runs the sales conversation, with a prepared lead on the calendar. The full setup is on the [AI voice agents](https://www.funnelsthatprint.com/ai-voice-agents) page, the booking side is the [AI appointment setter](https://www.funnelsthatprint.com/ai-appointment-setter), and the people who build it are on our [about page](https://www.funnelsthatprint.com/about).
+
 ## AI agents for business: the same tools by another name
 
 Many people search for **AI agents for business** when they mean the same thing: software that holds a conversation and then takes an action, such as booking a call or updating a deal. Ours are built for selling, which is why we group them as AI sales tools. Each one is described on its own page: [AI outbound calling](https://www.funnelsthatprint.com/ai-voice-agents), [AI customer service](https://www.funnelsthatprint.com/ai-chat-agent), the [AI appointment setter](https://www.funnelsthatprint.com/ai-appointment-setter), the [AI receptionist](https://www.funnelsthatprint.com/ai-receptionist) and [lead reactivation](https://www.funnelsthatprint.com/lead-reactivation).
@@ -119,6 +130,10 @@ A typical agent goes live in 5 to 10 business days. That covers the script or pr
 ### What are the best AI sales tools for a small business?
 
 The best ones fix the step where you lose the most deals. For most small businesses that is speed: an agent that calls new leads within a minute and another that answers messages. Next come booking and reminders. Large prospecting databases and call analytics matter more for bigger sales teams with full-time reps.
+
+### Can an AI sales agent make sales calls for my business?
+
+Yes. An AI sales agent calls each new lead within about a minute, says it is an AI assistant, asks your qualifying questions and books the good ones on your calendar or transfers them to your team. It calls only contacts who gave permission, and anyone who asks for a person is routed to one.
 
 ### Are AI sales tools worth it?
 
