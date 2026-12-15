@@ -169,7 +169,7 @@ export const GROWTH_POSTS: BlogPost[] = [
   {
     slug: "business-calls-going-to-voicemail",
     metaTitle: "Why Business Calls Go to Voicemail and How to Fix It",
-    metaDescription: "Why business calls go to voicemail: seven common causes, from call forwarding and ring time to busy lines and closed hours, with a fix for each one.",
+    metaDescription: "Business calls going to voicemail? Check seven causes in order: call forwarding, ring time, do not disturb, busy lines and closed hours. A fix for each.",
     keyTakeaways: [
       "Calls reach voicemail for two kinds of reason: a phone setting sends them there, or nobody is free to answer.",
       "Settings to check first: call forwarding, do not disturb, ring time before voicemail, spam filters and business-hours rules.",

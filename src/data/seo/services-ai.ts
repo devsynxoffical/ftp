@@ -100,6 +100,17 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
 <p>All prices are on the <a href="/pricing">pricing</a> page. The tools run on the <a href="/crm-automation">GoHighLevel CRM</a> in most of our builds.</p>`,
       },
       {
+        h2: "What does an AI sales agent do on a call?",
+        html: `<p>An <strong>AI sales agent</strong> is the voice tool in this set: it makes and takes <strong>AI sales calls</strong> so a new lead hears from you while they are still interested. People also call it an AI voice sales agent or conversational AI for sales. On a typical call it does four things:</p>
+<ol>
+<li><strong>Calls fast:</strong> it dials a new form lead within about a minute and says it is an AI assistant in the opening lines.</li>
+<li><strong>Qualifies:</strong> it asks your questions one at a time, such as the service needed, the timeline and the location.</li>
+<li><strong>Books or transfers:</strong> qualified leads get a time on your live calendar or a warm transfer to your team.</li>
+<li><strong>Writes it down:</strong> the answers, a short summary and the outcome are saved to the contact in your CRM.</li>
+</ol>
+<p>It does not close deals on its own or quote prices you have not approved. Your team still runs the sales conversation, with a prepared lead on the calendar. The full setup is on the <a href="/ai-voice-agents">AI voice agents</a> page, the booking side is the <a href="/ai-appointment-setter">AI appointment setter</a>, and the people who build it are on our <a href="/about">about page</a>.</p>`,
+      },
+      {
         h2: "AI agents for business: the same tools by another name",
         html: `<p>Many people search for <strong>AI agents for business</strong> when they mean the same thing: software that holds a conversation and then takes an action, such as booking a call or updating a deal. Ours are built for selling, which is why we group them as AI sales tools. Each one is described on its own page: <a href="/ai-voice-agents">AI outbound calling</a>, <a href="/ai-chat-agent">AI customer service</a>, the <a href="/ai-appointment-setter">AI appointment setter</a>, the <a href="/ai-receptionist">AI receptionist</a> and <a href="/lead-reactivation">lead reactivation</a>.</p>`,
       },
@@ -122,11 +133,12 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
       { q: "Will customers know they are talking to AI?", a: "Yes. Our voice agents disclose that they are an AI assistant at the start of each call, and chat agents never claim to be a named human. Disclosure is the honest approach, it is required in a growing number of places, and a fast, useful conversation matters more to prospects than who answers." },
       { q: "How long does it take to launch an AI agent?", a: "A typical agent goes live in 5 to 10 business days. That covers the script or prompt, knowledge base, calendar and CRM connection, handoff rules and internal testing with at least 50 test conversations. After launch we review transcripts weekly for the first month and tighten anything that stalls or confuses people." },
       { q: "What are the best AI sales tools for a small business?", a: "The best ones fix the step where you lose the most deals. For most small businesses that is speed: an agent that calls new leads within a minute and another that answers messages. Next come booking and reminders. Large prospecting databases and call analytics matter more for bigger sales teams with full-time reps." },
+      { q: "Can an AI sales agent make sales calls for my business?", a: "Yes. An AI sales agent calls each new lead within about a minute, says it is an AI assistant, asks your qualifying questions and books the good ones on your calendar or transfers them to your team. It calls only contacts who gave permission, and anyone who asks for a person is routed to one." },
       { q: "Are AI sales tools worth it?", a: "They are worth it when leads wait for a reply or go unanswered. In our deployments the running cost works out to roughly $3 to $9 per booked appointment, against about $40 to $120 for a human setter. If your team already reaches every lead within minutes and books them, the gain is smaller." },
     ],
     related: ["/ai-voice-agents", "/ai-appointment-setter", "/ai-chat-agent", "/ai-receptionist", "/lead-reactivation", "/ai-sales-funnels", "/compare/ai-voice-agent-vs-human-setter", "/answering-service/medical-offices", "/blog/how-to-choose-an-answering-service", "/geo-expert", "/aeo-expert"],
     parent: HUB,
-    updated: "2026-12-01",
+    updated: "2026-12-15",
   },
   {
     path: "/ai-chat-agent",

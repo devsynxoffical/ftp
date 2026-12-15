@@ -416,7 +416,7 @@ export const COMPARE_PAGES: SeoPage[] = [
       { q: "Can I start with a freelancer and switch to an agency later?", a: "Yes, and many businesses do. The main risk is ownership: make sure pages, domains, CRM data and ad accounts are in your name from day one, so switching does not mean rebuilding from scratch. An agency taking over usually begins with an audit of what already works before changing anything." },
       { q: "Is a freelancer faster than an agency?", a: "For a single page, often yes, because there is less process. For a complete funnel with copy, CRM, follow-up automation and tracking, an agency is usually faster because the work runs in parallel. Our builds go live in 5 to 10 business days, which is hard to match when you coordinate several freelancers yourself." },
     ],
-    related: ["/funnel-builder", "/services", "/blog/how-much-does-a-sales-funnel-cost", "/tools/funnel-conversion-calculator", "/case-studies", "/compare", "/funnels-for/marketing-agencies", "/sales-funnel-audit"],
+    related: ["/funnel-builder", "/compare/clickfunnels-alternatives", "/services", "/blog/how-much-does-a-sales-funnel-cost", "/tools/funnel-conversion-calculator", "/case-studies", "/compare", "/funnels-for/marketing-agencies", "/sales-funnel-audit"],
     parent: HUB,
     updated: "2026-11-23",
   },
