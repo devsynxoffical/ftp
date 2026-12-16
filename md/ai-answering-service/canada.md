@@ -18,7 +18,7 @@ You forward missed or after-hours calls from your existing Canadian number to th
 
 ## What we set up for Canadian industries
 
-- **HVAC and plumbing:** no-heat and frozen pipe calls triaged, booked and escalated to the on-call tech. See the [HVAC answering service](https://www.funnelsthatprint.com/ai-receptionist/hvac) and the [AI receptionist for plumbers](https://www.funnelsthatprint.com/ai-receptionist/plumbers).
+- **HVAC and plumbing:** no-heat and frozen pipe calls triaged, booked and escalated to the on-call tech. See the [HVAC phone answering service](https://www.funnelsthatprint.com/ai-receptionist/hvac) and the [AI receptionist for plumbers](https://www.funnelsthatprint.com/ai-receptionist/plumbers).
 - **Contractors and renovators:** estimate requests booked with project scope and postal code. See the [answering service for contractors](https://www.funnelsthatprint.com/ai-receptionist/contractors).
 - **Real estate teams:** buyer and seller calls qualified and routed to the right agent.
 - **Law firms and clinics:** intake and booking only. The agent gives no legal or medical advice. See the [answering service for law firms](https://www.funnelsthatprint.com/answering-service/law-firms).

@@ -1,7 +1,7 @@
 # Real Estate Answering Service That Qualifies Every Lead
 
 URL: https://www.funnelsthatprint.com/ai-receptionist/real-estate
-Last updated: 2026-11-30
+Last updated: 2026-12-16
 
 Our **real estate answering service** is an AI receptionist for real estate that answers sign calls, listing inquiries and seller questions when you are at a showing, a closing or asleep. It answers questions about the property from your approved listing details, finds out whether the caller is buying, selling or both, checks their timeline and financing status, books a showing or a valuation call into your calendar, and logs every conversation in your CRM. Fewer warm leads go cold because nobody picked up.
 
@@ -64,6 +64,16 @@ Many searches for a real estate answering service are looking for a human servic
 | Busy periods | Depends on staffing | Every call answered at once |
 
 Calls that need a person still transfer to your team. The full comparison is on our [AI answering service](https://www.funnelsthatprint.com/ai-answering-service) page, and night and weekend coverage is covered on the [after hours answering service](https://www.funnelsthatprint.com/after-hours-answering-service) page.
+
+## Answering service for realtors, brokers and investors
+
+The same setup works as an **answering service for realtors** working alone, for a brokerage and for investors, with different rules for each:
+
+- **Solo realtors:** one number, one calendar. Sign and listing calls are answered while you are at a showing, and the caller is booked or promised a callback.
+- **Brokerages:** calls are routed by listing, by area or round-robin across agents, with an office line for everything else and a summary of every call for the broker.
+- **Real estate investors:** seller calls from signs and mailers are answered, the property address, condition and timeline are taken, and motivated sellers are booked for a call with you.
+
+In every case the caller hears that they are speaking with an AI assistant, and anyone who asks for a person is transferred or called back.
 
 ## Lead qualification questions and CRM handoff
 
