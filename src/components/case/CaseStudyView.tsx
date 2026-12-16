@@ -52,7 +52,6 @@ export default function CaseStudyView({ page }: { page: CasePage }) {
   const adjacent = getAdjacentCases(page.slug);
   const benchmarks = getCaseBenchmarks(page.slug);
   const nextSteps = getCaseNextSteps(page.slug).filter((h) => linkTitle(h));
-  const quickA = page.summary.replace(/ It ran on [^.]*\.$/, "");
   const industryCount = getCasesForIndustry(industry.slug).length;
   const showHeadline =
     page.headline &&
@@ -188,12 +187,6 @@ export default function CaseStudyView({ page }: { page: CasePage }) {
                   ))}
                 </ul>
               )}
-
-              <section className="case-quick" aria-labelledby="case-quick-h">
-                <span className="tag">Quick answer</span>
-                <h2 id="case-quick-h">{page.primary.value} {page.primary.label.toLowerCase()}</h2>
-                <p>{quickA}</p>
-              </section>
 
               <div className="kcap open case-body">
                 <h2>The full breakdown</h2>

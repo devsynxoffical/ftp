@@ -54,10 +54,12 @@ export default function PageFaq({
       </div>
       <div className="page-faq-list">
         {faqs.map((f) => (
-          <div key={f.q} className="page-faq-item">
-            <h3>{f.q}</h3>
+          <details key={f.q} className="page-faq-item">
+            <summary>
+              <h3>{f.q}</h3>
+            </summary>
             <p>{f.a}</p>
-          </div>
+          </details>
         ))}
       </div>
     </section>

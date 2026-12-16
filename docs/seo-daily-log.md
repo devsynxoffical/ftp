@@ -72,3 +72,10 @@ Needs the owner
 - Google Analytics is not connected to the reporting tool, so lead clicks (WhatsApp, phone, email) cannot be counted in these runs.
 - A US phone number for the click to call link, if one exists (the site shows the +91 number).
 - Search Console: request indexing for /ai-agents and /blog/business-calls-going-to-voicemail.
+
+## 16 Dec 2026 (owner request, sitewide design change)
+
+- Removed the "Quick answer" box from every page template: service and city pages, case study pages, industry hubs, /about, /case-ecom, /case-leadgen, /scalelowticket. Hero is now a single column.
+- FAQ sections (all pages using the shared FAQ block, plus blog posts) changed from a card grid to dropdowns. Answers stay in the HTML, so FAQ schema still matches the page text.
+- This is a template change, not a content edit, so it does not reset the seven day clock for any page.
+- Watch: the quick answer block was a short answer near the top for answer engines. Check AI and featured snippet visibility on the 22 Dec read.

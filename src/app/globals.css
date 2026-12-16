@@ -3303,24 +3303,19 @@ main:has(> .robo:last-child) + .foot {
   gap: 16px;
   margin-top: 24px;
 }
-.post-faq-item {
-  background: var(--bg2);
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  padding: 22px;
-}
 .post-faq-item h3 {
   font-family: var(--disp);
   font-size: 17px;
   font-weight: 700;
   color: var(--fg);
-  margin: 0 0 10px 0;
+  margin: 0;
 }
 .post-faq-item p {
   font-size: 14.5px;
   line-height: 1.6;
   color: var(--body);
   margin: 0;
+  padding: 0 22px 20px;
 }
 
 /* Author Box */
@@ -4703,11 +4698,15 @@ main {
 .post-author-link i{font-style:normal}
 
 /* Page-level FAQ (case studies and hubs) */
-.page-faq .page-faq-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(24px,3vw,36px)}
-.page-faq .page-faq-item{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,2.2vw,26px)}
-.page-faq .page-faq-item h3{font-family:var(--disp);font-size:clamp(17px,1.3vw,20px);font-weight:700;letter-spacing:-.01em;margin:0 0 10px;color:var(--fg)}
-.page-faq .page-faq-item p{font-size:15px;line-height:1.6;color:var(--body);margin:0}
-@media (max-width:760px){.page-faq .page-faq-list{grid-template-columns:1fr}}
+.page-faq .page-faq-list{display:grid;gap:12px;max-width:920px;margin-top:clamp(24px,3vw,36px)}
+.page-faq .page-faq-item,.post-faq-item{background:var(--bg2);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.page-faq .page-faq-item summary,.post-faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:clamp(16px,1.8vw,22px) clamp(18px,2.2vw,26px)}
+.page-faq .page-faq-item summary::-webkit-details-marker,.post-faq-item summary::-webkit-details-marker{display:none}
+.page-faq .page-faq-item summary::after,.post-faq-item summary::after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:20px;line-height:1;color:var(--or);transition:transform .2s}
+.page-faq .page-faq-item[open] summary::after,.post-faq-item[open] summary::after{transform:rotate(45deg)}
+.page-faq .page-faq-item summary:focus-visible,.post-faq-item summary:focus-visible{outline:2px solid var(--or);outline-offset:-2px}
+.page-faq .page-faq-item h3{font-family:var(--disp);font-size:clamp(17px,1.3vw,20px);font-weight:700;letter-spacing:-.01em;margin:0;color:var(--fg)}
+.page-faq .page-faq-item p{font-size:15px;line-height:1.6;color:var(--body);margin:0;padding:0 clamp(18px,2.2vw,26px) clamp(18px,2vw,24px)}
 
 /* ---------------------------------------------------------------------------
    Case study pages (/case-studies/<slug>) and industry hubs
@@ -4937,7 +4936,7 @@ main {
 .sx-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:url(/img/hero/bg-poster.webp) center/cover no-repeat;opacity:.55}
 .sx-hero::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;z-index:-1;background:linear-gradient(to bottom,transparent,var(--bg))}
 .sx-hero .crumbs{margin-bottom:clamp(20px,3vw,32px)}
-.sx-hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(300px,.85fr);gap:clamp(32px,5vw,72px);align-items:center}
+.sx-hero-grid{display:grid;grid-template-columns:minmax(0,1fr);max-width:900px;gap:clamp(32px,5vw,72px);align-items:center}
 .sx-hero-copy .h1{font-size:clamp(38px,5vw,72px);line-height:1.02}
 .sx-hero-copy .seo-intro{max-width:58ch;margin-top:22px}
 .sx-hero-copy .seo-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}

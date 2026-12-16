@@ -111,15 +111,6 @@ export default function AboutPage() {
                 </Link>
               </div>
             </div>
-            <aside className="hx-qa sx-qa" aria-labelledby="about-quick-h">
-              <span className="hx-tag">Quick answer</span>
-              <h2 id="about-quick-h">What is Funnels That Print?</h2>
-              <p>
-                Funnels That Print is an AI automation agency founded in 2019 by Gaurav and Rahul Kapoor. It builds AI receptionists, AI
-                appointment setters, GoHighLevel CRM automation and booking funnels for service businesses, and publishes{" "}
-                {CASE_INDEX.length} client case studies with real ad-account and CRM screenshots.
-              </p>
-            </aside>
           </div>
         </div>
       </header>

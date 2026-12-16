@@ -224,21 +224,6 @@ export default function SeoPageView({ path }: { path: string }) {
                 ))}
               </ul>
             </div>
-            <aside className="hx-qa sx-qa" aria-labelledby="seo-quick-h">
-              <span className="hx-tag">{t.quick}</span>
-              <h2 id="seo-quick-h">{p.quick.q}</h2>
-              <p>{p.quick.a}</p>
-              {p.proof && p.proof.items.length > 1 && (
-                <div className="hx-qa-stats">
-                  {p.proof.items.slice(0, 3).map((it) => (
-                    <div key={it.href + it.label}>
-                      <b>{it.value}</b>
-                      <span>{it.label}</span>
-                    </div>
-                  ))}
-                </div>
-              )}
-            </aside>
           </div>
         </div>
       </header>
