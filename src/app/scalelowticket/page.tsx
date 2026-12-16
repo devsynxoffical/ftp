@@ -5,8 +5,7 @@ import Link from "next/link";
 import RoboSection from "@/components/RoboSection";
 import JournalPreview from "@/components/JournalPreview";
 import PageFaq from "@/components/PageFaq";
-import { PAGE_FAQS, PAGE_QUICK } from "@/data/pageFaqs";
-import QuickAnswer from "@/components/QuickAnswer";
+import { PAGE_FAQS } from "@/data/pageFaqs";
 import UFSquareMarquee from "@/components/UFSquareMarquee";
 import RealClientResults from "@/components/RealClientResults";
 import VideoTestimonials from "@/components/VideoTestimonials";
@@ -54,8 +53,6 @@ export default function Case847KPage() {
             </div>
           </div>
         </div>
-
-        <QuickAnswer q={PAGE_QUICK["scalelowticket"].q} a={PAGE_QUICK["scalelowticket"].a} className="cs-quick" />
 
         <div className="vid k2v rv">
           <video

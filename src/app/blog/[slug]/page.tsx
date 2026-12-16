@@ -321,10 +321,12 @@ export default async function BlogPostPage({ params }: PageProps) {
                   <h2>Frequently Asked Questions</h2>
                   <div className="post-faq-list">
                     {post.faqs.map((faq, idx) => (
-                      <div key={idx} className="post-faq-item">
-                        <h3>{faq.question}</h3>
+                      <details key={idx} className="post-faq-item">
+                        <summary>
+                          <h3>{faq.question}</h3>
+                        </summary>
                         <p>{faq.answer}</p>
-                      </div>
+                      </details>
                     ))}
                   </div>
                 </section>

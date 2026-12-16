@@ -7,7 +7,6 @@ import { getCaseCard, getCasesForIndustry } from "@/data/casePages";
 import { CASE_INDUSTRIES, type CaseIndustry, midSentence } from "@/data/caseIndustries";
 import { getBlogPostBySlug } from "@/data/blogPosts";
 import PageFaq from "@/components/PageFaq";
-import QuickAnswer from "@/components/QuickAnswer";
 import RoboSection from "@/components/RoboSection";
 import { industryBenchmark, money, times, MIN_N } from "@/data/benchmarks";
 
@@ -121,7 +120,6 @@ export default function IndustryHubView({ industry }: { industry: CaseIndustry }
             </div>
           </div>
 
-          <QuickAnswer q={industry.quick.q} a={industry.quick.a} id="ih-quick-h" />
 
           {PLAYBOOK[industry.slug] && (
             <p className="ih-play">
