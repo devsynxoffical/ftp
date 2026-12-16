@@ -111,6 +111,17 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
         h2: "Seasonal call spikes and maintenance plan bookings",
         html: `<p>HVAC call volume is not steady. A heat wave or a cold snap can bring a week of calls in one afternoon, and a human service or a single dispatcher cannot answer them all at once. The AI answers every call immediately, books emergencies first and offers routine callers the next open window. In quieter months the same system books tune-ups and maintenance plan visits, and usage costs fall with the call volume. The lead side of the business is covered on our <a href="/funnels-for/hvac">HVAC lead generation</a> page.</p>`,
       },
+      {
+        h2: "HVAC phone answering service: what callers get",
+        html: `<p>As an <strong>HVAC phone answering service</strong>, the receptionist picks up your main business number, not a separate hotline. A caller with no heat or no cooling gets the same four things on every call:</p>
+<ul>
+<li><strong>An answer on the first rings:</strong> day, night, weekends and holidays, with no hold queue.</li>
+<li><strong>The right questions:</strong> what is wrong, the address, the system type and whether anyone in the home is at risk.</li>
+<li><strong>A booked time:</strong> a service window from your live calendar, confirmed by text.</li>
+<li><strong>A person when it is urgent:</strong> emergencies are transferred to your on-call tech with a summary.</li>
+</ul>
+<p>Your office keeps its number and its staff. The service covers the calls they cannot take. Companies in Canada can read the <a href="/ai-answering-service/canada">Canadian version</a>, and the general service is on the <a href="/ai-answering-service">AI answering service</a> page.</p>`,
+      },
     ],
     proof: {
       heading: "HVAC results from our booking and follow-up systems",
@@ -125,6 +136,7 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
       { q: "Can an AI receptionist really handle HVAC emergency calls?", a: "It handles the first minute: it recognises emergency keywords, gives approved safety steps, and transfers the call to your on-call technician. It does not diagnose equipment or troubleshoot gas or electrical problems. If nobody answers the transfer, it books the earliest emergency slot and alerts your team by text." },
       { q: "Will customers know they are talking to AI?", a: "Yes. The greeting says it is your company's AI assistant. Callers mostly care that someone answers, understands the problem and books a time. Anyone who asks for a person is transferred or promised a callback straight away. We do not hide that it is AI." },
       { q: "Can it book into ServiceTitan or Housecall Pro?", a: "In most cases the receptionist books into a GoHighLevel or Google calendar and passes the job and call summary to your field service software through an integration or webhook. We confirm what your account supports before the build, so your dispatcher sees new jobs where they already work." },
+      { q: "Is this an HVAC phone answering service or a call center?", a: "It is an HVAC phone answering service run by an AI receptionist, not a call center with agents. It answers your own business number, asks what is wrong, books a service window from your calendar and transfers emergencies to your on-call tech. Callers are told at the start that they are speaking with an AI assistant." },
       { q: "What happens during peak season when hundreds of people call?", a: "The AI receptionist answers many calls at the same time, so callers are not left on hold. You set how many emergency slots it can book per day, and once those are full it books the next available window or takes details for a callback." },
       { q: "Can it quote prices for repairs or new systems?", a: "Only what you approve. Most HVAC companies let it quote a diagnostic or trip fee and a maintenance plan price, and book an in-home estimate for replacements. It never invents a price that is not in the script. If a caller pushes for a number, it offers the estimate visit." },
       { q: "How long does setup take?", a: "Five to ten business days. We map your call types, write the script, load your service area and FAQs, connect the calendar and transfer numbers, and run at least 50 test calls, including emergencies and strong accents, before forwarding your real line." },
@@ -133,7 +145,7 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
     ],
     related: ["/ai-receptionist", "/ai-receptionist/plumbers", "/ai-receptionist/contractors", "/funnels-for/hvac", "/speed-to-lead", "/ai-appointment-setter", "/gohighlevel-agency", "/case-studies/hvac-lead-generation", "/ai-answering-service/phoenix-az", "/ai-answering-service/chicago-il", "/ai-answering-service/miami-fl"],
     parent: RECEPTIONIST,
-    updated: "2026-11-30",
+    updated: "2026-12-16",
   },
   {
     path: "/ai-receptionist/plumbers",
@@ -443,6 +455,16 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
 <p>Calls that need a person still transfer to your team. The full comparison is on our <a href="/ai-answering-service">AI answering service</a> page, and night and weekend coverage is covered on the <a href="/after-hours-answering-service">after hours answering service</a> page.</p>`,
       },
       {
+        h2: "Answering service for realtors, brokers and investors",
+        html: `<p>The same setup works as an <strong>answering service for realtors</strong> working alone, for a brokerage and for investors, with different rules for each:</p>
+<ul>
+<li><strong>Solo realtors:</strong> one number, one calendar. Sign and listing calls are answered while you are at a showing, and the caller is booked or promised a callback.</li>
+<li><strong>Brokerages:</strong> calls are routed by listing, by area or round-robin across agents, with an office line for everything else and a summary of every call for the broker.</li>
+<li><strong>Real estate investors:</strong> seller calls from signs and mailers are answered, the property address, condition and timeline are taken, and motivated sellers are booked for a call with you.</li>
+</ul>
+<p>In every case the caller hears that they are speaking with an AI assistant, and anyone who asks for a person is transferred or called back.</p>`,
+      },
+      {
         h2: "Lead qualification questions and CRM handoff",
         html: `<ol>
 <li><strong>Buying, selling or both?</strong> The answer decides which agent and which calendar.</li>
@@ -475,6 +497,6 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
     ],
     related: ["/ai-receptionist", "/ai-appointment-setter/real-estate", "/funnels-for/real-estate", "/ai-receptionist/contractors", "/lead-reactivation", "/ai-appointment-setter", "/gohighlevel-agency", "/case-studies/real-estate-lead-generation", "/ai-answering-service/miami-fl", "/ai-answering-service/los-angeles-ca", "/ai-answering-service/sydney", "/ai-answering-service/toronto"],
     parent: RECEPTIONIST,
-    updated: "2026-11-30",
+    updated: "2026-12-16",
   },
 ];

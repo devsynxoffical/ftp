@@ -102,7 +102,7 @@ export const INTERNATIONAL_PAGES: SeoPage[] = [
       { q: "Is the price in pounds?", a: "Our builds are priced in US dollars: $999, $1,499 or $1,999 as a one-time fee. Your card or bank converts the payment to pounds at the rate on the day. Call minutes are billed separately by the voice platform, and we charge no monthly fee for the answering service." },
       { q: "Is an AI answering service allowed under UK data protection law?", a: "Businesses can use one, and the same rules apply as for any phone system that records calls: tell callers about recording, protect the data and delete it when it is no longer needed. This is general information, not legal advice, so confirm your own setup with your adviser or the ICO guidance." },
     ],
-    related: ["/ai-answering-service", "/ai-answering-service/london", "/ai-answering-service/australia", "/ai-answering-service/canada", "/ai-receptionist/plumbers", "/answering-service/law-firms", "/after-hours-answering-service", "/ai-answering-service/germany", "/ai-answering-service/uae"],
+    related: ["/ai-answering-service", "/ai-answering-service/deutschland", "/ai-answering-service/london", "/ai-answering-service/australia", "/ai-answering-service/canada", "/ai-receptionist/plumbers", "/answering-service/law-firms", "/after-hours-answering-service", "/ai-answering-service/germany", "/ai-answering-service/uae"],
     parent: PILLAR,
     updated: U,
   },
@@ -200,7 +200,7 @@ export const INTERNATIONAL_PAGES: SeoPage[] = [
       {
         h2: "What we set up for Canadian industries",
         html: `<ul>
-<li><strong>HVAC and plumbing:</strong> no-heat and frozen pipe calls triaged, booked and escalated to the on-call tech. See the <a href="/ai-receptionist/hvac">HVAC answering service</a> and the <a href="/ai-receptionist/plumbers">AI receptionist for plumbers</a>.</li>
+<li><strong>HVAC and plumbing:</strong> no-heat and frozen pipe calls triaged, booked and escalated to the on-call tech. See the <a href="/ai-receptionist/hvac">HVAC phone answering service</a> and the <a href="/ai-receptionist/plumbers">AI receptionist for plumbers</a>.</li>
 <li><strong>Contractors and renovators:</strong> estimate requests booked with project scope and postal code. See the <a href="/ai-receptionist/contractors">answering service for contractors</a>.</li>
 <li><strong>Real estate teams:</strong> buyer and seller calls qualified and routed to the right agent.</li>
 <li><strong>Law firms and clinics:</strong> intake and booking only. The agent gives no legal or medical advice. See the <a href="/answering-service/law-firms">answering service for law firms</a>.</li>
