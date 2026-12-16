@@ -15,6 +15,35 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | Sitewide contact blocks (phone link) | 14 Dec 2026 |
 | /ai-agents | 15 Dec 2026 |
 | /blog/business-calls-going-to-voicemail | 15 Dec 2026 (description) |
+| /ai-receptionist/hvac | 16 Dec 2026 |
+| /ai-receptionist/real-estate | 16 Dec 2026 |
+
+## 16 Dec 2026
+
+Search Console (Google), 7 to 13 Dec against 30 Nov to 6 Dec: 979 impressions and 0 clicks, against 596 impressions and 2 clicks. 59 pages shown.
+
+Index status checked today (10 of the 12 state and city pages published 11 Dec): texas, california, los-angeles-ca, chicago-il, dallas-tx, miami-fl, london, sydney and toronto are "Submitted and indexed", all crawled 15 Dec. florida is "URL is unknown to Google". phoenix-az and atlanta-ga were not checked today.
+
+Changes
+- /ai-receptionist/hvac: Google showed the Canada page for "hvac phone answering service" (13 impressions, average position 11.7) and the HVAC page did not use that phrase. Added the section "HVAC phone answering service: what callers get" and one matching FAQ. Title, description and H1 unchanged. The Canada page's link to it now uses the anchor "HVAC phone answering service".
+- /ai-receptionist/real-estate: shown for "answering service for realtors", "realtor answering service" and investor and broker variants at positions 33 to 93, with none of those phrases on the page. Added the section "Answering service for realtors, brokers and investors". Title, description and H1 unchanged.
+- /ai-answering-service/germany: related link to the German language page added (internal link only).
+
+Design check (390 and 1366 px): /ai-receptionist/hvac, /ai-receptionist/real-estate, /ai-answering-service/germany, /ai-answering-service/canada, /funnels-for/roofing, /glossary/crm-pipeline, /templates/ai-voice-agent-script, /compare/gohighlevel-vs-hubspot. No overflow, no broken images, one H1 on each. Nothing to fix.
+
+Left alone on purpose
+- Homepage, /ai-answering-service and /crm-automation titles: eligible again today, but the data gives no reason to change them (homepage average position 2.7 on 3 impressions).
+- /ai-agents and the voicemail post: changed 15 Dec, no data yet.
+
+Queue
+- 17 Dec: inspect florida, phoenix-az and atlanta-ga; check /case-studies ("sales funnel case studies", position 26) and /sales-funnel-audit (position 18 on one long question) for content gaps.
+- 18 Dec onward: first Search Console rows for the state and city pages.
+- 22 Dec: first read on the 15 Dec changes.
+- Design rotation next: blog index, a case study, locations hub, about, book a call.
+
+Needs the owner
+- Search Console: request indexing for /ai-answering-service/florida, /ai-receptionist/hvac and /ai-receptionist/real-estate.
+- Still open from 15 Dec: backlink plan approval, Google Analytics connection, a US phone number.
 
 ## 15 Dec 2026
 
