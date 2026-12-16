@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/34rko56dytg87.css","style"]
+:HL["/_next/static/chunks/17al64sfz-u8r.css","style"]
 :HL["/_next/static/chunks/19rhlcx2srev9.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"fitness-brand-70k-in-sales-at-4-37x-roas","s":["all"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"case-studies","h":131136,"c":"$Q2"}]]
-0:{"b":"vtMWl_-IRFwoUgpiuzE94","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"0HweZuos0_V_1sgCCdJbU","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
