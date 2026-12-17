@@ -17,6 +17,37 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | /blog/business-calls-going-to-voicemail | 15 Dec 2026 (description) |
 | /ai-receptionist/hvac | 16 Dec 2026 |
 | /ai-receptionist/real-estate | 16 Dec 2026 |
+| /sales-funnel-audit | 17 Dec 2026 |
+| /compare/funnel-agency-vs-freelancer | 17 Dec 2026 (one FAQ) |
+| /ai-receptionist/contractors | 17 Dec 2026 (one phrase) |
+
+## 17 Dec 2026
+
+Search Console (Google), 8 to 14 Dec against 1 to 7 Dec: 1,001 impressions and 0 clicks, against 707 impressions and 2 clicks. 61 pages shown, against 50.
+
+Index status checked today: /ai-answering-service/florida and /atlanta-ga are "URL is unknown to Google"; /phoenix-az is "Discovered, currently not indexed"; /case-studies (crawled 8 Dec) and /sales-funnel-audit (crawled 1 Dec) are "Submitted and indexed". The three city pages are in the sitemap and have 7 to 11 internal links each, so nothing on the site blocks them.
+
+Changes
+- /sales-funnel-audit: shown at average position 17.5 for a long question about which agency can audit a funnel and show where ad budget and leads are being lost. The page did not mention ad budget. Added the section "Where are ad budget and leads being lost?" and one matching FAQ. Title, description and H1 unchanged.
+- /compare/funnel-agency-vs-freelancer: average position 19.2 on 13 impressions, also shown for "what is a funnel agency" (position 50) with no definition on the page. Added the FAQ "What is a funnel agency?". Title, description and H1 unchanged.
+- /ai-receptionist/contractors: Google showed the Canada page for "contractor answering service" and "construction answering service" (positions 44 to 46) while this page sat near 81. Added the phrase "general contractor answering service" to the construction section, and the Canada page link to it now uses the anchor "contractor answering service" (link only on the Canada page).
+
+Design check (390 and 1366 px): /sales-funnel-audit, /compare/funnel-agency-vs-freelancer, /ai-receptionist/contractors, /ai-answering-service/canada, /blog, a case study, /locations, /about, /book-a-call. No overflow, no broken images, one H1 on each. Nothing to fix. These pages carry the 16 Dec template change (no quick answer box, FAQ dropdowns).
+
+Left alone on purpose
+- /case-studies ("sales funnel case studies", position 26): title, H1 and description already use the exact phrase.
+- /scalelowticket (104 impressions, position 44), /glossary/crm-pipeline (158, position 68), /compare/gohighlevel-vs-hubspot (92, position 79), /ai-agents (138, position 77, changed 15 Dec): wording already matches; the gap is authority.
+- /lead-generation-agency: outside this site's lane.
+- /blog/business-calls-going-to-voicemail: 29 impressions at position 7.4 in this window, against 80 at 5.8. Description changed 15 Dec, so most of this window predates it. Read on 22 Dec.
+
+Queue
+- 18 Dec: Canada and UK pages become eligible (changed 11 Dec); first rows for the state and city pages.
+- 22 Dec: first read on the 15 Dec changes and on the removal of the quick answer box.
+- Design rotation next: home, a tools page, contact, an industry hub, a glossary page.
+
+Needs the owner
+- Search Console: request indexing for /ai-answering-service/florida, /atlanta-ga and /phoenix-az, plus /sales-funnel-audit.
+- Still open: backlink plan approval, Google Analytics connection, a US phone number.
 
 ## 16 Dec 2026
 

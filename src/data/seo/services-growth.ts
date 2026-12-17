@@ -230,6 +230,11 @@ export const GROWTH_SERVICE_PAGES: SeoPage[] = [
 </tbody></table></div>`,
       },
       {
+        h2: "Where are ad budget and leads being lost?",
+        html: `<p>Budget and leads are lost in two different places, and the audit separates them. <strong>Ad budget</strong> is lost before the form: spend on audiences that never convert, ads whose promise the page does not repeat, and campaigns optimized for cheap form fills because tracking cannot see who booked or bought. <strong>Leads</strong> are lost after the form: slow first contact, too few attempts, missing reminders and contacts left in the CRM with no owner.</p>
+<p>For each stage we report how many people went in, how many came out and the ad spend attached to that step, so you can see which stage costs the most money per month. The fix plan is ranked by that number. If Meta ads feed the funnel, the same review covers the account structure and creative that our <a href="/facebook-ads-agency">Facebook ads team</a> manages.</p>`,
+      },
+      {
         h2: "What we usually find",
         html: `<p>Most owners expect the problem to be the ads or the page. In our audits, the larger loss usually sits after the form:</p>
 <ul>
@@ -281,6 +286,7 @@ export const GROWTH_SERVICE_PAGES: SeoPage[] = [
     },
     faqs: [
       { q: "How much does a sales funnel audit cost?", a: "We scope each audit on a call, because the effort depends on how many funnels, ad accounts and CRM pipelines are involved. We do not publish a fixed audit price. If you go ahead with a funnel rebuild with us, the audit is included as the first step rather than charged separately." },
+      { q: "Can you show where my ad budget and leads are being lost?", a: "Yes. The audit follows your funnel from ad click to closed deal and reports the drop-off and the spend at each stage. Ad budget is usually lost to weak audience and page match or blind tracking, and leads are usually lost to slow follow-up and missing reminders. Each leak is ranked by monthly revenue cost." },
       { q: "How long does an audit take?", a: "We agree the timeline on the strategy call, based on how many funnels, ad accounts and automations are involved, and start once we have read access to your ad account, pages, CRM and tracking. We also submit a test lead to experience the follow-up firsthand. You then receive the scorecard, ranked leak list, recorded walkthrough and fix plan, and we go through them together on a call." },
       { q: "What access do you need?", a: "Read access to your Meta or Google ad account, the funnel builder or website, the CRM and calendar, and any analytics or tag manager. Nothing is changed during the audit. If you already track results in a spreadsheet, share it so we can compare it against what the platforms report." },
       { q: "What is the most common problem you find?", a: "Slow or missing follow-up after the form. Many funnels generate enough leads but call them hours later, try once and send no reminders. Fixing that usually lifts booked calls faster than any new ad or page, which is why we fix the bottom of the funnel first." },
@@ -289,6 +295,6 @@ export const GROWTH_SERVICE_PAGES: SeoPage[] = [
     ],
     related: ["/speed-to-lead", "/ai-appointment-setter", "/meta-conversions-api-setup", "/tools/no-show-cost-calculator", "/templates/funnel-kpi-dashboard", "/landing-page-design", "/blog/reduce-sales-call-no-show-rate-reminder-automation", "/seo-expert", "/aeo-expert", "/geo-expert"],
     parent: HUB,
-    updated: U,
+    updated: "2026-12-17",
   },
 ];
