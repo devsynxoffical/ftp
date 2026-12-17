@@ -410,6 +410,7 @@ export const COMPARE_PAGES: SeoPage[] = [
       more: { label: "Browse 275+ results", href: "/case-studies" },
     },
     faqs: [
+      { q: "What is a funnel agency?", a: "A funnel agency is a team that plans, builds and runs the full path from ad click to booked call or sale: the offer, landing pages, forms, follow-up automation, CRM and tracking. Unlike a single freelancer, an agency covers strategy, copy, design, build and tracking with separate specialists inside one project." },
       { q: "How much does a sales funnel freelancer cost compared to an agency?", a: "Freelancer rates vary widely with experience and location, from budget template work to senior specialists who charge agency-level fees. Our agency builds are one-time fees of $999, $1,499 or $1,999 depending on scope. Compare the total cost of hiring every skill you need, not just the price of one page." },
       { q: "Are agencies just reselling freelancers?", a: "Some are, and it is worth asking. Ask who will write the copy, who builds the automations and who answers when something breaks. A good agency can name the people, show work they did themselves and explain how the pieces are tested together before launch. We use freelancers only for narrow tasks such as specialist video editing." },
       { q: "What should I ask before hiring either?", a: "Ask for case studies with real numbers in your industry, who owns the pages and accounts, how long the build takes, what happens after launch and how success is measured. Be wary of anyone who promises results without seeing your offer, or who measures success by pages delivered rather than cost per booked call or sale." },
@@ -418,7 +419,7 @@ export const COMPARE_PAGES: SeoPage[] = [
     ],
     related: ["/funnel-builder", "/compare/clickfunnels-alternatives", "/services", "/blog/how-much-does-a-sales-funnel-cost", "/tools/funnel-conversion-calculator", "/case-studies", "/compare", "/funnels-for/marketing-agencies", "/sales-funnel-audit"],
     parent: HUB,
-    updated: "2026-11-23",
+    updated: "2026-12-17",
   },
   {
     path: "/compare/vsl-funnel-vs-webinar-funnel",

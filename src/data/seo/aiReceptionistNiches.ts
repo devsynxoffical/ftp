@@ -350,7 +350,7 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
       },
       {
         h2: "Construction answering service for builders and general contractors",
-        html: `<p>The same setup works as a <strong>construction answering service</strong>. For builders and general contractors it answers calls about new builds, additions and remodels, collects the address, scope and target start date, and books a site visit. Larger or commercial jobs go straight to the owner or estimator, and calls from subcontractors and suppliers can be routed to the office instead of the booking flow. Estimate requests that come in through forms rather than calls are followed up by <a href="/ai-voice-agents">AI outbound calling</a> within a minute.</p>`,
+        html: `<p>The same setup works as a <strong>construction answering service</strong> or a general contractor answering service. For builders and general contractors it answers calls about new builds, additions and remodels, collects the address, scope and target start date, and books a site visit. Larger or commercial jobs go straight to the owner or estimator, and calls from subcontractors and suppliers can be routed to the office instead of the booking flow. Estimate requests that come in through forms rather than calls are followed up by <a href="/ai-voice-agents">AI outbound calling</a> within a minute.</p>`,
       },
     ],
     proof: {
@@ -374,7 +374,7 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
     ],
     related: ["/ai-receptionist", "/ai-receptionist/hvac", "/ai-receptionist/plumbers", "/funnels-for/roofing", "/funnels-for/home-services", "/lead-generation-agency", "/ai-appointment-setter", "/gohighlevel-agency", "/blog/business-calls-going-to-voicemail", "/blog/how-to-choose-an-answering-service", "/blog/answering-service-cost", "/pricing", "/ai-answering-service/chicago-il", "/ai-answering-service/london", "/ai-answering-service/toronto", "/ai-answering-service/dallas-tx"],
     parent: RECEPTIONIST,
-    updated: "2026-12-01",
+    updated: "2026-12-17",
   },
   {
     path: "/ai-receptionist/real-estate",

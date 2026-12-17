@@ -201,7 +201,7 @@ export const INTERNATIONAL_PAGES: SeoPage[] = [
         h2: "What we set up for Canadian industries",
         html: `<ul>
 <li><strong>HVAC and plumbing:</strong> no-heat and frozen pipe calls triaged, booked and escalated to the on-call tech. See the <a href="/ai-receptionist/hvac">HVAC phone answering service</a> and the <a href="/ai-receptionist/plumbers">AI receptionist for plumbers</a>.</li>
-<li><strong>Contractors and renovators:</strong> estimate requests booked with project scope and postal code. See the <a href="/ai-receptionist/contractors">answering service for contractors</a>.</li>
+<li><strong>Contractors and renovators:</strong> estimate requests booked with project scope and postal code. See the <a href="/ai-receptionist/contractors">contractor answering service</a>.</li>
 <li><strong>Real estate teams:</strong> buyer and seller calls qualified and routed to the right agent.</li>
 <li><strong>Law firms and clinics:</strong> intake and booking only. The agent gives no legal or medical advice. See the <a href="/answering-service/law-firms">answering service for law firms</a>.</li>
 </ul>`,
