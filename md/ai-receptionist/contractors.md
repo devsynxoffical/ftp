@@ -1,7 +1,7 @@
 # Answering service for contractors that books estimates 24/7
 
 URL: https://www.funnelsthatprint.com/ai-receptionist/contractors
-Last updated: 2026-12-01
+Last updated: 2026-12-17
 
 Our **answering service for contractors** is an AI receptionist for contractors that answers your phone while you are on site, so remodelling, roofing, painting, flooring and general contracting leads are not lost to voicemail. It asks about the project, the address, the timeline and the budget range, books an on-site estimate into your calendar, sends hot leads to you by transfer or text, and logs every call in your CRM. You stop paying for ads and leads that ring out.
 
@@ -79,7 +79,7 @@ Calls that need a person still transfer to you. The full comparison is on our [A
 
 ## Construction answering service for builders and general contractors
 
-The same setup works as a **construction answering service**. For builders and general contractors it answers calls about new builds, additions and remodels, collects the address, scope and target start date, and books a site visit. Larger or commercial jobs go straight to the owner or estimator, and calls from subcontractors and suppliers can be routed to the office instead of the booking flow. Estimate requests that come in through forms rather than calls are followed up by [AI outbound calling](https://www.funnelsthatprint.com/ai-voice-agents) within a minute.
+The same setup works as a **construction answering service** or a general contractor answering service. For builders and general contractors it answers calls about new builds, additions and remodels, collects the address, scope and target start date, and books a site visit. Larger or commercial jobs go straight to the owner or estimator, and calls from subcontractors and suppliers can be routed to the office instead of the booking flow. Estimate requests that come in through forms rather than calls are followed up by [AI outbound calling](https://www.funnelsthatprint.com/ai-voice-agents) within a minute.
 
 ## Published results
 

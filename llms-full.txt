@@ -321,7 +321,7 @@ A: Yes. Calls can be routed by listing, by area or by round-robin across agents,
 
 ### Answering Service for Contractors: Book Estimates 24/7
 URL: https://www.funnelsthatprint.com/ai-receptionist/contractors
-Last updated: 2026-12-01
+Last updated: 2026-12-17
 What is an answering service for contractors? An answering service for contractors picks up your calls while you are on site. Ours is an AI receptionist: it answers 24/7, asks about the project, address, timeline and budget, books an on-site estimate and transfers urgent or large jobs to you. It is part of our one-time $1,999 suite and goes live in 5 to 10 days.
 Q: Can an AI receptionist book on-site estimates for contractors?
 A: Yes. It checks the address against your service area, asks about the project, and offers estimate slots from your calendar sized for that type of job. The homeowner gets a text confirmation and a reminder before the visit, and the booking, project notes and address land on the contact in your CRM, so you can plan the route and the estimate before you arrive.
@@ -646,16 +646,16 @@ A: HubSpot. Its interface is cleaner and new reps pick it up quickly. GoHighLeve
 
 ### Funnel Agency vs Freelancer: Cost, Risk and Who to Hire
 URL: https://www.funnelsthatprint.com/compare/funnel-agency-vs-freelancer
-Last updated: 2026-11-23
+Last updated: 2026-12-17
 Should I hire a funnel agency or a freelancer? Hire a freelancer when the job is narrow and you can manage it yourself: one landing page, a design refresh or a single workflow. Hire an agency when results depend on several skills working together, such as copy, build, CRM automation, AI follow-up and tracking, and you want one team accountable for the outcome.
+Q: What is a funnel agency?
+A: A funnel agency is a team that plans, builds and runs the full path from ad click to booked call or sale: the offer, landing pages, forms, follow-up automation, CRM and tracking. Unlike a single freelancer, an agency covers strategy, copy, design, build and tracking with separate specialists inside one project.
 Q: How much does a sales funnel freelancer cost compared to an agency?
 A: Freelancer rates vary widely with experience and location, from budget template work to senior specialists who charge agency-level fees. Our agency builds are one-time fees of $999, $1,499 or $1,999 depending on scope. Compare the total cost of hiring every skill you need, not just the price of one page.
 Q: Are agencies just reselling freelancers?
 A: Some are, and it is worth asking. Ask who will write the copy, who builds the automations and who answers when something breaks. A good agency can name the people, show work they did themselves and explain how the pieces are tested together before launch. We use freelancers only for narrow tasks such as specialist video editing.
 Q: What should I ask before hiring either?
 A: Ask for case studies with real numbers in your industry, who owns the pages and accounts, how long the build takes, what happens after launch and how success is measured. Be wary of anyone who promises results without seeing your offer, or who measures success by pages delivered rather than cost per booked call or sale.
-Q: Can I start with a freelancer and switch to an agency later?
-A: Yes, and many businesses do. The main risk is ownership: make sure pages, domains, CRM data and ad accounts are in your name from day one, so switching does not mean rebuilding from scratch. An agency taking over usually begins with an audit of what already works before changing anything.
 
 ### AI Voice Agent vs Human Setter: Cost, Speed, Results
 URL: https://www.funnelsthatprint.com/compare/ai-voice-agent-vs-human-setter

@@ -1,7 +1,7 @@
 # A sales funnel audit that finds where your leads and revenue leak
 
 URL: https://www.funnelsthatprint.com/sales-funnel-audit
-Last updated: 2026-11-09
+Last updated: 2026-12-17
 
 A **sales funnel audit** from Funnels That Print checks every step between the ad and the closed deal: offer, ad-to-page match, page speed, form friction, follow-up speed, reminders and show rate, CRM pipeline and tracking. You get a ranked list of leaks with the revenue each one costs, and we fix them in order of impact rather than rebuilding what already works.
 
@@ -21,6 +21,12 @@ A sales funnel audit is a step-by-step review of how traffic becomes revenue, me
 | Reminders and show rate | Confirmation, reminder timing and channels, no-show recovery |
 | CRM pipeline | Stages, ownership, lost reasons, leads that were never worked |
 | Tracking | Pixel, [Conversions API](https://www.funnelsthatprint.com/meta-conversions-api-setup), deduplication, CRM events sent back to ads |
+
+## Where are ad budget and leads being lost?
+
+Budget and leads are lost in two different places, and the audit separates them. **Ad budget** is lost before the form: spend on audiences that never convert, ads whose promise the page does not repeat, and campaigns optimized for cheap form fills because tracking cannot see who booked or bought. **Leads** are lost after the form: slow first contact, too few attempts, missing reminders and contacts left in the CRM with no owner.
+
+For each stage we report how many people went in, how many came out and the ad spend attached to that step, so you can see which stage costs the most money per month. The fix plan is ranked by that number. If Meta ads feed the funnel, the same review covers the account structure and creative that our [Facebook ads team](https://www.funnelsthatprint.com/facebook-ads-agency) manages.
 
 ## What we usually find
 
@@ -72,6 +78,10 @@ The audit is scoped on a call because the work depends on how many funnels, ad a
 ### How much does a sales funnel audit cost?
 
 We scope each audit on a call, because the effort depends on how many funnels, ad accounts and CRM pipelines are involved. We do not publish a fixed audit price. If you go ahead with a funnel rebuild with us, the audit is included as the first step rather than charged separately.
+
+### Can you show where my ad budget and leads are being lost?
+
+Yes. The audit follows your funnel from ad click to closed deal and reports the drop-off and the spend at each stage. Ad budget is usually lost to weak audience and page match or blind tracking, and leads are usually lost to slow follow-up and missing reminders. Each leak is ranked by monthly revenue cost.
 
 ### How long does an audit take?
 

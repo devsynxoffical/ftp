@@ -1,7 +1,7 @@
 # Funnel agency vs freelancer: who should build your funnel?
 
 URL: https://www.funnelsthatprint.com/compare/funnel-agency-vs-freelancer
-Last updated: 2026-11-23
+Last updated: 2026-12-17
 
 **Funnel agency vs freelancer** is a question about scope. A good freelancer is the cheapest way to get one excellent page or one clean automation. An agency is the safer way to get copy, design, build, CRM, follow-up and tracking working together. Here is an honest verdict from an agency that also hires freelancers.
 
@@ -55,6 +55,10 @@ Whoever you hire, ask for case studies with real numbers in your industry, confi
 - $388,000: MVA revenue on $20,324 ad spend (https://www.funnelsthatprint.com/case-studies/mva-388k-revenue-on-20k-ad-spend)
 
 ## Frequently asked questions
+
+### What is a funnel agency?
+
+A funnel agency is a team that plans, builds and runs the full path from ad click to booked call or sale: the offer, landing pages, forms, follow-up automation, CRM and tracking. Unlike a single freelancer, an agency covers strategy, copy, design, build and tracking with separate specialists inside one project.
 
 ### How much does a sales funnel freelancer cost compared to an agency?
 
