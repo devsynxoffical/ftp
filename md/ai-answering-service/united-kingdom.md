@@ -1,7 +1,7 @@
 # AI Answering Service for UK Businesses
 
 URL: https://www.funnelsthatprint.com/ai-answering-service/united-kingdom
-Last updated: 2026-12-07
+Last updated: 2026-12-19
 
 Looking for an **answering service in the UK**? Our AI answering service works as a telephone answering service and virtual receptionist for UK tradespeople, estate agents, solicitors and clinics. It answers every call in UK time, day or night, handles common questions, books the appointment into your diary and texts your team a summary. You keep your existing number. The build is a one-time fee, and most setups are live within 5 to 10 business days of the kickoff call.
 
@@ -15,6 +15,12 @@ You divert unanswered or out-of-hours calls from your existing UK number to the 
 - **One time zone, with a clock change.** The agent follows GMT in winter and British Summer Time in summer, so opening hours and bookings stay correct all year.
 - **UK wording.** Scripts use the terms your callers use: diary, postcode, quote, call-out, engineer, solicitor, estate agent.
 - **All four nations.** We set it up remotely for businesses in England, Scotland, Wales and Northern Ireland.
+
+## Automated phone answering that books, not a phone menu
+
+Most **automated phone answering** in the UK is a recorded menu: press 1 for sales, press 2 for accounts, then voicemail. Callers who want a quote or an appointment often hang up and ring the next business. Our automated answering service works differently. The caller speaks normally, the AI asks the questions your team would ask, such as the postcode, the problem and a good time, and books the slot into your diary while the caller is still on the line.
+
+It covers the jobs people expect from an automated call answering service: answering every call, taking messages, routing urgent calls to a mobile and sending a summary by text or email. The difference is that the call ends with a booking or a qualified enquiry instead of a voicemail. For calls only outside opening hours, see the [after-hours answering service](https://www.funnelsthatprint.com/after-hours-answering-service).
 
 ## What we set up for UK industries
 
@@ -56,6 +62,10 @@ Yes. You keep your current landline, 03, 0800 or mobile number and set a divert 
 ### Does it work outside UK office hours and on bank holidays?
 
 Yes. The agent answers 24 hours a day, including evenings, weekends and bank holidays. You decide what happens out of hours: book the next available slot, take a detailed message, or send genuine emergencies, such as a burst pipe, straight to your on-call phone.
+
+### Is this an automated answering service or a phone menu?
+
+It is an automated answering service without a phone menu. Callers talk to the AI in plain English instead of pressing buttons. It answers questions, takes the details your team needs and books appointments into your diary during the call. Calls that need a person are transferred, and you get a text summary of every call.
 
 ### Does the AI have a British voice?
 

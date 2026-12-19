@@ -1,7 +1,7 @@
 # AI Answering Service for Canadian Businesses
 
 URL: https://www.funnelsthatprint.com/ai-answering-service/canada
-Last updated: 2026-12-07
+Last updated: 2026-12-19
 
 Looking for an **answering service in Canada** that books the job instead of taking a message? Our AI answering service acts as a virtual receptionist for contractors, HVAC and plumbing companies, real estate teams, clinics and law firms from British Columbia to Newfoundland. It answers every call in the caller's time zone, handles common questions, books the appointment and texts your team a summary. The build is a one-time fee, and most setups are live within 5 to 10 business days.
 
