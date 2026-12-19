@@ -67,6 +67,11 @@ export const INTERNATIONAL_PAGES: SeoPage[] = [
 </ul>`,
       },
       {
+        h2: "Automated phone answering that books, not a phone menu",
+        html: `<p>Most <strong>automated phone answering</strong> in the UK is a recorded menu: press 1 for sales, press 2 for accounts, then voicemail. Callers who want a quote or an appointment often hang up and ring the next business. Our automated answering service works differently. The caller speaks normally, the AI asks the questions your team would ask, such as the postcode, the problem and a good time, and books the slot into your diary while the caller is still on the line.</p>
+<p>It covers the jobs people expect from an automated call answering service: answering every call, taking messages, routing urgent calls to a mobile and sending a summary by text or email. The difference is that the call ends with a booking or a qualified enquiry instead of a voicemail. For calls only outside opening hours, see the <a href="/after-hours-answering-service">after-hours answering service</a>.</p>`,
+      },
+      {
         h2: "What we set up for UK industries",
         html: `<ul>
 <li><strong>Trades:</strong> plumbers, heating engineers, electricians and builders who are on a job when the phone rings. The agent takes the postcode and the problem and books the visit. See the <a href="/ai-receptionist/plumbers">AI receptionist for plumbers</a> and <a href="/ai-receptionist/contractors">for contractors</a>.</li>
@@ -98,13 +103,14 @@ export const INTERNATIONAL_PAGES: SeoPage[] = [
     faqs: [
       { q: "Can I keep my existing UK phone number?", a: "Yes. You keep your current landline, 03, 0800 or mobile number and set a divert to the AI for calls you cannot answer, or for all calls outside opening hours. Customers dial the same number as before. If you want a separate number for adverts or tracking, we can add one." },
       { q: "Does it work outside UK office hours and on bank holidays?", a: "Yes. The agent answers 24 hours a day, including evenings, weekends and bank holidays. You decide what happens out of hours: book the next available slot, take a detailed message, or send genuine emergencies, such as a burst pipe, straight to your on-call phone." },
+      { q: "Is this an automated answering service or a phone menu?", a: "It is an automated answering service without a phone menu. Callers talk to the AI in plain English instead of pressing buttons. It answers questions, takes the details your team needs and books appointments into your diary during the call. Calls that need a person are transferred, and you get a text summary of every call." },
       { q: "Does the AI have a British voice?", a: "Voice platforms offer a range of English voices, including British accents. On the kickoff call you choose the voice, and we test it with UK place names, postcodes and the terms your trade uses before launch. If a caller is not understood, the call transfers to your team." },
       { q: "Is the price in pounds?", a: "Our builds are priced in US dollars: $999, $1,499 or $1,999 as a one-time fee. Your card or bank converts the payment to pounds at the rate on the day. Call minutes are billed separately by the voice platform, and we charge no monthly fee for the answering service." },
       { q: "Is an AI answering service allowed under UK data protection law?", a: "Businesses can use one, and the same rules apply as for any phone system that records calls: tell callers about recording, protect the data and delete it when it is no longer needed. This is general information, not legal advice, so confirm your own setup with your adviser or the ICO guidance." },
     ],
     related: ["/ai-answering-service", "/ai-answering-service/deutschland", "/ai-answering-service/london", "/ai-answering-service/australia", "/ai-answering-service/canada", "/ai-receptionist/plumbers", "/answering-service/law-firms", "/after-hours-answering-service", "/ai-answering-service/germany", "/ai-answering-service/uae"],
     parent: PILLAR,
-    updated: U,
+    updated: "2026-12-19",
   },
   {
     path: "/ai-answering-service/australia",
@@ -177,7 +183,7 @@ export const INTERNATIONAL_PAGES: SeoPage[] = [
     keyword: "answering service canada",
     serviceType: "AI answering service",
     area: { name: "Canada", type: "Country" },
-    title: "AI Answering Service Canada: 24/7 Call Answering",
+    title: "AI Answering Service Canada: 24/7 AI Receptionist",
     description: "AI answering service for Canadian businesses: calls answered 24/7 across six time zones, in English or French, with jobs booked. Live in 5-10 days.",
     eyebrow: "Canada",
     h1: "AI Answering Service for Canadian Businesses",
@@ -233,9 +239,9 @@ export const INTERNATIONAL_PAGES: SeoPage[] = [
       { q: "Is the price in Canadian dollars?", a: "Builds are priced in US dollars: $999, $1,499 or $1,999 as a one-time fee. Your card or bank converts the payment to Canadian dollars at the rate on the day. Call minutes are billed by the voice platform, and we do not charge a monthly fee for the answering service." },
       { q: "Does it comply with CASL and the Do Not Call List?", a: "The system is built to support compliance: consent is captured and stored with a timestamp, calling windows are set to the permitted hours, and unsubscribes are honored. You remain responsible for how your business uses it, so confirm your obligations with your own legal adviser. This is general information only." },
     ],
-    related: ["/ai-answering-service", "/ai-answering-service/toronto", "/ai-answering-service/united-kingdom", "/ai-answering-service/australia", "/ai-receptionist/hvac", "/ai-receptionist/contractors", "/after-hours-answering-service", "/ai-answering-service/germany", "/ai-answering-service/uae"],
+    related: ["/ai-answering-service", "/ai-answering-service/deutschland", "/ai-answering-service/toronto", "/ai-answering-service/united-kingdom", "/ai-answering-service/australia", "/ai-receptionist/hvac", "/ai-receptionist/contractors", "/after-hours-answering-service", "/ai-answering-service/germany", "/ai-answering-service/uae"],
     parent: PILLAR,
-    updated: U,
+    updated: "2026-12-19",
   },
   {
     path: "/ai-answering-service/germany",

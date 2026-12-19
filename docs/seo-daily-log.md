@@ -20,6 +20,43 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | /sales-funnel-audit | 17 Dec 2026 |
 | /compare/funnel-agency-vs-freelancer | 17 Dec 2026 (one FAQ) |
 | /ai-receptionist/contractors | 17 Dec 2026 (one phrase) |
+| /ai-answering-service/united-kingdom | 19 Dec 2026 |
+| /ai-answering-service/canada | 19 Dec 2026 (title) |
+
+## 19 Dec 2026
+
+The 18 Dec run stopped after the data pull and shipped nothing. Today's run covers both days.
+
+Search Console (Google), 10 to 16 Dec against 3 to 9 Dec: 955 impressions and 1 click (on /case-studies), against 857 impressions and 2 clicks. 61 pages shown.
+
+Index status checked today: /ai-answering-service/florida "URL is unknown to Google"; /phoenix-az and /atlanta-ga "Discovered, currently not indexed"; /ai-receptionist/hvac, /ai-receptionist/real-estate and /ai-agents "Submitted and indexed" (/ai-agents recrawled 19 Dec, so the 15 Dec section is now seen by Google).
+
+Changes
+- /ai-answering-service/united-kingdom: 95 impressions at average position 79, many for "automated phone answering", "automated call answering service" and "automated answering service", none of which the page used. Added the section "Automated phone answering that books, not a phone menu" (links to the after-hours page) and one matching FAQ. Title, description and H1 unchanged.
+- /ai-answering-service/canada: 110 impressions; "ai answering service canada" (22, position 63) and "ai receptionist canada" (17, position 83). Title now names both.
+  - Before: "AI Answering Service Canada: 24/7 Call Answering"
+  - After: "AI Answering Service Canada: 24/7 AI Receptionist"
+  - Description and H1 unchanged. Related link to /ai-answering-service/deutschland added.
+
+Design check (390 and 1366 px): /ai-answering-service/united-kingdom, /ai-answering-service/canada, /, /tools/cost-per-lead-calculator, /contact, /glossary/crm-pipeline, /industries. No overflow, no broken images, one H1 on each. Nothing to fix.
+
+Note: the audit script's FAQ word count no longer reads FAQs since they became dropdowns (16 Dec). The new FAQ was counted by hand (56 words). Fix the script before the next FAQ edit.
+
+Left alone on purpose
+- /scalelowticket (91 impressions, positions 35 to 58 on SLO searches): already has the SLO and self-liquidating questions in its FAQ.
+- /blog/best-funnel-builder-2026 (position 13.8; mortgage question at 9): already has a mortgage section and FAQ.
+- /compare (position 8.1): its impressions come from unrelated software questions.
+- /pricing (position 23): pricing page, not changed under the standing rules.
+
+Queue
+- 20 Dec: fix the FAQ count in the audit script; look at /aeo-expert (22 impressions, position 51).
+- 22 Dec: first read on the 15 Dec changes and the quick answer removal.
+- 24 Dec: first read on the 17 Dec changes.
+- Design rotation next: a blog post, a case study, /locations, /services, a compare page.
+
+Needs the owner
+- Search Console: request indexing for /ai-answering-service/florida, /phoenix-az and /atlanta-ga (still not indexed eight days after publishing), plus /ai-answering-service/united-kingdom.
+- Still open: backlink plan approval, Google Analytics connection, a US phone number.
 
 ## 17 Dec 2026
 
