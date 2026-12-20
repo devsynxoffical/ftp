@@ -22,6 +22,34 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | /ai-receptionist/contractors | 17 Dec 2026 (one phrase) |
 | /ai-answering-service/united-kingdom | 19 Dec 2026 |
 | /ai-answering-service/canada | 19 Dec 2026 (title) |
+| /aeo-expert | 20 Dec 2026 (one heading, one sentence) |
+
+## 20 Dec 2026
+
+Search Console (Google), 11 to 17 Dec against 4 to 10 Dec: 937 impressions and 1 click (on /case-studies), against 885 impressions and 1 click. 61 pages shown.
+
+Index status checked today: /ai-answering-service/florida, /phoenix-az and /atlanta-ga all "Discovered, currently not indexed" (Florida moved up from "unknown to Google"). /sales-funnel-audit (recrawled 19 Dec) and /ai-receptionist/contractors (recrawled 19 Dec) "Submitted and indexed", so Google has seen the 17 Dec changes. /compare/funnel-agency-vs-freelancer "Submitted and indexed", last crawled 5 Nov, so its 17 Dec FAQ is not seen yet.
+
+Changes
+- /aeo-expert: bug fix. The section "The pattern on this site" still said every page has a question and short answer under the hero, which stopped being true when the quick answer box was removed on 16 Dec. Now it says the direct answer sits in the opening paragraph. Also: the H2 "What an AEO expert changes on a page" is now "What an answer engine optimization expert changes on a page", since that phrase gets impressions (position 76 last week) and was not on the page. Title, description and H1 unchanged.
+
+Design check (390 and 1366 px): /aeo-expert, a blog post, /case-studies/hvac-36k-in-revenue, /services, /compare/gohighlevel-vs-hubspot. No overflow, no broken images, one H1 on each. Nothing to fix.
+
+Correction to the 19 Dec note: the audit script's FAQ check was working; it reports only answers under 40 words, and there were none. Today it was extended to read blog FAQs too, and it finds 21 blog FAQ answers under 40 words on 10 posts.
+
+Left alone on purpose
+- /scalelowticket (77 impressions, positions 33 to 57): FAQ already covers SLO and self-liquidating questions.
+- /geo-expert ("geo expert", 9 impressions, position 59): keyword already in title, H1 and intro.
+- /lead-generation-agency: outside this site's lane.
+
+Queue
+- 21 Dec: lengthen the short blog FAQ answers (21 answers on 10 posts) to 40 to 60 words, a few posts a day, skipping any post changed in the last 7 days.
+- 22 Dec: first read on the 15 Dec changes and the quick answer removal.
+- 24 Dec: first read on the 17 Dec changes.
+
+Needs the owner
+- Search Console: request indexing for /ai-answering-service/florida, /phoenix-az and /atlanta-ga, plus /ai-answering-service/united-kingdom and /compare/funnel-agency-vs-freelancer.
+- Still open: backlink plan approval, Google Analytics connection, a US phone number.
 
 ## 19 Dec 2026
 
