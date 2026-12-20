@@ -136,7 +136,7 @@ export const SEARCH_EXPERT_PAGES: SeoPage[] = [
 <p>In each case the engine needs a short, clear, self-contained answer it can lift. Pages that bury the answer in the fifth paragraph rarely get picked.</p>`,
       },
       {
-        h2: "What an AEO expert changes on a page",
+        h2: "What an answer engine optimization expert changes on a page",
         html: `<ol>
 <li><strong>Put the question in a heading</strong>, worded the way people ask it.</li>
 <li><strong>Answer it in the next 40 to 60 words</strong>, in plain language, with the key number or fact included.</li>
@@ -148,7 +148,7 @@ export const SEARCH_EXPERT_PAGES: SeoPage[] = [
       },
       {
         h2: "The pattern on this site",
-        html: `<p>Every service page here follows that pattern, including the one you are reading: a question and a short answer directly under the hero, then sections, then FAQs with matching schema. The supporting pieces are live and public:</p>${OWN_LIST}`,
+        html: `<p>Every service page here follows that pattern, including the one you are reading: a direct answer in the opening paragraph, sections headed by the questions buyers ask, then FAQs with matching schema. The supporting pieces are live and public:</p>${OWN_LIST}`,
       },
       {
         h2: "AEO for businesses that sell by phone",
@@ -169,7 +169,7 @@ export const SEARCH_EXPERT_PAGES: SeoPage[] = [
     ],
     related: ["/seo-expert", "/geo-expert", "/ai-receptionist", "/ai-chat-agent", "/sales-funnel-audit", "/glossary", "/about"],
     parent: HUB,
-    updated: U,
+    updated: "2026-12-20",
   },
   {
     path: "/geo-expert",
