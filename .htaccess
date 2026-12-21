@@ -18,6 +18,10 @@ RewriteRule ^(.+)/$ /$1 [L,R=301]
 # Lead forms
 RewriteRule ^api/(contact|newsletter)$ api/contact.php [L]
 
+# WhatsApp click counter and stats page
+RewriteRule ^api/wa-clicks$ api/wa.php [L]
+RewriteRule ^api/data/ - [F]
+
 # MCP server for AI agents (card: /.well-known/mcp/server-card.json)
 RewriteRule ^mcp$ api/mcp.php [L]
 

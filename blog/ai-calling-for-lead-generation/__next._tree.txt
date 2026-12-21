@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/17al64sfz-u8r.css","style"]
+:HL["/_next/static/chunks/0q83l71s2_e5w.css","style"]
 :HL["/_next/static/chunks/19rhlcx2srev9.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"ai-calling-for-lead-generation","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":64,"c":"$Q2"}]]
-0:{"b":"nrQgHSNslKx4PJrIezzox","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"M8Cvd3ILBtT4dBblLEUuZ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
