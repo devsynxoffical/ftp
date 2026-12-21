@@ -2,7 +2,7 @@
 
 URL: https://www.funnelsthatprint.com/blog/ai-receptionist-vs-virtual-receptionist
 Author: Rahul Kapoor
-Published: 2026-11-30 · Updated: 2026-11-30
+Published: 2026-11-30 · Updated: 2026-12-21
 
 ## Key takeaways
 
@@ -86,16 +86,16 @@ Yes, for ongoing costs. PATLive, a fully human service, lists $349 a month for 2
 
 ### Can an AI receptionist replace a virtual receptionist?
 
-For routine calls, after-hours calls and booking, yes. For sensitive, emotional or complex conversations a person is still better, which is why most setups transfer those calls to your team or keep a human service for them.
+For routine calls, after-hours calls and booking, yes. It answers at once, follows your script and books into your calendar. For sensitive, emotional or complex conversations a person is still better, which is why most setups transfer those calls to your team or keep a human service for them.
 
 ### Which is better for after-hours calls?
 
-An AI receptionist. It answers every call at once at any hour and books the appointment during the call, so night and weekend callers do not wait until morning for a callback.
+An AI receptionist. It answers every call at once at any hour and books the appointment during the call, so night and weekend callers do not wait until morning for a callback. Urgent calls can still be routed to an on-call phone, and your team gets a summary of every call.
 
 ### Do callers mind talking to an AI receptionist?
 
-Most callers care about a fast answer and a booked time. We set the receptionist to introduce itself as an AI assistant, and anyone who asks for a person is transferred or offered a callback.
+Most callers care about a fast answer and a booked time more than who picks up. We set the receptionist to introduce itself as an AI assistant at the start of the call, and anyone who asks for a person is transferred to your team or offered a callback at a time that suits them.
 
 ### How long does it take to switch to an AI receptionist?
 
-Setup takes 5 to 10 business days. You keep your existing number and forward unanswered or after-hours calls to the AI, so you can start with overflow only and expand later.
+Setup takes 5 to 10 business days from the kickoff call. You keep your existing number and forward unanswered or after-hours calls to the AI, so you can start with overflow only, check the call summaries for a few weeks and then expand to more of your calls.

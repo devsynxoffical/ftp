@@ -2,7 +2,7 @@
 
 URL: https://www.funnelsthatprint.com/blog/ai-receptionist-cost
 Author: Rahul Kapoor
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-21
 
 ## Key takeaways
 
@@ -71,7 +71,7 @@ After the one-time build, the monthly cost is the call minutes: usually $0.10 to
 
 ### How much does it cost to set up an AI receptionist?
 
-Our AI receptionist build is included in the $1,999 complete suite, a one-time price that also covers the funnel, CRM and automations. Setup takes 5 to 10 business days.
+Our AI receptionist build is included in the $1,999 complete suite, a one-time price that also covers the funnel, CRM and automations. There is no monthly fee from us. Setup takes 5 to 10 business days, and call minutes are paid to the voice platform at its own rates.
 
 ### Is an AI receptionist cheaper than a human receptionist?
 
@@ -79,7 +79,7 @@ For answering and booking routine calls, yes. A human answering service such as 
 
 ### Are there hidden costs with an AI receptionist?
 
-The costs to ask about are phone numbers, text messages sent as follow-up, and any monthly platform subscription. With our builds you pay those directly to the platform at its rates, and we charge no per-call fee.
+The costs to ask about are phone numbers, text messages sent as follow-up, call minutes and any monthly platform subscription. With our builds you pay those directly to each platform at its own rates, so nothing is marked up, and we charge no per-call fee and no monthly fee.
 
 ### Can a small business afford an AI receptionist?
 
@@ -87,4 +87,4 @@ Usually yes, because the ongoing cost follows your call volume. A business with 
 
 ### Does an AI receptionist charge per call or per minute?
 
-Voice platforms bill per minute of talk time, not per call. A two-minute booking call at $0.10 to $0.25 per minute costs about $0.20 to $0.50.
+Voice platforms bill per minute of talk time, not per call. A two-minute booking call at $0.10 to $0.25 per minute costs about $0.20 to $0.50. Short calls, such as a caller asking for opening hours, cost less, and longer intake calls cost more.
