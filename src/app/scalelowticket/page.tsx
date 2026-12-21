@@ -1,5 +1,6 @@
 "use client";
 
+import WhatsAppCta from "@/components/WhatsAppCta";
 import { useState, useRef } from "react";
 import Link from "next/link";
 import RoboSection from "@/components/RoboSection";
@@ -47,6 +48,7 @@ export default function Case847KPage() {
               <Link className="btn o" href="/contact">
                 Build my LTO funnel <i>&#8599;</i>
               </Link>
+              <WhatsAppCta path="/scalelowticket" />
               <a className="btn w" href="#k2m">
                 See the numbers
               </a>
@@ -190,9 +192,12 @@ export default function Case847KPage() {
           <h2>
             Make your front end <span style={{ color: "var(--lime)" }}>pay for itself.</span>
           </h2>
-          <Link className="btn" href="/book-a-call">
-            Book a strategy call <i>&#8599;</i>
-          </Link>
+          <div className="kcta-btns">
+            <Link className="btn" href="/book-a-call">
+              Book a strategy call <i>&#8599;</i>
+            </Link>
+            <WhatsAppCta path={"/scalelowticket"} topic={""} />
+          </div>
         </div>
 
         <Link className="knext rv" href="/milliondollarcasestudy">

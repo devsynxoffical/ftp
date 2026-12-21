@@ -1,5 +1,6 @@
 "use client";
 
+import WhatsAppCta from "@/components/WhatsAppCta";
 import { useState } from "react";
 import Link from "next/link";
 import RoboSection from "@/components/RoboSection";
@@ -38,6 +39,7 @@ export default function Case1MPage() {
             <Link className="btn o" href="/contact">
               Build my funnel <i>&#8599;</i>
             </Link>
+            <WhatsAppCta path="/milliondollarcasestudy" />
             <a className="btn w" href="#k1m">
               See the numbers
             </a>
@@ -212,9 +214,12 @@ export default function Case1MPage() {
 
         <div className="kcta rv">
           <h2>Want the same stack behind your offer?</h2>
-          <Link className="btn" href="/book-a-call">
-            Book a strategy call <i>&#8599;</i>
-          </Link>
+          <div className="kcta-btns">
+            <Link className="btn" href="/book-a-call">
+              Book a strategy call <i>&#8599;</i>
+            </Link>
+            <WhatsAppCta path={"/milliondollarcasestudy"} topic={""} />
+          </div>
         </div>
 
         <Link className="knext rv" href="/scalelowticket">

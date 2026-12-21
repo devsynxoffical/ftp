@@ -69,6 +69,8 @@ fs.mkdirSync(path.join(OUT, "api"), { recursive: true });
 fs.copyFileSync(path.join(ROOT, "scripts/hostinger/contact.php"), path.join(OUT, "api/contact.php"));
 // MCP server (read-only), served at /mcp. Reads /agent-data.json and /md/*.md.
 fs.copyFileSync(path.join(ROOT, "scripts/hostinger/mcp.php"), path.join(OUT, "api/mcp.php"));
+// WhatsApp click counter (POST counts a click, GET shows the stats page), served at /api/wa-clicks.
+fs.copyFileSync(path.join(ROOT, "scripts/hostinger/wa.php"), path.join(OUT, "api/wa.php"));
 if (!fs.existsSync(path.join(OUT, "api/config.php"))) fs.copyFileSync(path.join(ROOT, "scripts/hostinger/config.php"), path.join(OUT, "api/config.php"));
 
 // 6. .htaccess
@@ -93,6 +95,10 @@ const lines = [
   "",
   "# Lead forms",
   "RewriteRule ^api/(contact|newsletter)$ api/contact.php [L]",
+  "",
+  "# WhatsApp click counter and stats page",
+  "RewriteRule ^api/wa-clicks$ api/wa.php [L]",
+  "RewriteRule ^api/data/ - [F]",
   "",
   "# MCP server for AI agents (card: /.well-known/mcp/server-card.json)",
   "RewriteRule ^mcp$ api/mcp.php [L]",

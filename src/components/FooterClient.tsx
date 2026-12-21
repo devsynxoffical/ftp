@@ -26,7 +26,9 @@ const SOCIAL_ICONS: Record<string, ReactNode> = {
 import Link from "next/link";
 import { submitLead } from "@/lib/submitLead";
 import { track } from "@/lib/track";
-import { PHONE_HREF, PHONE_DISPLAY } from "@/lib/whatsapp";
+import { PHONE_HREF, PHONE_DISPLAY, whatsappHref, whatsappMessage } from "@/lib/whatsapp";
+import { usePathname } from "next/navigation";
+import { currentH1 } from "@/components/WhatsAppButton";
 import PreferredSourceButton from "@/components/PreferredSourceButton";
 
 export interface FooterLink {
@@ -41,6 +43,7 @@ export interface FooterLink {
  */
 
 export default function FooterClient({ latestGuides }: { latestGuides: FooterLink[] }) {
+  const pathname = usePathname() || "/";
   const footRef = useRef<HTMLElement>(null);
   const fwRef = useRef<HTMLDivElement>(null);
   const fstartRef = useRef<HTMLAnchorElement>(null);
@@ -209,6 +212,18 @@ export default function FooterClient({ latestGuides }: { latestGuides: FooterLin
           <Link href="/contact">
             Contact <i>&#8599;</i>
           </Link>
+          <a
+            className="wa-foot"
+            href={whatsappHref(whatsappMessage(pathname, ""))}
+            target="_blank"
+            rel="noopener"
+            onClick={(e) => {
+              // Name the page topic in the opening message, like the floating button.
+              e.currentTarget.href = whatsappHref(whatsappMessage(pathname, currentH1()));
+            }}
+          >
+            WhatsApp us <i>&#8599;</i>
+          </a>
         </nav>
 
         <div className="ffl fjournal">

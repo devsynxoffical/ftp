@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import WhatsAppCta from "@/components/WhatsAppCta";
 import { ORG_PUBLISHER } from "@/data/schemaOrg";
 import ServiceSchema from "@/components/ServiceSchema";
 import path from "node:path";
@@ -117,6 +118,12 @@ export default function IndustryHubView({ industry }: { industry: CaseIndustry }
                 <b>{cards.length - videoCount}</b>
                 <span>screenshot breakdowns</span>
               </div>
+            </div>
+            <div className="kact">
+              <Link className="btn o" href="/book-a-call">
+                Get results like these <i>&#8599;</i>
+              </Link>
+              <WhatsAppCta path={`/case-studies/${industry.slug}`} topic={industry.hubTitle} />
             </div>
           </div>
 

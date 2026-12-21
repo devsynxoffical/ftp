@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import WhatsAppCta from "@/components/WhatsAppCta";
 import { CASE_FUNNEL_NOTES } from "@/data/caseFunnelNotes";
 import { ORG_PUBLISHER } from "@/data/schemaOrg";
 import path from "node:path";
@@ -227,6 +228,7 @@ export default function CaseStudyView({ page }: { page: CasePage }) {
                 <Link className="btn o" href="/book-a-call">
                   Get results like this <i>&#8599;</i>
                 </Link>
+                <WhatsAppCta path={`/case-studies/${page.slug}`} topic={page.title} />
                 {page.igUrl && (
                   <a className="btn case-ig" href={page.igUrl} target="_blank" rel="noopener noreferrer">
                     View the original post <i>&#8599;</i>
@@ -302,9 +304,12 @@ export default function CaseStudyView({ page }: { page: CasePage }) {
 
           <div className="kcta">
             <h2>Want numbers like these?</h2>
-            <Link className="btn" href="/book-a-call">
-              Book a strategy call <i>&#8599;</i>
-            </Link>
+            <div className="kcta-btns">
+              <Link className="btn" href="/book-a-call">
+                Book a strategy call <i>&#8599;</i>
+              </Link>
+              <WhatsAppCta path={`/case-studies/${page.slug}`} topic={page.title} />
+            </div>
           </div>
 
           {adjacent && (

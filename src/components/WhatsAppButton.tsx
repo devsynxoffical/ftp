@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { whatsappHref, whatsappMessage } from "@/lib/whatsapp";
 
-function currentH1() {
+export function currentH1() {
   const tagged = document.querySelector<HTMLElement>("[data-wa-topic]")?.dataset.waTopic;
   if (tagged) return tagged.slice(0, 110);
   const h = document.querySelector("main h1, h1");

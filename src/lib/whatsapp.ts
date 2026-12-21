@@ -19,7 +19,7 @@ export function whatsappMessage(path: string, h1: string): string {
   else if (path === "/blog") body = "I'm reading your journal and have a question about my funnel.";
   else if (path.startsWith("/blog/")) body = `I just read ${topic} on your blog and have a question about it for my business.`;
   else if (path.startsWith("/case-studies") || path.startsWith("/case-") || path === "/milliondollarcasestudy" || path === "/scalelowticket")
-    body = `I saw your case study ${topic} and I want similar results for my business.`;
+    body = h1 ? `I saw your case study ${topic} and I want similar results for my business.` : "I saw your case studies and I want similar results for my business.";
   else if (path.startsWith("/funnels-for")) body = `I saw ${topic}. I'd like to know how you would build a funnel for my business.`;
   else if (path.startsWith("/tools")) body = `I used ${topic} on your site and want help improving my numbers.`;
   else if (path.startsWith("/templates")) body = `I'm looking at ${topic} and want help setting it up for my business.`;
