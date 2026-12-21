@@ -29,7 +29,7 @@ export const DAILY_POSTS: BlogPost[] = [
     category: "AI & Automation",
     author: AUTHORS.rahul,
     publishedAt: "2026-11-29",
-    updatedAt: "2026-11-29",
+    updatedAt: "2026-12-21",
     readTime: "6 min read",
     image: "/img/blog/ai-calling-for-lead-generation.jpg",
     imageAlt: "Smartphone on a desk showing an active AI voice call with an appointment booked notification, next to a headset and a laptop calendar",
@@ -62,7 +62,7 @@ export const DAILY_POSTS: BlogPost[] = [
       },
       {
         question: "How much does it cost to set up an AI receptionist?",
-        answer: "Our AI receptionist build is included in the $1,999 complete suite, a one-time price that also covers the funnel, CRM and automations. Setup takes 5 to 10 business days.",
+        answer: "Our AI receptionist build is included in the $1,999 complete suite, a one-time price that also covers the funnel, CRM and automations. There is no monthly fee from us. Setup takes 5 to 10 business days, and call minutes are paid to the voice platform at its own rates.",
       },
       {
         question: "Is an AI receptionist cheaper than a human receptionist?",
@@ -70,7 +70,7 @@ export const DAILY_POSTS: BlogPost[] = [
       },
       {
         question: "Are there hidden costs with an AI receptionist?",
-        answer: "The costs to ask about are phone numbers, text messages sent as follow-up, and any monthly platform subscription. With our builds you pay those directly to the platform at its rates, and we charge no per-call fee.",
+        answer: "The costs to ask about are phone numbers, text messages sent as follow-up, call minutes and any monthly platform subscription. With our builds you pay those directly to each platform at its own rates, so nothing is marked up, and we charge no per-call fee and no monthly fee.",
       },
       {
         question: "Can a small business afford an AI receptionist?",
@@ -78,7 +78,7 @@ export const DAILY_POSTS: BlogPost[] = [
       },
       {
         question: "Does an AI receptionist charge per call or per minute?",
-        answer: "Voice platforms bill per minute of talk time, not per call. A two-minute booking call at $0.10 to $0.25 per minute costs about $0.20 to $0.50.",
+        answer: "Voice platforms bill per minute of talk time, not per call. A two-minute booking call at $0.10 to $0.25 per minute costs about $0.20 to $0.50. Short calls, such as a caller asking for opening hours, cost less, and longer intake calls cost more.",
       },
     ],
     related: ["ai-appointment-setter-voice-agent-cost-setup-results", "ai-calling-for-lead-generation", "speed-to-lead-statistics"],
@@ -166,7 +166,7 @@ export const DAILY_POSTS: BlogPost[] = [
     category: "AI & Automation",
     author: AUTHORS.rahul,
     publishedAt: "2026-11-30",
-    updatedAt: "2026-11-30",
+    updatedAt: "2026-12-21",
     readTime: "6 min read",
     image: "/img/blog/ai-appointment-setter.jpg",
     imageAlt: "Sales rep answering a new lead call on her phone next to a CRM pipeline dashboard with a 42-second response timer",
@@ -204,19 +204,19 @@ export const DAILY_POSTS: BlogPost[] = [
       },
       {
         question: "Can an AI receptionist replace a virtual receptionist?",
-        answer: "For routine calls, after-hours calls and booking, yes. For sensitive, emotional or complex conversations a person is still better, which is why most setups transfer those calls to your team or keep a human service for them.",
+        answer: "For routine calls, after-hours calls and booking, yes. It answers at once, follows your script and books into your calendar. For sensitive, emotional or complex conversations a person is still better, which is why most setups transfer those calls to your team or keep a human service for them.",
       },
       {
         question: "Which is better for after-hours calls?",
-        answer: "An AI receptionist. It answers every call at once at any hour and books the appointment during the call, so night and weekend callers do not wait until morning for a callback.",
+        answer: "An AI receptionist. It answers every call at once at any hour and books the appointment during the call, so night and weekend callers do not wait until morning for a callback. Urgent calls can still be routed to an on-call phone, and your team gets a summary of every call.",
       },
       {
         question: "Do callers mind talking to an AI receptionist?",
-        answer: "Most callers care about a fast answer and a booked time. We set the receptionist to introduce itself as an AI assistant, and anyone who asks for a person is transferred or offered a callback.",
+        answer: "Most callers care about a fast answer and a booked time more than who picks up. We set the receptionist to introduce itself as an AI assistant at the start of the call, and anyone who asks for a person is transferred to your team or offered a callback at a time that suits them.",
       },
       {
         question: "How long does it take to switch to an AI receptionist?",
-        answer: "Setup takes 5 to 10 business days. You keep your existing number and forward unanswered or after-hours calls to the AI, so you can start with overflow only and expand later.",
+        answer: "Setup takes 5 to 10 business days from the kickoff call. You keep your existing number and forward unanswered or after-hours calls to the AI, so you can start with overflow only, check the call summaries for a few weeks and then expand to more of your calls.",
       },
     ],
     related: ["ai-receptionist-cost", "ai-appointment-setter-voice-agent-cost-setup-results", "ai-calling-for-lead-generation"],

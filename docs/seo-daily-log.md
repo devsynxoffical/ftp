@@ -23,6 +23,34 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | /ai-answering-service/united-kingdom | 19 Dec 2026 |
 | /ai-answering-service/canada | 19 Dec 2026 (title) |
 | /aeo-expert | 20 Dec 2026 (one heading, one sentence) |
+| /blog/ai-receptionist-cost | 21 Dec 2026 (FAQ answers) |
+| /blog/ai-receptionist-vs-virtual-receptionist | 21 Dec 2026 (FAQ answers) |
+
+## 21 Dec 2026
+
+Search Console (Google), 12 to 18 Dec against 5 to 11 Dec: 918 impressions and 1 click (on /case-studies), against 918 impressions and 1 click. Flat week. 18 Dec alone was lower (107) and may still be incomplete.
+
+Index status: not rechecked today (checked 20 Dec; nothing changed 3 or more days ago that was not already checked).
+
+Changes
+- /blog/ai-receptionist-cost: three FAQ answers were 26 to 37 words, under the 40 to 60 word standard for answers that search and AI tools lift. Each now runs 44 to 49 words, using only facts already on the post (the $1,999 suite, no monthly or per-call fee from us, minutes billed by the voice platform at $0.10 to $0.25). Title, description and H1 unchanged.
+- /blog/ai-receptionist-vs-virtual-receptionist: four FAQ answers were 31 to 37 words; each now runs 48 to 55 words, same facts. Title, description and H1 unchanged. FAQ markup updates with the visible text.
+
+Design check (390 and 1366 px): the two posts, /locations, /ai-receptionist/plumbers, /tools/no-show-cost-calculator. No overflow, no broken images, one H1 on each. Nothing to fix.
+
+Left alone on purpose
+- /blog/best-funnel-builder-2026 (position 12.9; mortgage question at 9): the post already has a mortgage section and FAQ.
+- /blog/gohighlevel-pricing (position 26.8, 8 impressions): no query rows with enough impressions to act on.
+- /scalelowticket (77 impressions, positions 33 to 40 on SLO searches): wording already matches.
+
+Queue
+- 22 Dec: first read on the 15 Dec changes and the quick answer removal; continue short blog FAQ answers (14 left on 8 posts: mortgage, personal injury, no-show, VSL vs quiz, speed to lead, GoHighLevel vs ClickFunnels, AI sales funnels, low ticket).
+- 24 Dec: first read on the 17 Dec changes.
+- Design rotation next: home, contact, a service page, a city page.
+
+Needs the owner
+- Search Console: request indexing for /ai-answering-service/florida, /phoenix-az and /atlanta-ga, plus /ai-answering-service/united-kingdom and /compare/funnel-agency-vs-freelancer.
+- Still open: backlink plan approval, Google Analytics connection, a US phone number.
 
 ## 20 Dec 2026
 
