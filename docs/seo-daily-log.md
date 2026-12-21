@@ -203,3 +203,10 @@ Needs the owner
 - FAQ sections (all pages using the shared FAQ block, plus blog posts) changed from a card grid to dropdowns. Answers stay in the HTML, so FAQ schema still matches the page text.
 - This is a template change, not a content edit, so it does not reset the seven day clock for any page.
 - Watch: the quick answer block was a short answer near the top for answer engines. Check AI and featured snippet visibility on the 22 Dec read.
+
+## 21 Dec 2026 (owner request, WhatsApp buttons and click counter)
+
+- Inline "WhatsApp us" button added next to the main call to action on every case study (hero and closing box), every industry hub (/case-studies/<industry>), every blog post (end of post and sidebar), /case-studies, /case-ecom, /case-leadgen, /scalelowticket, /milliondollarcasestudy (hero and closing box) and team pages. Service, city and country pages already had one in the hero.
+- "WhatsApp us" link added to the footer navigation, so every page now has at least two WhatsApp links (floating button plus footer).
+- WhatsApp click counter: every wa.me click is also sent to /api/wa-clicks (Hostinger PHP, scripts/hostinger/wa.php). It stores only date (UTC), page path and button type in wa-clicks.json outside the web root. GET /api/wa-clicks shows the stats page (noindex, aggregate counts only, unlisted, not password protected). GA4 and Meta tracking unchanged.
+- Template change, not a content edit: does not reset the seven day clock for any page.

@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import WhatsAppCta from "@/components/WhatsAppCta";
 import { ORG_PUBLISHER } from "@/data/schemaOrg";
 import Link from "next/link";
 import Image from "next/image";
@@ -309,6 +310,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                   <Link className="btn o" href="/book-a-call">
                     Book a Funnel Strategy Call <i>&#8599;</i>
                   </Link>
+                  <WhatsAppCta path={`/blog/${post.slug}`} topic={post.title} />
                   <Link className="btn g" href="/case-studies">
                     View Verified Case Studies <i>&#8599;</i>
                   </Link>
@@ -389,6 +391,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                   <Link className="btn o" href="/book-a-call" style={{ width: "100%", justifyContent: "center" }}>
                     Get Strategy Call <i>&#8599;</i>
                   </Link>
+                  <WhatsAppCta path={`/blog/${post.slug}`} topic={post.title} style={{ width: "100%", justifyContent: "center", marginTop: 10 }} />
                 </div>
               </div>
             </aside>

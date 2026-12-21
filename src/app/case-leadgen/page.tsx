@@ -1,5 +1,6 @@
 "use client";
 
+import WhatsAppCta from "@/components/WhatsAppCta";
 import { useState, useMemo } from "react";
 import Link from "next/link";
 import { LEADS, LeadItem } from "@/data/leads";
@@ -210,9 +211,12 @@ export default function CaseLeadgenPage() {
         <p className="lead" style={{ margin: "0 auto 24px", textAlign: "center" }}>
           Want your campaign on this page?
         </p>
-        <Link className="btn o" href="/book-a-call">
-          Build my funnel <i>&#8599;</i>
-        </Link>
+        <div className="kact" style={{ justifyContent: "center" }}>
+          <Link className="btn o" href="/book-a-call">
+            Build my funnel <i>&#8599;</i>
+          </Link>
+          <WhatsAppCta path="/case-leadgen" />
+        </div>
       </div>
     </div>
     <IndustryLinks set="lg" title="Lead generation case studies by industry" />

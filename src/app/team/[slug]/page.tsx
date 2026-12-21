@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import WhatsAppCta from "@/components/WhatsAppCta";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -152,9 +153,12 @@ export default async function AuthorPage({ params }: PageProps) {
 
           <div className="kcta">
             <h2>Work with {a.name.split(" ")[0]}&rsquo;s team</h2>
-            <Link className="btn" href="/book-a-call">
-              Book a strategy call <i>&#8599;</i>
-            </Link>
+            <div className="kcta-btns">
+              <Link className="btn" href="/book-a-call">
+                Book a strategy call <i>&#8599;</i>
+              </Link>
+              <WhatsAppCta path={`/team/${a.slug}`} topic={a.name} />
+            </div>
           </div>
         </section>
       </div>

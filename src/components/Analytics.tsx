@@ -21,7 +21,15 @@ export default function Analytics() {
       const href = a.getAttribute("href") || "";
       const page_path = window.location.pathname;
       if (href.includes("wa.me/")) {
-        track("whatsapp_click", { method: a.classList.contains("wa-float") ? "floating_button" : "inline_button", page_path });
+        const method = a.classList.contains("wa-float") ? "floating_button" : a.classList.contains("wa-foot") ? "footer_link" : "inline_button";
+        track("whatsapp_click", { method, page_path });
+        // On-site counter (Hostinger PHP at /api/wa-clicks). Fire and forget; never blocks the click.
+        try {
+          const body = JSON.stringify({ page: page_path, method });
+          if (!navigator.sendBeacon?.("/api/wa-clicks", new Blob([body], { type: "application/json" }))) {
+            fetch("/api/wa-clicks", { method: "POST", body, headers: { "Content-Type": "application/json" }, keepalive: true }).catch(() => {});
+          }
+        } catch {}
       } else if (href.includes("calendar.app.google") || href.includes("calendar.google.com")) {
         track("booking_click", { method: "calendar_link", page_path });
       } else if (href.startsWith("tel:")) {
