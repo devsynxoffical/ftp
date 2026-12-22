@@ -25,6 +25,45 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | /aeo-expert | 20 Dec 2026 (one heading, one sentence) |
 | /blog/ai-receptionist-cost | 21 Dec 2026 (FAQ answers) |
 | /blog/ai-receptionist-vs-virtual-receptionist | 21 Dec 2026 (FAQ answers) |
+| /glossary/crm-pipeline | 22 Dec 2026 (title, description, H1, intro) |
+| /blog/reduce-sales-call-no-show-rate-reminder-automation | 22 Dec 2026 (FAQ answers) |
+| /blog/speed-to-lead-automation-gohighlevel-60-second-follow-up | 22 Dec 2026 (FAQ answer) |
+| /blog/ai-sales-funnels-voice-lead-qualification-2026 | 22 Dec 2026 (FAQ answer) |
+
+## 22 Dec 2026
+
+Search Console (Google), 13 to 19 Dec against 6 to 12 Dec: 937 impressions and 1 click (on /case-studies), against 940 impressions and 1 click (on /ai-voice-agents). Flat week.
+
+First read on the 15 Dec changes: /ai-agents 51 impressions at position 82.3, against 138 at 76.3 the week before; still indexed and recrawled 19 Dec. Too early to judge; recheck 29 Dec. /blog/business-calls-going-to-voicemail had impressions at positions 4 to 7 from 2 to 9 Dec and none since 10 Dec, before its 15 Dec description edit. It is indexed (last crawl 1 Dec) and has 441 internal links. No edit today; watch it.
+
+Index status (checked today): indexed: /blog/business-calls-going-to-voicemail, /ai-agents, /ai-receptionist/hvac, /ai-receptionist/real-estate (recrawled 21 Dec), /glossary/crm-pipeline (recrawled 19 Dec), /compare/gohighlevel-vs-hubspot.
+
+Changes
+- /glossary/crm-pipeline (140 impressions, the most of any page; searches were "crm sales pipeline", "crm pipeline stages", "crm stages", "sales stages in crm"). The page targeted the broad "sales pipeline".
+  - Title: "Sales Pipeline: Stages, Examples and How to Build One" to "CRM Sales Pipeline: Stages, Examples and How to Build One" (57 characters).
+  - Description: "A sales pipeline shows every deal by stage, from new lead to won. Stages, worked examples, pipeline math, how to build one and the mistakes to avoid." to "A CRM sales pipeline tracks every deal by stage, from new lead to won. The CRM pipeline stages, worked examples, stage math and how to build one." (145 characters).
+  - H1, the first sentence and the stages heading now say "CRM sales pipeline". Keyword changed to "crm sales pipeline" (unique on the site).
+- Short blog FAQ answers (queue): four answers expanded to 54 to 55 words, using only figures already in each post.
+  - /blog/reduce-sales-call-no-show-rate-reminder-automation: confirmation gate (39 to 55 words) and no-show follow-up (38 to 55; adds the post's 34% rebooked and 41% lower cost per attended call).
+  - /blog/speed-to-lead-automation-gohighlevel-60-second-follow-up: "Do I need GoHighLevel" (35 to 54).
+  - /blog/ai-sales-funnels-voice-lead-qualification-2026: speed to lead answer (38 to 55; adds the post's 84.2% against 26.4% contact rates).
+- Dash fixes (bug fix): "$40 to $80" in a roofing proof caption (it used an en dash) shown on case and blog pages; the share image text on /milliondollarcasestudy and /scalelowticket used an em dash and now reads "Case Study by Funnels That Print".
+
+Design check (390 and 1366 px): the four changed pages, plus /, /contact, /crm-automation and /ai-answering-service/dallas-tx. No overflow, no broken images, one H1 on each. Nothing to fix.
+
+Left alone on purpose
+- /compare/gohighlevel-vs-hubspot (123 impressions at position 82 for "gohighlevel vs hubspot"): title, H1 and intro already lead with the exact search. The gap is authority, not wording.
+- /compare (position 8): the matching search is about SEO software seats, which is outside this site's services.
+
+Queue
+- 23 Dec: remaining short blog FAQ answers (10 on 5 posts: mortgage x3, personal injury x3, VSL vs quiz x2, GoHighLevel vs ClickFunnels, low ticket).
+- 24 Dec: first read on the 17 Dec changes.
+- 29 Dec: first read on /glossary/crm-pipeline; recheck /ai-agents and the voicemail post.
+- Design rotation next: an industry page, a glossary page, a tool, a case study.
+
+Needs the owner
+- Search Console: request indexing for /ai-answering-service/florida, /phoenix-az, /atlanta-ga, /united-kingdom and /compare/funnel-agency-vs-freelancer (still open), plus /glossary/crm-pipeline after today's change.
+- Still open: backlink plan approval, Google Analytics connection, a US phone number, and whether the WhatsApp stats page should get a password.
 
 ## 21 Dec 2026
 

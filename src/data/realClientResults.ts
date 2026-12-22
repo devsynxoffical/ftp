@@ -373,7 +373,7 @@ export const REAL_PROOF_DATA: RealProofItem[] = [
     "metricMainLabel": "Validated Leads",
     "metricSub": "$80 Avg",
     "metricSubLabel": "Industry Standard",
-    "headline": "Industry spends $40–$80 per roofing lead. We generated them at $12.79.",
+    "headline": "Industry spends $40 to $80 per roofing lead. We generated them at $12.79.",
     "caption": "All validated, homeowner-verified residential roof replacement leads:\n• $12.79 cost per lead across competitive service areas\n• Industry competitors paying $80+ on Google search\n• Complete roof qualification and storm damage assessment questions built in.",
     "image": "/top-25-client-results/Screenshot%202026-08-19%20at%205.32.10%20PM.webp",
     "alt": "Rahul Kapoor - $12.79 Roofing Leads in Ads Manager"

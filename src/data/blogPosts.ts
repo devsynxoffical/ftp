@@ -72,7 +72,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "AI & Automation",
     author: AUTHORS.rahul,
     publishedAt: "2026-03-15",
-    updatedAt: "2026-11-02",
+    updatedAt: "2026-12-22",
     readTime: "9 min read",
     image: "/img/blog/ai-sales-funnels-2026.jpg",
     imageAlt: "AI Sales Funnel Architecture and Autonomous Voice Lead Qualification Dashboard",
@@ -111,7 +111,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         question: "Why is sub-60-second speed-to-lead critical for conversion rates?",
-        answer: "Studies across millions of B2B and high-ticket leads show that contacting an inbound lead within 60 seconds increases qualification probability by 391% compared to a 30-minute delay. Autonomous voice AI enables 24/7 instantaneous dialing without human staffing bottlenecks."
+        answer: "Studies across millions of B2B and high-ticket leads show that contacting an inbound lead within 60 seconds increases qualification probability by 391% compared to a 30-minute delay. Autonomous voice AI enables 24/7 instantaneous dialing without human staffing bottlenecks. In our data, contact rate is 84.2% within 60 seconds against 26.4% at one to four hours."
       },
       {
         question: "Do AI voice agents sound robotic or comply with calling regulations?",
@@ -533,7 +533,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "AI & Automation",
     author: AUTHORS.rahul,
     publishedAt: "2026-06-23",
-    updatedAt: "2026-11-02",
+    updatedAt: "2026-12-22",
     readTime: "11 min read",
     image: "/img/blog/speed-to-lead-automation.jpg",
     imageAlt: "Sales rep answering a new lead call on her phone next to a CRM pipeline dashboard with a 42-second response timer",
@@ -576,7 +576,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         question: "Do I need GoHighLevel specifically to build this?",
-        answer: "No. The same architecture works in HubSpot, ActiveCampaign, Zoho or a custom stack. We reference GoHighLevel because it bundles SMS, email, calendars, pipelines and workflows in one place, which keeps the handoffs under a second."
+        answer: "No. The same architecture works in HubSpot, ActiveCampaign, Zoho or a custom stack. We reference GoHighLevel because it bundles SMS, email, calendars, pipelines and workflows in one place, which keeps the handoffs under a second. In any tool, the form submission should trigger an SMS, a call and an email inside the first minute."
       },
       {
         question: "How many follow-up touches are too many?",
@@ -894,7 +894,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Funnel Architecture",
     author: AUTHORS.gaurav,
     publishedAt: "2026-09-16",
-    updatedAt: "2026-11-02",
+    updatedAt: "2026-12-22",
     readTime: "8 min read",
     image: "/img/blog/sales-call-no-show-rate.jpg",
     imageAlt: "Tablet showing a booked consultation calendar beside a phone with an appointment reminder text asking the client to reply YES",
@@ -937,11 +937,11 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         question: "Should I require a confirmation before the call?",
-        answer: "Yes for high-ticket offers. A confirmation gate, where the prospect must reply YES or click to confirm 24 hours before, lets you release unconfirmed slots to other leads and lifts attendance among those who do confirm to over 90%."
+        answer: "Yes for high-ticket offers. A confirmation gate, where the prospect must reply YES or click to confirm 24 hours before, lets you release unconfirmed slots to other leads and lifts attendance among those who do confirm to over 90%. Send it by SMS, then add an AI voice confirmation for anyone who has not replied."
       },
       {
         question: "What should I do with no-shows?",
-        answer: "Treat them as warm leads, not lost ones. An automated reactivation loop that reaches out within 10 minutes of the missed call, offers a one-click rebook, and follows up over 5 days recovers roughly a third of no-shows."
+        answer: "Treat them as warm leads, not lost ones. An automated reactivation loop that reaches out within 10 minutes of the missed call, offers a one-click rebook, and follows up over 5 days recovers roughly a third of no-shows. In our client funnels it rebooked 34% of no-shows and cut cost per attended call by 41%."
       }
     ],
     related: [
