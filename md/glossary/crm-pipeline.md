@@ -1,15 +1,15 @@
-# Sales pipeline: stages, examples and how to build one
+# CRM sales pipeline: stages, examples and how to build one
 
 URL: https://www.funnelsthatprint.com/glossary/crm-pipeline
-Last updated: 2026-12-01
+Last updated: 2026-12-22
 
-A **sales pipeline** is the set of stages every deal moves through, from new lead to won or lost. Inside customer relationship management software it is often called a CRM pipeline. It shows where each deal stands, triggers the right follow-up at each step and tells you exactly where you lose sales.
+A **CRM sales pipeline** is the set of stages every deal moves through inside your CRM, from new lead to won or lost. It is also called a sales pipeline or CRM pipeline. It shows where each deal stands, triggers the right follow-up at each step and tells you exactly where you lose sales.
 
 ## What is a sales pipeline?
 
 A sales pipeline is a sequence of stages, such as new lead, contacted, qualified, booked, showed, proposal, won and lost, that tracks each deal's progress toward a sale. The number of deals in each stage shows your conversion rates, and moving a deal between stages can trigger texts, calls and tasks in your CRM.
 
-## What are the stages of a sales pipeline?
+## What are the stages of a CRM sales pipeline?
 
 A typical pipeline for a booked-call funnel:
 

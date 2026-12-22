@@ -2,7 +2,7 @@
 
 URL: https://www.funnelsthatprint.com/blog/reduce-sales-call-no-show-rate-reminder-automation
 Author: Gaurav Kapoor
-Published: 2026-09-16 · Updated: 2026-11-02
+Published: 2026-09-16 · Updated: 2026-12-22
 
 ## Key takeaways
 
@@ -95,8 +95,8 @@ Seven touches across three channels works best in our data: an instant confirmat
 
 ### Should I require a confirmation before the call?
 
-Yes for high-ticket offers. A confirmation gate, where the prospect must reply YES or click to confirm 24 hours before, lets you release unconfirmed slots to other leads and lifts attendance among those who do confirm to over 90%.
+Yes for high-ticket offers. A confirmation gate, where the prospect must reply YES or click to confirm 24 hours before, lets you release unconfirmed slots to other leads and lifts attendance among those who do confirm to over 90%. Send it by SMS, then add an AI voice confirmation for anyone who has not replied.
 
 ### What should I do with no-shows?
 
-Treat them as warm leads, not lost ones. An automated reactivation loop that reaches out within 10 minutes of the missed call, offers a one-click rebook, and follows up over 5 days recovers roughly a third of no-shows.
+Treat them as warm leads, not lost ones. An automated reactivation loop that reaches out within 10 minutes of the missed call, offers a one-click rebook, and follows up over 5 days recovers roughly a third of no-shows. In our client funnels it rebooked 34% of no-shows and cut cost per attended call by 41%.

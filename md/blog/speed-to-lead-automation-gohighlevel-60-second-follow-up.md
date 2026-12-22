@@ -2,7 +2,7 @@
 
 URL: https://www.funnelsthatprint.com/blog/speed-to-lead-automation-gohighlevel-60-second-follow-up
 Author: Rahul Kapoor
-Published: 2026-06-23 · Updated: 2026-11-02
+Published: 2026-06-23 · Updated: 2026-12-22
 
 ## Key takeaways
 
@@ -143,7 +143,7 @@ Not when it is set up correctly. The call should arrive seconds after the person
 
 ### Do I need GoHighLevel specifically to build this?
 
-No. The same architecture works in HubSpot, ActiveCampaign, Zoho or a custom stack. We reference GoHighLevel because it bundles SMS, email, calendars, pipelines and workflows in one place, which keeps the handoffs under a second.
+No. The same architecture works in HubSpot, ActiveCampaign, Zoho or a custom stack. We reference GoHighLevel because it bundles SMS, email, calendars, pipelines and workflows in one place, which keeps the handoffs under a second. In any tool, the form submission should trigger an SMS, a call and an email inside the first minute.
 
 ### How many follow-up touches are too many?
 

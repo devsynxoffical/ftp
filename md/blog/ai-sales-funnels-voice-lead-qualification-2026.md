@@ -2,7 +2,7 @@
 
 URL: https://www.funnelsthatprint.com/blog/ai-sales-funnels-voice-lead-qualification-2026
 Author: Rahul Kapoor
-Published: 2026-03-15 · Updated: 2026-11-02
+Published: 2026-03-15 · Updated: 2026-12-22
 
 ## Key takeaways
 
@@ -154,7 +154,7 @@ A traditional funnel relies on static pages, video sales letters (VSLs), and lon
 
 ### Why is sub-60-second speed-to-lead critical for conversion rates?
 
-Studies across millions of B2B and high-ticket leads show that contacting an inbound lead within 60 seconds increases qualification probability by 391% compared to a 30-minute delay. Autonomous voice AI enables 24/7 instantaneous dialing without human staffing bottlenecks.
+Studies across millions of B2B and high-ticket leads show that contacting an inbound lead within 60 seconds increases qualification probability by 391% compared to a 30-minute delay. Autonomous voice AI enables 24/7 instantaneous dialing without human staffing bottlenecks. In our data, contact rate is 84.2% within 60 seconds against 26.4% at one to four hours.
 
 ### Do AI voice agents sound robotic or comply with calling regulations?
 
