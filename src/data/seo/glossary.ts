@@ -991,20 +991,20 @@ export const GLOSSARY_PAGES: SeoPage[] = [
     path: "/glossary/crm-pipeline",
     kind: "glossary",
     term: "Sales pipeline",
-    keyword: "sales pipeline",
-    title: "Sales Pipeline: Stages, Examples and How to Build One",
-    description: "A sales pipeline shows every deal by stage, from new lead to won. Stages, worked examples, pipeline math, how to build one and the mistakes to avoid.",
+    keyword: "crm sales pipeline",
+    title: "CRM Sales Pipeline: Stages, Examples and How to Build One",
+    description: "A CRM sales pipeline tracks every deal by stage, from new lead to won. The CRM pipeline stages, worked examples, stage math and how to build one.",
     eyebrow: "Glossary",
-    h1: "Sales pipeline: stages, examples and how to build one",
+    h1: "CRM sales pipeline: stages, examples and how to build one",
     intro:
-      "A <strong>sales pipeline</strong> is the set of stages every deal moves through, from new lead to won or lost. Inside customer relationship management software it is often called a CRM pipeline. It shows where each deal stands, triggers the right follow-up at each step and tells you exactly where you lose sales.",
+      "A <strong>CRM sales pipeline</strong> is the set of stages every deal moves through inside your CRM, from new lead to won or lost. It is also called a sales pipeline or CRM pipeline. It shows where each deal stands, triggers the right follow-up at each step and tells you exactly where you lose sales.",
     quick: {
       q: "What is a sales pipeline?",
       a: "A sales pipeline is a sequence of stages, such as new lead, contacted, qualified, booked, showed, proposal, won and lost, that tracks each deal's progress toward a sale. The number of deals in each stage shows your conversion rates, and moving a deal between stages can trigger texts, calls and tasks in your CRM.",
     },
     sections: [
       {
-        h2: "What are the stages of a sales pipeline?",
+        h2: "What are the stages of a CRM sales pipeline?",
         html: `<p>A typical pipeline for a booked-call funnel:</p>
 <ol>
 <li><strong>New lead</strong>: form submitted, <a href="/glossary/speed-to-lead">speed-to-lead</a> automation starts.</li>
@@ -1086,7 +1086,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
     ],
     related: ["/crm-automation", "/gohighlevel-agency", "/glossary/gohighlevel-snapshot", "/glossary/speed-to-lead", "/glossary/show-rate", "/compare/gohighlevel-vs-hubspot", "/blog/sales-funnel-stages", "/lead-reactivation"],
     parent: G,
-    updated: "2026-12-01",
+    updated: "2026-12-22",
   },
   {
     path: "/glossary/ai-voice-agent",

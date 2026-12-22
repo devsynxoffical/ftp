@@ -24,7 +24,7 @@ export const metadata: Metadata = {
         url: "/img/og/funnels-that-print-og.jpg",
         width: 1200,
         height: 630,
-        alt: "$847K Case Study — Funnels That Print",
+        alt: "$847K Case Study by Funnels That Print",
       },
     ],
   },
