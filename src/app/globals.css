@@ -5244,3 +5244,5 @@ main {
 
 /* Inline WhatsApp button groups */
 .kcta-btns{display:flex;gap:12px;flex-wrap:wrap}
+
+.lt-more{max-width:880px;margin:clamp(50px,7vw,90px) auto 0}.lt-more>h2,.lt-more .seo-prose h2{font-family:var(--disp);font-size:clamp(26px,3vw,38px);line-height:1.05;letter-spacing:-.02em;color:var(--fg);margin:28px 0 10px}.lt-more>h2{margin-top:0}

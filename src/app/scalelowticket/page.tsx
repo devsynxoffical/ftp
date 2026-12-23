@@ -38,10 +38,11 @@ export default function Case847KPage() {
               Low ticket funnel agency case study: <em data-to={847307} data-pre="$">$847,307</em> from a low-ticket front door.
             </h1>
             <p>
-              As a low ticket funnel agency, we took a coaching client stuck in
-              high-ticket hype, with no front end to pay for its ads, rebuilt the
-              offer around a $27 product, fixed the tracking and turned the funnel
-              into a self-liquidating buyer machine.
+              A low ticket funnel agency builds the front end that pays for your
+              ads: a $7 to $97 offer, sales page, checkout, order bump, upsell,
+              buyer follow-up and purchase tracking. For this coaching client we
+              rebuilt the funnel around a $27 product and turned $255,130 in ad
+              spend into $847,307 collected.
             </p>
             <div className="hb">
               <Link className="btn o" href="/contact">
@@ -186,6 +187,42 @@ export default function Case847KPage() {
             </ul>
           </div>
         </div>
+
+        <section className="sx-sec lt-more" aria-labelledby="lt-process-h">
+          <h2 id="lt-process-h">How we build a low ticket funnel</h2>
+          <div className="seo-prose">
+            <p>Every low ticket funnel we build has the same five parts, built in your own accounts in 5 to 10 business days.</p>
+            <ol>
+              <li><strong>Offer and price.</strong> A $7 to $97 product that buyers of your higher-priced offer would want first. Here it was a $27 product.</li>
+              <li><strong>Sales page and checkout.</strong> One page that sells the offer and a checkout that loads fast on mobile.</li>
+              <li><strong>Order bump and one-click upsell.</strong> These lift average order value above cost per buyer. This funnel added a $17 bump and reached a $68.40 average order value.</li>
+              <li><strong>Buyer follow-up.</strong> Email and SMS sequences that move buyers to the backend offer, where most of the $847,307 was collected.</li>
+              <li><strong>Purchase tracking.</strong> Meta pixel and <a href="/compare/meta-pixel-vs-conversions-api">Conversions API</a> events with order values, so ads optimize for buyers, not clicks.</li>
+            </ol>
+            <h2>Low ticket funnel pricing</h2>
+            <p>Builds are a one-time fee with no revenue share. Ad spend and software plans are paid by you directly to each platform.</p>
+            <div className="table-wrap"><table>
+              <thead><tr><th>Package</th><th>Price</th><th>What is included</th></tr></thead>
+              <tbody>
+                <tr><td>Design only</td><td>$999 one-time</td><td>Funnel design for desktop and mobile, ready for your developer.</td></tr>
+                <tr><td>Design, copy and build</td><td>$1,499 one-time</td><td>Copy, the full ClickFunnels or GoHighLevel build, order bumps and upsells, and 14 days of QA.</td></tr>
+                <tr><td>Complete suite</td><td>$1,999 one-time</td><td>Everything above plus CRM, email and SMS follow-up, tracking and 30 days of support.</td></tr>
+              </tbody>
+            </table></div>
+            <p>Full details are on the <Link href="/pricing">pricing page</Link>.</p>
+            <h2>Results from our low ticket funnels</h2>
+            <div className="table-wrap"><table>
+              <thead><tr><th>Case study</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr><td>Coaching backend (this page)</td><td>$847,307 collected on $255,130 ad spend, 3.32x ROAS, 13,630 front-end buyers</td></tr>
+                <tr><td><Link href="/case-studies/low-ticket-funnel-1566-memberships-sold">Membership offer</Link></td><td>1,566 memberships sold</td></tr>
+                <tr><td><Link href="/case-studies/low-ticket-funnel-58k-revenue-on-23k-ad-spend">Low ticket info product</Link></td><td>$58K revenue on $23K ad spend</td></tr>
+                <tr><td><Link href="/case-studies/low-ticket-funnel-20k-revenue-on-20k-ad-spend">Self-liquidating front end</Link></td><td>$20K revenue on $20K ad spend</td></tr>
+              </tbody>
+            </table></div>
+            <p>See every result in our <Link href="/case-studies/low-ticket-funnels">low ticket funnel case studies</Link>, learn the method in the <Link href="/blog/low-ticket-funnel-guide">low ticket funnel guide</Link>, or read the <Link href="/blog/low-ticket-self-liquidating-offer-funnel-847k-breakdown">full $847K funnel breakdown</Link>.</p>
+          </div>
+        </section>
 
         <div className="kcta rv" style={{ background: "#141414" }}>
           <h2>

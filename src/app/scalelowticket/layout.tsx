@@ -6,9 +6,9 @@ import { ORG_PUBLISHER, personSchema } from "@/data/schemaOrg";
 const BASE_URL = "https://www.funnelsthatprint.com";
 
 export const metadata: Metadata = {
-  title: { absolute: "Low Ticket Funnel Agency: $847K SLO Case Study" },
+  title: { absolute: "Low Ticket Funnel Agency: $847K SLO Funnel Case Study" },
   description:
-    "Low ticket funnel agency case study: a $27 self-liquidating offer with a $17 order bump and upsell that paid for its own ads and collected $847,307.",
+    "Low ticket funnel agency: our 5-step build, one-time pricing from $999, and a $27 SLO funnel that collected $847,307. See the results and book a call.",
   alternates: {
     canonical: `${BASE_URL}/scalelowticket`,
   },

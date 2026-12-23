@@ -113,8 +113,11 @@ export default function CaseStudiesPage() {
             Sales funnel <span className="it">case studies</span>
           </h1>
           <p className="lead">
-            Two libraries of real, verified results. Pick the one that matches your
-            business.
+            These sales funnel case studies document 275+ client results since
+            2019, with real ad account screenshots: 125+ lead generation funnels
+            for roofing, mortgage, medspa, legal and coaching, and 126+ eCommerce
+            and DTC campaigns. Pick a library below, or scan the summary table of
+            headline results by industry.
           </p>
         </header>
 
@@ -211,6 +214,32 @@ export default function CaseStudiesPage() {
             </div>
           </Link>
         </div>
+        <section className="sx-sec lt-more" aria-labelledby="cs-sum-h">
+          <h2 id="cs-sum-h">Case study results by industry</h2>
+          <div className="seo-prose">
+            <p>One headline result per industry. Each link opens that industry&apos;s case studies with the full numbers and screenshots.</p>
+            <div className="table-wrap"><table>
+              <thead><tr><th>Industry</th><th>Headline result</th></tr></thead>
+              <tbody>
+                <tr><td><Link href="/case-studies/roofing-lead-generation">Roofing</Link></td><td>1,068 leads at $17.40 cost per lead</td></tr>
+                <tr><td><Link href="/case-studies/hvac-lead-generation">HVAC</Link></td><td>5,628 appointments booked</td></tr>
+                <tr><td><Link href="/case-studies/solar-home-services-lead-generation">Solar and home services</Link></td><td>337 appointments booked</td></tr>
+                <tr><td><Link href="/case-studies/mva-personal-injury-lead-generation">MVA and personal injury</Link></td><td>$388K revenue on $20K ad spend</td></tr>
+                <tr><td><Link href="/case-studies/mortgage-insurance-lead-generation">Mortgage and insurance</Link></td><td>$65K+ revenue on $5,300 ad spend</td></tr>
+                <tr><td><Link href="/case-studies/med-spa-marketing">Med spa</Link></td><td>$639K in revenue</td></tr>
+                <tr><td><Link href="/case-studies/real-estate-lead-generation">Real estate</Link></td><td>247 leads at $16.48 cost per lead</td></tr>
+                <tr><td><Link href="/case-studies/coaching-consulting-funnels">Coaching and consulting</Link></td><td>$116K revenue on $2,214 ad spend</td></tr>
+                <tr><td><Link href="/case-studies/agency-saas-lead-generation">Agencies and SaaS</Link></td><td>235 new clients signed</td></tr>
+                <tr><td><Link href="/scalelowticket">Low ticket offers</Link></td><td>$847,307 collected at 3.32x ROAS</td></tr>
+                <tr><td><Link href="/milliondollarcasestudy">High ticket consulting</Link></td><td>$1.52M in 19 months</td></tr>
+                <tr><td><Link href="/case-studies/shopify-dtc-ecommerce">DTC and Shopify</Link></td><td>$1.6M in sales at 4.2x ROAS</td></tr>
+                <tr><td><Link href="/case-studies/fashion-apparel-ecommerce">Fashion and apparel</Link></td><td>$53K a month in sales at 4.41x ROAS</td></tr>
+                <tr><td><Link href="/case-studies/supplements-fitness-ecommerce">Supplements and fitness</Link></td><td>$166K in one month</td></tr>
+              </tbody>
+            </table></div>
+            <p>Every result in one list: <Link href="/case-studies/all">all case studies</Link>.</p>
+          </div>
+        </section>
 
         <div style={{ textAlign: "center", padding: "clamp(60px,8vw,100px) 0 40px" }}>
           <p className="lead" style={{ margin: "0 auto 24px", textAlign: "center" }}>

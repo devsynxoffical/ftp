@@ -78,7 +78,7 @@ url,type,main_keyword,word_count,unique_words,shared_pct,indexable,in_sitemap,la
 /book-a-call,hub-or-service,,529,,,yes,yes,,1,5,ok
 /case-ecom,hub-or-service,,852,,,yes,yes,,9,23.8,ok
 /case-leadgen,hub-or-service,,892,,,yes,yes,,13,39.1,ok
-/case-studies,hub-or-service,,928,,,yes,yes,,162,46.5,ok
+/case-studies,hub-or-service,sales funnel case studies,928,,,yes,yes,23 Dec 2026,162,46.5,ok
 /case-studies/agency-1261-registrations-for-5900,case-studies,,278,83,60,no,no,,0,,shared>40% unique<600
 /case-studies/agency-142-leads-at-11-24-cpl,case-studies,,319,111,53,no,no,,0,,shared>40% unique<600
 /case-studies/agency-14k-revenue-on-2824-ad-spend,case-studies,,333,169,42,no,no,,1,6,shared>40% unique<600
@@ -415,7 +415,7 @@ url,type,main_keyword,word_count,unique_words,shared_pct,indexable,in_sitemap,la
 /pricing,hub-or-service,,2093,,,yes,yes,,12,56.9,ok
 /quiz-funnels,hub-or-service,quiz funnel agency,1586,,,yes,yes,,1,1,ok
 /sales-funnel-audit,hub-or-service,sales funnel audit,2259,,,yes,yes,17 Dec 2026,54,54.8,ok
-/scalelowticket,hub-or-service,,1031,,,yes,yes,,323,46.1,ok
+/scalelowticket,hub-or-service,low ticket funnel agency,1031,,,yes,yes,23 Dec 2026,323,46.1,ok
 /seo-expert,hub-or-service,seo expert,1834,,,yes,yes,,0,,ok
 /services,hub-or-service,ai sales tools,2589,,,yes,yes,,0,,ok
 /speed-to-lead,hub-or-service,speed to lead automation,2280,,,yes,yes,,2,57,ok
