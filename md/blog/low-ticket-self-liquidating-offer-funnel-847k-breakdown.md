@@ -2,7 +2,7 @@
 
 URL: https://www.funnelsthatprint.com/blog/low-ticket-self-liquidating-offer-funnel-847k-breakdown
 Author: Gaurav Kapoor
-Published: 2026-08-04 · Updated: 2026-11-02
+Published: 2026-08-04 · Updated: 2026-12-23
 
 ## Key takeaways
 
@@ -111,7 +111,7 @@ It means the revenue from the front-end offer and its immediate upsells covers t
 
 ### What is a good price for a low-ticket front-end offer?
 
-Between $7 and $47 for cold traffic. Below $7 attracts low-intent buyers; above $47 needs more proof than a cold ad can deliver. Our best results cluster around $27 with a $17 to $27 order bump.
+Between $7 and $47 for cold traffic. Below $7 attracts low-intent buyers; above $47 needs more proof than a cold ad can deliver. Our best results cluster around $27 with a $17 to $27 order bump. In the $847K funnel, a $27 front end with a $17 order bump was the setup, and 41% of buyers ticked the bump.
 
 ### How is an SLO funnel different from a tripwire funnel?
 

@@ -2,7 +2,7 @@
 
 URL: https://www.funnelsthatprint.com/blog/high-ticket-vsl-vs-interactive-quiz-funnel-2026
 Author: Gaurav Kapoor
-Published: 2026-01-20 · Updated: 2026-11-05
+Published: 2026-01-20 · Updated: 2026-12-23
 
 ## Key takeaways
 
@@ -128,11 +128,11 @@ Before you build, model what each improvement is worth with the [sales funnel ca
 
 ### Does an interactive quiz funnel work for high-ticket B2B offers?
 
-Yes, when positioned as a high-value assessment, diagnostic calculator, or custom roadmap builder rather than a generic trivia quiz. B2B decision-makers love discovering benchmark data and getting instant tailored evaluations of their bottlenecks.
+Yes, when positioned as a high-value assessment, diagnostic calculator, or custom roadmap builder rather than a generic trivia quiz. B2B decision-makers love discovering benchmark data and getting instant tailored evaluations of their bottlenecks. Qualified respondents then see a short bridge video and the calendar, while unqualified ones go to a resource page or a low-ticket offer.
 
 ### Should a VSL still be used in 2026?
 
-VSLs are most effective when kept under 8 to 12 minutes and placed after initial micro-commitment qualification, or paired dynamically on the confirmation and calendar page to build anticipation before the booked sales call.
+Yes, but not as the first thing cold traffic sees. VSLs are most effective when kept under 8 to 12 minutes and placed after initial micro-commitment qualification, or paired dynamically on the confirmation and calendar page to build anticipation before the booked sales call. Our default is a four to six minute video on the quiz results page.
 
 ### How many questions should a quiz funnel have?
 

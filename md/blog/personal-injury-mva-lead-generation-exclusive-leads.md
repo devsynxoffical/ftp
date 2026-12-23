@@ -2,7 +2,7 @@
 
 URL: https://www.funnelsthatprint.com/blog/personal-injury-mva-lead-generation-exclusive-leads
 Author: Rahul Kapoor
-Published: 2026-11-05 · Updated: 2026-11-05
+Published: 2026-11-05 · Updated: 2026-12-23
 
 ## Key takeaways
 
@@ -92,12 +92,12 @@ They are when the funnel does the qualifying. Plain lead forms produce cheap but
 
 ### What is an OTP-verified lead?
 
-A lead who confirmed their phone number by entering a one-time code sent by text before the form submitted. It removes fake numbers, typos and bots, so every lead reaches a real person who asked to be contacted.
+A lead who confirmed their phone number by entering a one-time code sent by text before the form submitted. It removes fake numbers, typos and bots, so every lead reaches a real person who asked to be contacted. It is the single most effective quality filter we use, and for lead sellers it is what makes a lead resellable.
 
 ### How fast should intake call an MVA lead?
 
-Within 60 seconds. Accident victims often submit several requests, and the first firm to reach them usually signs them. Instant SMS plus an immediate call, with an AI agent covering nights and weekends, is the standard we build to.
+Within 60 seconds. Accident victims often submit several requests, and the first firm to reach them usually signs them. Every MVA funnel we build sends an instant SMS from the firm and an immediate call from intake, with an AI agent covering nights and weekends, when a large share of accident inquiries arrive.
 
 ### Can lead sellers use this system too?
 
-Yes. Several of our MVA campaigns run for pay-per-lead agencies that resell verified leads to firms. One generated 126 leads at $17.16 each and resold them at $150; another delivered 276 verified calls in five days in New York.
+Yes. Several of our MVA campaigns run for pay-per-lead agencies that resell verified leads to firms. One generated 126 leads at $17.16 each and resold them at $150; another delivered 276 OTP-verified calls in five days in New York on $5,453 of spend. Phone verification is what makes those leads resellable.

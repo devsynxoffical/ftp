@@ -2,7 +2,7 @@
 
 URL: https://www.funnelsthatprint.com/blog/mortgage-lead-generation-meta-ads-otp-verified
 Author: Gaurav Kapoor
-Published: 2026-11-05 · Updated: 2026-11-05
+Published: 2026-11-05 · Updated: 2026-12-23
 
 ## Key takeaways
 
@@ -75,7 +75,7 @@ All the campaigns above are on the [mortgage and insurance case studies](https:/
 
 ### How much do mortgage leads cost on Facebook?
 
-In our documented campaigns, OTP-verified mortgage and refinance leads cost between $4.31 and $25.48 each. The low end came from a small testing budget; at larger budgets in competitive states, $15 to $25 is a realistic range.
+In our documented campaigns, OTP-verified mortgage and refinance leads cost between $4.31 and $25.48 each. The low end came from a small testing budget; at larger budgets in competitive states, $15 to $25 is a realistic range. A Texas mortgage client, for example, generated 823 leads at $23.97 each on $19,725 of ad spend.
 
 ### Are Facebook mortgage leads good quality?
 
@@ -83,8 +83,8 @@ They are when the funnel qualifies and verifies. Eligibility questions on loan t
 
 ### What is the best offer for mortgage ads?
 
-It depends on the borrower's temperature. Fast pre-qualification without a hard credit check works for cold purchase traffic, monthly savings works for refinance, and home equity cash-out works for owners with equity. Test two or three at once.
+It depends on the borrower's temperature. Fast pre-qualification without a hard credit check works for cold purchase traffic, monthly savings works for refinance, and home equity cash-out works for owners with equity. Cold audiences respond to low-commitment offers like the 5-minute pre-qualification; warm and retargeting audiences respond to pre-approval and refinance savings. Test two or three at once.
 
 ### Do I need to follow mortgage advertising rules on Meta?
 
-Yes. Meta treats housing and credit as special ad categories with limited targeting options, and mortgage advertising is regulated. Have offers and disclosures reviewed for compliance before launch.
+Yes. Meta treats housing and credit as special ad categories, which limits targeting by age, gender and location radius, so the funnel's questions do more of the qualifying than the audience settings. Mortgage advertising is also regulated. Have offers and disclosures reviewed for compliance before launch.
