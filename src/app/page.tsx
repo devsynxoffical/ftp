@@ -15,7 +15,6 @@ import PricingSection from "@/components/PricingSection";
 import AdvantageFlow from "@/components/AdvantageFlow";
 import FAQSection from "@/components/FAQSection";
 import RoboSection from "@/components/RoboSection";
-import UFSquareMarquee from "@/components/UFSquareMarquee";
 import { HOME_FAQ_SCHEMA } from "@/data/homeFaqSchema";
 import JournalPreview from "@/components/JournalPreview";
 import BookingCta from "@/components/BookingCta";
@@ -53,7 +52,6 @@ export default function Home() {
       />
       <BookingCta />
       <FAQSection />
-      <UFSquareMarquee />
       <RoboSection />
     </>
   );

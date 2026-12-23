@@ -10,7 +10,6 @@ import PageFaq from "@/components/PageFaq";
 import IndustryLinks from "@/components/case/IndustryLinks";
 import { getCaseHref } from "@/data/casePages";
 import { PAGE_FAQS } from "@/data/pageFaqs";
-import UFSquareMarquee from "@/components/UFSquareMarquee";
 
 const STEP = 8;
 
@@ -220,7 +219,6 @@ export default function CaseLeadgenPage() {
       </div>
     </div>
     <IndustryLinks set="lg" title="Lead generation case studies by industry" />
-    <UFSquareMarquee />
       <PageFaq faqs={PAGE_FAQS["case-leadgen"]} path="/case-leadgen" eyebrow="About these results" />
       <JournalPreview
         id="journal"

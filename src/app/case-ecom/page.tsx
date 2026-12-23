@@ -10,7 +10,6 @@ import PageFaq from "@/components/PageFaq";
 import IndustryLinks from "@/components/case/IndustryLinks";
 import { getCaseHref } from "@/data/casePages";
 import { PAGE_FAQS } from "@/data/pageFaqs";
-import UFSquareMarquee from "@/components/UFSquareMarquee";
 
 const STEP = 8;
 
@@ -219,7 +218,6 @@ export default function CaseEcomPage() {
       </div>
     </div>
     <IndustryLinks set="ec" title="eCommerce case studies by industry" />
-    <UFSquareMarquee />
       <PageFaq faqs={PAGE_FAQS["case-ecom"]} path="/case-ecom" eyebrow="About these results" />
       <JournalPreview
         id="journal"

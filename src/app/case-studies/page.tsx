@@ -8,7 +8,6 @@ import JournalPreview from "@/components/JournalPreview";
 import IndustryLinks from "@/components/case/IndustryLinks";
 import PageFaq from "@/components/PageFaq";
 import { PAGE_FAQS, PAGE_QUICK } from "@/data/pageFaqs";
-import UFSquareMarquee from "@/components/UFSquareMarquee";
 import RealClientResults from "@/components/RealClientResults";
 import VideoTestimonials from "@/components/VideoTestimonials";
 
@@ -235,7 +234,6 @@ export default function CaseStudiesPage() {
       />
       <RealClientResults />
       <VideoTestimonials />
-      <UFSquareMarquee />
       <RoboSection />
     </>
   );
