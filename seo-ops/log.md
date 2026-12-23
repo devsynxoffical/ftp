@@ -11,3 +11,6 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | 2026-12-23 | /blog/mortgage-lead-generation-meta-ads-otp-verified | 3 FAQ answers to 40 to 60 words | (blog) | 17.5 |
 | 2026-12-23 | sitewide | Footer Company column overflow fixed; live recording strip on every page above the footer | n/a (design) | n/a |
 | 2026-12-23 | seo-ops/ | Day 0 setup: inventory, keywords, plan | n/a | n/a |
+| 2026-12-23 | /scalelowticket | Direct answer first paragraph (51 words); sections: 5-step build process, published pricing table, results table; title and description rewritten | low ticket funnel agency | 46.1 (page); "slo funnel agency" 42.5 |
+| 2026-12-23 | /case-studies | Direct answer first paragraph (47 words); results-by-industry table linking 14 hubs and case pages | sales funnel case studies | 46.5 (page); query 42.7 |
+| 2026-12-23 | /funnel-builder, /gohighlevel-agency, /webinar-funnels | Internal links (exempt) to 7 not-indexed pages | n/a | n/a |
