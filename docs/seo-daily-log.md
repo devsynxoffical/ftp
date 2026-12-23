@@ -52,6 +52,10 @@ Changes
 
 Design check (390 and 1366 px): the five posts, plus /funnels-for/mortgage, /glossary/vsl, /tools/funnel-conversion-calculator and /case-studies/med-spa-1011-leads. No overflow, no broken images, one H1 on each. Nothing to fix.
 
+Owner requests (23 Dec, later)
+- Footer: the Company column links (Gaurav Kapoor) ran past the column edge on wide screens. The column is wider, its links can no longer exceed it, and the link size is slightly smaller. Checked at 1280, 1366, 1600, 2000 and 2560 px.
+- The "Live recording" photo strip now shows on every page, directly above the footer (it sat on 7 pages before). It is placed once in the site layout, so no page shows it twice.
+
 Note: the sitewide audit script reads its build folder by a relative path and must be run from the scratchpad folder; run from elsewhere it scans 0 pages. Run correctly today.
 
 Left alone on purpose

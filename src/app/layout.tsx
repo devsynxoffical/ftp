@@ -14,6 +14,7 @@ const CASE_HUBS = CASE_INDUSTRIES.map((i) => ({
   count: CASE_INDEX.filter((c) => c.industry === i.slug).length,
 }));
 import Footer from "@/components/Footer";
+import UFSquareMarquee from "@/components/UFSquareMarquee";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import Analytics from "@/components/Analytics";
 import { AUTHORS } from "@/data/authors";
@@ -337,6 +338,7 @@ fbq('track', 'PageView');`}
           <Navbar caseHubs={CASE_HUBS} />
           <WebMcpTools />
           <main>{children}</main>
+          <UFSquareMarquee />
           <Footer />
         </SmoothScroll>
         <WhatsAppButton />

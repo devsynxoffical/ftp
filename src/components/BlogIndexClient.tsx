@@ -7,7 +7,6 @@ import { submitLead } from "@/lib/submitLead";
 import { track } from "@/lib/track";
 import type { BlogPost } from "@/data/blogPosts";
 import RoboSection from "@/components/RoboSection";
-import UFSquareMarquee from "@/components/UFSquareMarquee";
 import RealClientResults from "@/components/RealClientResults";
 
 const CATEGORIES = [
@@ -256,7 +255,6 @@ export default function BlogIndexClient({ posts }: { posts: BlogCard[] }) {
       </div>
 
       <RealClientResults />
-      <UFSquareMarquee />
       <RoboSection />
     </>
   );

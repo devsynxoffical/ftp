@@ -7,7 +7,6 @@ import RoboSection from "@/components/RoboSection";
 import JournalPreview from "@/components/JournalPreview";
 import PageFaq from "@/components/PageFaq";
 import { PAGE_FAQS } from "@/data/pageFaqs";
-import UFSquareMarquee from "@/components/UFSquareMarquee";
 import RealClientResults from "@/components/RealClientResults";
 import VideoTestimonials from "@/components/VideoTestimonials";
 
@@ -245,7 +244,6 @@ export default function Case1MPage() {
     />
     <RealClientResults />
     <VideoTestimonials />
-    <UFSquareMarquee />
     <RoboSection />
   </>
   );
