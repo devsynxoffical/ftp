@@ -1084,7 +1084,7 @@ export const GLOSSARY_PAGES: SeoPage[] = [
       { q: "What is sales pipeline management?", a: "Sales pipeline management is the weekly habit of reviewing deals by stage: moving them forward, closing out dead ones with a lost reason, and fixing the stage where conversion is weakest. It works best when stage changes trigger follow-up automatically, so no deal sits untouched because someone forgot to call." },
       { q: "What is the difference between a sales pipeline and a sales forecast?", a: "The pipeline shows deals and the stage each one is in today. A forecast uses those numbers to predict revenue: deals in each stage multiplied by that stage's past win rate and the average deal value. A clean pipeline with honest stages is what makes a forecast worth trusting." },
     ],
-    related: ["/crm-automation", "/gohighlevel-agency", "/glossary/gohighlevel-snapshot", "/glossary/speed-to-lead", "/glossary/show-rate", "/compare/gohighlevel-vs-hubspot", "/blog/sales-funnel-stages", "/lead-reactivation"],
+    related: ["/crm-automation", "/gohighlevel-agency", "/glossary/gohighlevel-snapshot", "/glossary/speed-to-lead", "/glossary/show-rate", "/compare/gohighlevel-vs-hubspot", "/blog/sales-funnel-stages", "/lead-reactivation", "/glossary/gohighlevel", "/blog/sales-funnel-examples"],
     parent: G,
     updated: "2026-12-22",
   },
