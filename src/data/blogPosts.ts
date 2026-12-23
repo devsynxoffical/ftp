@@ -307,7 +307,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Funnel Architecture",
     author: AUTHORS.gaurav,
     publishedAt: "2026-01-20",
-    updatedAt: "2026-11-05",
+    updatedAt: "2026-12-23",
     readTime: "13 min read",
     image: "/img/blog/high-ticket-vsl-architecture.jpg",
     imageAlt: "Isometric 3D blueprint of sales funnel conversion flow stages",
@@ -340,11 +340,11 @@ export const BLOG_POSTS: BlogPost[] = [
     faqs: [
       {
         question: "Does an interactive quiz funnel work for high-ticket B2B offers?",
-        answer: "Yes, when positioned as a high-value assessment, diagnostic calculator, or custom roadmap builder rather than a generic trivia quiz. B2B decision-makers love discovering benchmark data and getting instant tailored evaluations of their bottlenecks."
+        answer: "Yes, when positioned as a high-value assessment, diagnostic calculator, or custom roadmap builder rather than a generic trivia quiz. B2B decision-makers love discovering benchmark data and getting instant tailored evaluations of their bottlenecks. Qualified respondents then see a short bridge video and the calendar, while unqualified ones go to a resource page or a low-ticket offer."
       },
       {
         question: "Should a VSL still be used in 2026?",
-        answer: "VSLs are most effective when kept under 8 to 12 minutes and placed after initial micro-commitment qualification, or paired dynamically on the confirmation and calendar page to build anticipation before the booked sales call."
+        answer: "Yes, but not as the first thing cold traffic sees. VSLs are most effective when kept under 8 to 12 minutes and placed after initial micro-commitment qualification, or paired dynamically on the confirmation and calendar page to build anticipation before the booked sales call. Our default is a four to six minute video on the quiz results page."
       },
       {
         question: "How many questions should a quiz funnel have?",
@@ -724,7 +724,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Case Breakdowns",
     author: AUTHORS.gaurav,
     publishedAt: "2026-08-04",
-    updatedAt: "2026-11-02",
+    updatedAt: "2026-12-23",
     readTime: "9 min read",
     image: "/img/blog/low-ticket-slo-funnel.jpg",
     imageAlt: "Laptop showing a $27 low-ticket checkout page with an order bump, next to a phone confirming payment received",
@@ -763,7 +763,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         question: "What is a good price for a low-ticket front-end offer?",
-        answer: "Between $7 and $47 for cold traffic. Below $7 attracts low-intent buyers; above $47 needs more proof than a cold ad can deliver. Our best results cluster around $27 with a $17 to $27 order bump."
+        answer: "Between $7 and $47 for cold traffic. Below $7 attracts low-intent buyers; above $47 needs more proof than a cold ad can deliver. Our best results cluster around $27 with a $17 to $27 order bump. In the $847K funnel, a $27 front end with a $17 order bump was the setup, and 41% of buyers ticked the bump."
       },
       {
         question: "How is an SLO funnel different from a tripwire funnel?",
@@ -1050,7 +1050,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Funnel Architecture",
     author: AUTHORS.rahul,
     publishedAt: "2026-11-02",
-    updatedAt: "2026-11-30",
+    updatedAt: "2026-12-23",
     readTime: "16 min read",
     image: "/img/blog/gohighlevel-vs-clickfunnels.jpg",
     imageAlt: "Two laptops on a desk, one showing a CRM pipeline board and the other a landing page funnel builder, with a handwritten comparison checklist",
@@ -1095,7 +1095,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         question: "Can I use ClickFunnels and GoHighLevel together?",
-        answer: "Yes, and we do it for low-ticket funnels. ClickFunnels handles the sales page and checkout, and every buyer is pushed into GoHighLevel by webhook or Zapier for SMS, email, pipeline tracking and the backend sequence."
+        answer: "Yes, and we do it for low-ticket funnels. ClickFunnels handles the sales page and checkout, and every buyer is pushed into GoHighLevel by webhook or Zapier for SMS, email, pipeline tracking and the backend sequence. ClickFunnels keeps the order bumps and one-click upsells it does well, and GoHighLevel runs the follow-up that turns buyers into booked calls."
       },
       {
         question: "Which is cheaper, GoHighLevel or ClickFunnels?",
@@ -1642,7 +1642,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Case Breakdowns",
     author: AUTHORS.rahul,
     publishedAt: "2026-11-05",
-    updatedAt: "2026-11-05",
+    updatedAt: "2026-12-23",
     readTime: "10 min read",
     image: "/img/blog/mva-personal-injury-lead-generation.jpg",
     imageAlt: "Meta Ads Manager table for an MVA campaign showing 1,865 leads at $5.24 cost per lead on $9,770.25 spent",
@@ -1685,15 +1685,15 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         question: "What is an OTP-verified lead?",
-        answer: "A lead who confirmed their phone number by entering a one-time code sent by text before the form submitted. It removes fake numbers, typos and bots, so every lead reaches a real person who asked to be contacted.",
+        answer: "A lead who confirmed their phone number by entering a one-time code sent by text before the form submitted. It removes fake numbers, typos and bots, so every lead reaches a real person who asked to be contacted. It is the single most effective quality filter we use, and for lead sellers it is what makes a lead resellable.",
       },
       {
         question: "How fast should intake call an MVA lead?",
-        answer: "Within 60 seconds. Accident victims often submit several requests, and the first firm to reach them usually signs them. Instant SMS plus an immediate call, with an AI agent covering nights and weekends, is the standard we build to.",
+        answer: "Within 60 seconds. Accident victims often submit several requests, and the first firm to reach them usually signs them. Every MVA funnel we build sends an instant SMS from the firm and an immediate call from intake, with an AI agent covering nights and weekends, when a large share of accident inquiries arrive.",
       },
       {
         question: "Can lead sellers use this system too?",
-        answer: "Yes. Several of our MVA campaigns run for pay-per-lead agencies that resell verified leads to firms. One generated 126 leads at $17.16 each and resold them at $150; another delivered 276 verified calls in five days in New York.",
+        answer: "Yes. Several of our MVA campaigns run for pay-per-lead agencies that resell verified leads to firms. One generated 126 leads at $17.16 each and resold them at $150; another delivered 276 OTP-verified calls in five days in New York on $5,453 of spend. Phone verification is what makes those leads resellable.",
       },
     ],
     related: [
@@ -1794,7 +1794,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Case Breakdowns",
     author: AUTHORS.gaurav,
     publishedAt: "2026-11-05",
-    updatedAt: "2026-11-05",
+    updatedAt: "2026-12-23",
     readTime: "9 min read",
     image: "/img/blog/mortgage-lead-generation-meta-ads.jpg",
     imageAlt: "Meta Ads Manager on a laptop showing 208 mortgage leads at $25.48 per lead on $5,300.22 spent in June 2025",
@@ -1829,7 +1829,7 @@ export const BLOG_POSTS: BlogPost[] = [
     faqs: [
       {
         question: "How much do mortgage leads cost on Facebook?",
-        answer: "In our documented campaigns, OTP-verified mortgage and refinance leads cost between $4.31 and $25.48 each. The low end came from a small testing budget; at larger budgets in competitive states, $15 to $25 is a realistic range.",
+        answer: "In our documented campaigns, OTP-verified mortgage and refinance leads cost between $4.31 and $25.48 each. The low end came from a small testing budget; at larger budgets in competitive states, $15 to $25 is a realistic range. A Texas mortgage client, for example, generated 823 leads at $23.97 each on $19,725 of ad spend.",
       },
       {
         question: "Are Facebook mortgage leads good quality?",
@@ -1837,11 +1837,11 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         question: "What is the best offer for mortgage ads?",
-        answer: "It depends on the borrower's temperature. Fast pre-qualification without a hard credit check works for cold purchase traffic, monthly savings works for refinance, and home equity cash-out works for owners with equity. Test two or three at once.",
+        answer: "It depends on the borrower's temperature. Fast pre-qualification without a hard credit check works for cold purchase traffic, monthly savings works for refinance, and home equity cash-out works for owners with equity. Cold audiences respond to low-commitment offers like the 5-minute pre-qualification; warm and retargeting audiences respond to pre-approval and refinance savings. Test two or three at once.",
       },
       {
         question: "Do I need to follow mortgage advertising rules on Meta?",
-        answer: "Yes. Meta treats housing and credit as special ad categories with limited targeting options, and mortgage advertising is regulated. Have offers and disclosures reviewed for compliance before launch.",
+        answer: "Yes. Meta treats housing and credit as special ad categories, which limits targeting by age, gender and location radius, so the funnel's questions do more of the qualifying than the audience settings. Mortgage advertising is also regulated. Have offers and disclosures reviewed for compliance before launch.",
       },
     ],
     related: [
