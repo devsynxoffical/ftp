@@ -29,6 +29,45 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | /blog/reduce-sales-call-no-show-rate-reminder-automation | 22 Dec 2026 (FAQ answers) |
 | /blog/speed-to-lead-automation-gohighlevel-60-second-follow-up | 22 Dec 2026 (FAQ answer) |
 | /blog/ai-sales-funnels-voice-lead-qualification-2026 | 22 Dec 2026 (FAQ answer) |
+| /blog/high-ticket-vsl-vs-interactive-quiz-funnel-2026 | 23 Dec 2026 (FAQ answers) |
+| /blog/low-ticket-self-liquidating-offer-funnel-847k-breakdown | 23 Dec 2026 (FAQ answer) |
+| /blog/gohighlevel-vs-clickfunnels-lead-generation-2026 | 23 Dec 2026 (FAQ answer) |
+| /blog/personal-injury-mva-lead-generation-exclusive-leads | 23 Dec 2026 (FAQ answers) |
+| /blog/mortgage-lead-generation-meta-ads-otp-verified | 23 Dec 2026 (FAQ answers) |
+
+## 23 Dec 2026
+
+Search Console (Google), 14 to 20 Dec against 7 to 13 Dec: 954 impressions and 5 clicks, against 979 impressions and 0 clicks. Four of the clicks came on 20 Dec, one each on four case study pages shown at positions 4 to 8 (low ticket $58K, med spa 1,011 leads, mortgage 154 leads, SaaS $65K). Impressions flat; first week with more than one click.
+
+Index status (checked today): /compare/funnel-agency-vs-freelancer indexed and recrawled 20 Dec, so Google has now seen the 17 Dec FAQ. /aeo-expert indexed, last crawl 9 Dec (20 Dec change not seen yet). /blog/business-calls-going-to-voicemail indexed, last crawl 1 Dec. /ai-answering-service/florida still "Discovered, currently not indexed".
+
+Changes
+- Short blog FAQ answers (queue, finished): the last 10 answers under 40 words, on 5 posts, now run 40 to 59 words. Only facts already in each post were used. Titles, descriptions and H1s unchanged; FAQ markup updates with the visible text.
+  - /blog/high-ticket-vsl-vs-interactive-quiz-funnel-2026: B2B quiz answer (33 to 56 words, adds the qualified and unqualified routing) and "Should a VSL still be used" (34 to 58, now opens with a direct yes and the four to six minute results page video).
+  - /blog/low-ticket-self-liquidating-offer-funnel-847k-breakdown: front-end price answer (36 to 59, adds the $17 bump taken by 41% of buyers).
+  - /blog/gohighlevel-vs-clickfunnels-lead-generation-2026: "use both together" (35 to 57).
+  - /blog/personal-injury-mva-lead-generation-exclusive-leads: OTP lead (38 to 59), 60 second intake (39 to 53), lead sellers (39 to 51, adds the $5,453 spend behind the 276 calls).
+  - /blog/mortgage-lead-generation-meta-ads-otp-verified: lead cost (37 to 54, adds the Texas 823 leads at $23.97), best offer (38 to 58), Meta rules (28 to 46; names the targeting limits by age, gender and location radius and still advises a compliance review, no compliance claim).
+- Site check: no FAQ answer under 40 words is left anywhere on the site.
+
+Design check (390 and 1366 px): the five posts, plus /funnels-for/mortgage, /glossary/vsl, /tools/funnel-conversion-calculator and /case-studies/med-spa-1011-leads. No overflow, no broken images, one H1 on each. Nothing to fix.
+
+Note: the sitewide audit script reads its build folder by a relative path and must be run from the scratchpad folder; run from elsewhere it scans 0 pages. Run correctly today.
+
+Left alone on purpose
+- /compare (position 15.8): the search is "upper funnel measurement software", outside this site's services.
+- /scalelowticket ("slo funnel agency" at 24.9): wording already matches; same call as 20 and 21 Dec.
+- /blog/gohighlevel-pricing (position 17.6, 7 impressions): query rows too thin to act on.
+
+Queue
+- 24 Dec: first read on the 17 Dec changes (/sales-funnel-audit, /compare/funnel-agency-vs-freelancer, /ai-receptionist/contractors).
+- 29 Dec: first read on /glossary/crm-pipeline; recheck /ai-agents and the voicemail post.
+- Internal links: /about, /ai-answering-service/deutschland and three ecommerce case studies have 4 in-body links each (5 is the target).
+- Design rotation next: home, a service page, a city page, contact.
+
+Needs the owner
+- Search Console: request indexing for /ai-answering-service/florida, /phoenix-az, /atlanta-ga, /united-kingdom and /glossary/crm-pipeline (the freelancer comparison has now been recrawled and can come off the list).
+- Still open: backlink plan approval, Google Analytics connection, a US phone number, and whether the WhatsApp stats page should get a password.
 
 ## 22 Dec 2026
 
