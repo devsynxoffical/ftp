@@ -397,7 +397,7 @@ export const SERVICE_PAGES: SeoPage[] = [
       { q: "Is GoHighLevel a good CRM?", a: "For businesses that book appointments, yes. The CRM, calendar, SMS, email, forms and workflows share one account, so a form submission can trigger a text, a call, a booking and a pipeline move without connecting separate tools. Teams that need deep reporting for a large B2B sales department may prefer HubSpot." },
       { q: "How long does a GoHighLevel CRM setup take?", a: "Most setups are live in 5 to 10 business days. That covers the pipeline stages, lead routing, calendars, reminder and nurture workflows, the phone and email connection, and testing with real numbers before any lead goes through it. If you are moving contacts from another CRM, we confirm the timing before we start." },
     ],
-    related: ["/gohighlevel-agency", "/speed-to-lead", "/funnels-for/med-spas", "/funnels-for/dentists", "/funnels-for/insurance", "/compare/gohighlevel-vs-hubspot", "/tools/no-show-cost-calculator", "/blog/lead-nurturing-strategies", "/lead-reactivation", "/blog/gohighlevel-pricing", "/pricing"],
+    related: ["/gohighlevel-agency", "/speed-to-lead", "/funnels-for/med-spas", "/funnels-for/dentists", "/funnels-for/insurance", "/compare/gohighlevel-vs-hubspot", "/tools/no-show-cost-calculator", "/blog/lead-nurturing-strategies", "/lead-reactivation", "/blog/gohighlevel-pricing", "/pricing", "/glossary/gohighlevel", "/compare/gohighlevel-alternatives"],
     parent: HUB,
     updated: "2026-12-01",
   },
