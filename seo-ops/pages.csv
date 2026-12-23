@@ -1,0 +1,440 @@
+url,type,main_keyword,word_count,unique_words,shared_pct,indexable,in_sitemap,last_seo_edit,gsc_impr_90d,gsc_pos_90d,status
+/,home,vsl script template,2698,,,yes,yes,9 Dec 2026 (title),26,4.2,ok
+/about,hub-or-service,,866,,,yes,yes,,0,,ok
+/aeo-expert,hub-or-service,aeo expert,1779,,,yes,yes,"20 Dec 2026 (one heading, one sentence)",35,54.7,ok
+/after-hours-answering-service,hub-or-service,after hours answering service,2244,,,yes,yes,,7,55.4,ok
+/ai-agents,hub-or-service,,2910,,,yes,yes,15 Dec 2026,198,75.7,ok
+/ai-answering-service,hub-or-service,ai answering service,3594,,,yes,yes,"9 Dec 2026 (title), 11 Dec 2026 (location lists)",0,,ok
+/ai-answering-service/atlanta-ga,ai-answering-service,answering service atlanta,1677,641,53,yes,yes,,0,,shared>40%
+/ai-answering-service/australia,ai-answering-service,answering service australia,1790,444,63,yes,yes,,0,,shared>40% unique<600
+/ai-answering-service/california,ai-answering-service,answering service california,1877,698,50,yes,yes,,3,27.7,shared>40%
+/ai-answering-service/canada,ai-answering-service,answering service canada,1844,431,64,yes,yes,19 Dec 2026 (title),113,58.6,shared>40% unique<600
+/ai-answering-service/chicago-il,ai-answering-service,answering service chicago,1738,656,52,yes,yes,,13,62.1,shared>40%
+/ai-answering-service/dallas-tx,ai-answering-service,answering service dallas,1699,738,49,yes,yes,,2,40,shared>40%
+/ai-answering-service/deutschland,ai-answering-service,,1227,1013,15,yes,yes,,0,,ok
+/ai-answering-service/florida,ai-answering-service,answering service florida,1793,622,53,yes,yes,,0,,shared>40%
+/ai-answering-service/germany,ai-answering-service,answering service germany,1773,617,58,yes,yes,,0,,shared>40%
+/ai-answering-service/houston-tx,ai-answering-service,,1865,774,49,yes,yes,,0,,shared>40%
+/ai-answering-service/london,ai-answering-service,answering service london,1788,618,53,yes,yes,,6,70.7,shared>40%
+/ai-answering-service/los-angeles-ca,ai-answering-service,answering service los angeles,1764,650,53,yes,yes,,9,57.4,shared>40%
+/ai-answering-service/miami-fl,ai-answering-service,answering service miami,1679,561,56,yes,yes,,2,91,shared>40% unique<600
+/ai-answering-service/new-york-ny,ai-answering-service,answering service new york,1810,756,48,yes,yes,,41,67.9,shared>40%
+/ai-answering-service/phoenix-az,ai-answering-service,answering service phoenix,1678,658,53,yes,yes,,0,,shared>40%
+/ai-answering-service/sydney,ai-answering-service,answering service sydney,1752,628,53,yes,yes,,1,81,shared>40%
+/ai-answering-service/texas,ai-answering-service,,1944,738,51,yes,yes,,0,,shared>40%
+/ai-answering-service/toronto,ai-answering-service,answering service texas,1742,535,56,yes,yes,,19,47.9,shared>40% unique<600
+/ai-answering-service/uae,ai-answering-service,answering service uae,1714,609,56,yes,yes,,17,62.9,shared>40%
+/ai-answering-service/united-kingdom,ai-answering-service,answering service uk,2081,694,57,yes,yes,19 Dec 2026,98,77.9,shared>40%
+/ai-appointment-setter,hub-or-service,ai appointment setter for real estate,2924,,,yes,yes,,2,87.5,ok
+/ai-appointment-setter/insurance,ai-appointment-setter,ai appointment setter for insurance,1861,1180,33,yes,yes,,4,69,ok
+/ai-appointment-setter/real-estate,ai-appointment-setter,,1954,1263,32,yes,yes,,0,,ok
+/ai-chat-agent,hub-or-service,ai customer service,2492,,,yes,yes,,26,51.9,ok
+/ai-receptionist,hub-or-service,answering service for small business,2994,,,yes,yes,,41,64,ok
+/ai-receptionist/contractors,ai-receptionist,answering service for contractors,2784,1533,39,yes,yes,17 Dec 2026 (one phrase),221,74,ok
+/ai-receptionist/hvac,ai-receptionist,hvac answering service,2951,1587,39,yes,yes,16 Dec 2026,0,,ok
+/ai-receptionist/plumbers,ai-receptionist,plumbing answering service,2538,1112,48,yes,yes,,22,78.5,shared>40%
+/ai-receptionist/real-estate,ai-receptionist,real estate answering service,2721,1500,39,yes,yes,16 Dec 2026,93,70.4,ok
+/ai-sales-funnels,hub-or-service,,1734,,,yes,yes,,4,63.5,ok
+/ai-voice-agent-dubai,hub-or-service,ai voice agent dubai,1795,,,yes,yes,,2,10,ok
+/ai-voice-agents,hub-or-service,ai outbound calling,2380,,,yes,yes,,19,38.7,ok
+/ai-voice-agents/dental-clinics,ai-voice-agents,dental answering service,2127,,,yes,yes,,0,,ok
+/answering-service/law-firms,answering-service,answering service for law firms,2061,1001,43,yes,yes,,53,72.2,shared>40%
+/answering-service/medical-offices,answering-service,medical answering service,2189,1146,41,yes,yes,,12,77.7,shared>40%
+/blog,hub-or-service,,2601,,,yes,yes,,27,21.7,ok
+/blog/ai-appointment-setter-voice-agent-cost-setup-results,blog,,2196,1343,29,yes,yes,,0,,ok
+/blog/ai-calling-for-lead-generation,blog,,2658,1717,27,yes,yes,,0,,ok
+/blog/ai-receptionist-cost,blog,,1675,805,39,yes,yes,21 Dec 2026 (FAQ answers),0,,ok
+/blog/ai-receptionist-vs-virtual-receptionist,blog,,1623,897,37,yes,yes,21 Dec 2026 (FAQ answers),0,,ok
+/blog/ai-sales-funnels-voice-lead-qualification-2026,blog,,2220,1576,26,yes,yes,22 Dec 2026 (FAQ answer),24,26.1,ok
+/blog/answering-service-cost,blog,,1643,848,38,yes,yes,,0,,ok
+/blog/best-funnel-builder-2026,blog,,2933,2203,21,yes,yes,,32,20.2,ok
+/blog/business-calls-going-to-voicemail,blog,,1518,990,31,yes,yes,15 Dec 2026 (description),111,6.2,ok
+/blog/facebook-ads-cost-per-lead-benchmarks,blog,,2474,1793,23,yes,yes,,0,,ok
+/blog/facebook-lead-ads-vs-funnels,blog,,2629,1868,24,yes,yes,,6,4.3,ok
+/blog/gohighlevel-pricing,blog,,1515,972,31,yes,yes,,30,32.3,ok
+/blog/gohighlevel-review,blog,,2676,1858,24,yes,yes,,6,29.5,ok
+/blog/gohighlevel-vs-clickfunnels-lead-generation-2026,blog,,3349,2679,17,yes,yes,23 Dec 2026 (FAQ answer),8,6.8,ok
+/blog/high-ticket-vsl-vs-interactive-quiz-funnel-2026,blog,,2590,1989,21,yes,yes,23 Dec 2026 (FAQ answers),8,7.1,ok
+/blog/how-much-does-a-sales-funnel-cost,blog,,2872,2110,22,yes,yes,,31,37.9,ok
+/blog/how-to-build-a-high-ticket-funnel,blog,,2621,1823,24,yes,yes,,5,75.8,ok
+/blog/how-to-choose-an-answering-service,blog,,1484,899,34,yes,yes,,0,,ok
+/blog/how-to-increase-funnel-conversion-rate,blog,,2554,1831,22,yes,yes,,4,25,ok
+/blog/how-to-reduce-cost-per-lead,blog,,2656,1922,22,yes,yes,,4,49.3,ok
+/blog/lead-nurturing-strategies,blog,,2572,1841,24,yes,yes,,2,37,ok
+/blog/low-ticket-funnel-guide,blog,,2584,1736,26,yes,yes,,8,22.4,ok
+/blog/low-ticket-self-liquidating-offer-funnel-847k-breakdown,blog,,1882,1124,33,yes,yes,23 Dec 2026 (FAQ answer),10,51.2,ok
+/blog/med-spa-patient-acquisition,blog,,1857,1214,31,yes,yes,,0,,ok
+/blog/membership-funnel,blog,,2212,1583,26,yes,yes,,37,39,ok
+/blog/mortgage-lead-generation-meta-ads-otp-verified,blog,,1801,1144,32,yes,yes,23 Dec 2026 (FAQ answers),2,17.5,ok
+/blog/personal-injury-mva-lead-generation-exclusive-leads,blog,,2068,1367,30,yes,yes,23 Dec 2026 (FAQ answers),0,,ok
+/blog/quiz-funnel-examples,blog,,2634,1938,23,yes,yes,,6,25.8,ok
+/blog/reduce-sales-call-no-show-rate-reminder-automation,blog,,1925,1273,30,yes,yes,22 Dec 2026 (FAQ answers),4,9.3,ok
+/blog/roofing-lead-generation-funnel-cost-per-lead-playbook,blog,,2154,1518,27,yes,yes,,0,,ok
+/blog/sales-funnel-examples,blog,,2638,1802,25,yes,yes,,0,,ok
+/blog/sales-funnel-stages,blog,,2609,1850,24,yes,yes,,0,,ok
+/blog/speed-to-lead-automation-gohighlevel-60-second-follow-up,blog,,1978,1264,30,yes,yes,22 Dec 2026 (FAQ answer),6,38.5,ok
+/blog/speed-to-lead-statistics,blog,,2752,1994,22,yes,yes,,2,31,ok
+/blog/vsl-funnel-examples,blog,,2604,1822,24,yes,yes,,0,,ok
+/book-a-call,hub-or-service,,529,,,yes,yes,,1,5,ok
+/case-ecom,hub-or-service,,852,,,yes,yes,,9,23.8,ok
+/case-leadgen,hub-or-service,,892,,,yes,yes,,13,39.1,ok
+/case-studies,hub-or-service,,928,,,yes,yes,,162,46.5,ok
+/case-studies/agency-1261-registrations-for-5900,case-studies,,278,83,60,no,no,,0,,shared>40% unique<600
+/case-studies/agency-142-leads-at-11-24-cpl,case-studies,,319,111,53,no,no,,0,,shared>40% unique<600
+/case-studies/agency-14k-revenue-on-2824-ad-spend,case-studies,,333,169,42,no,no,,1,6,shared>40% unique<600
+/case-studies/agency-15900-closed-in-10-days,case-studies,,209,31,75,no,no,,0,,shared>40% unique<600
+/case-studies/agency-1890-leads-at-6-72-cpl,case-studies,,398,203,42,no,no,,1,7,shared>40% unique<600
+/case-studies/agency-235-new-clients-signed,case-studies,,504,342,26,yes,yes,,0,,unique<600
+/case-studies/agency-77-cold-traffic-registrations-at-5-76,case-studies,,355,195,41,no,no,,0,,shared>40% unique<600
+/case-studies/agency-850-from-one-ad-at-295x-roas,case-studies,,225,70,61,no,no,,0,,shared>40% unique<600
+/case-studies/agency-done-with-you-client-acquisition-program,case-studies,,262,101,57,no,no,,0,,shared>40% unique<600
+/case-studies/agency-mva-agency-owner-done-with-you-sessions,case-studies,,194,41,73,no,no,,1,2,shared>40% unique<600
+/case-studies/agency-saas-lead-generation,case-studies,,1011,655,26,yes,yes,,3,53.3,ok
+/case-studies/all,case-studies,,2324,1154,12,yes,yes,,9,64.1,ok
+/case-studies/beauty-skincare-ecommerce,case-studies,,879,444,36,yes,yes,,0,,unique<600
+/case-studies/coaching-116k-revenue-on-2214-ad-spend,case-studies,,400,188,44,yes,yes,,4,47.8,shared>40% unique<600
+/case-studies/coaching-13-81-cost-per-lead,case-studies,,370,189,44,no,no,,2,70.5,shared>40% unique<600
+/case-studies/coaching-15958-summit-registrations-at-7-48,case-studies,,283,118,53,no,no,,1,138,shared>40% unique<600
+/case-studies/coaching-1850-sale-from-2-10-in-ad-spend,case-studies,,295,124,50,no,no,,1,5,shared>40% unique<600
+/case-studies/coaching-256-ad-spend-to-4k-in-deals,case-studies,,233,48,68,no,no,,2,87.5,shared>40% unique<600
+/case-studies/coaching-398-leads-at-5-50-cpl,case-studies,,284,106,57,no,no,,2,70,shared>40% unique<600
+/case-studies/coaching-40-appointments-booked,case-studies,,485,302,31,yes,yes,,0,,unique<600
+/case-studies/coaching-57k-revenue-on-21k-ad-spend,case-studies,,411,199,42,no,no,,0,,shared>40% unique<600
+/case-studies/coaching-60912-front-end-sales-in-one-day,case-studies,,257,95,56,no,no,,2,5.5,shared>40% unique<600
+/case-studies/coaching-680k-revenue-on-15k-ad-spend,case-studies,,340,153,50,no,no,,0,,shared>40% unique<600
+/case-studies/coaching-7-77-cost-per-lead,case-studies,,297,114,54,no,no,,0,,shared>40% unique<600
+/case-studies/coaching-agency-client-at-85k-in-a-month,case-studies,,257,77,62,no,no,,3,64.3,shared>40% unique<600
+/case-studies/coaching-consulting-funnels,case-studies,,1093,681,25,yes,yes,,2,25.5,ok
+/case-studies/coaching-full-funnel-retargeting-strategy,case-studies,,272,107,56,no,no,,0,,shared>40% unique<600
+/case-studies/coaching-offer-tweak-lifts-ctr-to-4-to-6-percent,case-studies,,231,57,66,no,no,,1,103,shared>40% unique<600
+/case-studies/credit-repair-196-leads-at-6-07-cpl,case-studies,,248,58,66,no,no,,1,9,shared>40% unique<600
+/case-studies/dtc-brand-1-6m-in-sales-at-4-2x-roas,case-studies,,517,320,35,yes,yes,,2,54.5,unique<600
+/case-studies/dtc-brand-100k-in-sales-at-4-2x-roas,case-studies,,320,120,57,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-100k-plus-in-sales-at-4-2x-jul-2022,case-studies,,248,46,77,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-100k-plus-in-sales-at-4-2x-roas,case-studies,,357,148,52,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-116k-in-june-at-4-4x-roas,case-studies,,229,35,78,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-11k-day-in-sales-at-4-2x-jul-2022,case-studies,,239,38,78,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-11k-day-in-sales-at-4-2x-nov-2023,case-studies,,301,101,61,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-11k-day-in-sales-at-4-2x-roas,case-studies,,216,15,88,no,no,,1,95,shared>40% unique<600
+/case-studies/dtc-brand-126k-in-14-days-at-4-3x-roas,case-studies,,267,68,68,no,no,,1,101,shared>40% unique<600
+/case-studies/dtc-brand-126k-in-sales-at-2-13x-roas,case-studies,,314,106,53,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-128k-in-sales-at-4-2x-roas,case-studies,,503,259,39,no,no,,0,,unique<600
+/case-studies/dtc-brand-12k-in-sales-at-4-2x-roas,case-studies,,232,35,77,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-132k-month-in-sales-at-4-3x-roas,case-studies,,213,16,85,no,no,,1,96,shared>40% unique<600
+/case-studies/dtc-brand-133k-in-sales-at-4-2x-roas,case-studies,,348,147,50,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-142k-in-sales-at-4-4x-roas,case-studies,,468,273,37,no,no,,1,211,unique<600
+/case-studies/dtc-brand-160k-month-in-sales-at-4-3x-roas,case-studies,,313,94,61,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-185k-in-sales-at-4-5x-roas,case-studies,,283,88,62,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-189k-in-sales-at-4-6x-roas,case-studies,,355,159,50,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-197k-in-sales-at-4-9x-roas,case-studies,,238,1,94,no,no,,1,213,shared>40% unique<600
+/case-studies/dtc-brand-1m-plus-in-sales-at-4-2x-roas,case-studies,,331,124,57,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-1m-plus-in-sales-at-4-6x-roas,case-studies,,283,83,66,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-20k-in-12-days-at-4-2x-roas,case-studies,,264,58,73,no,no,,1,8,shared>40% unique<600
+/case-studies/dtc-brand-210k-in-sales-at-5-1x-roas,case-studies,,222,26,81,no,no,,1,10,shared>40% unique<600
+/case-studies/dtc-brand-215k-month-in-sales-at-5-1x-roas,case-studies,,239,1,94,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-21k-day-in-sales-at-4-2x-roas,case-studies,,296,98,59,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-220k-month-in-sales-at-4-9x-roas,case-studies,,371,172,49,no,no,,2,49.5,shared>40% unique<600
+/case-studies/dtc-brand-222k-in-february-2023-at-4-9x-roas,case-studies,,307,57,66,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-25k-in-1-day-at-4-8x-roas,case-studies,,251,56,68,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-276k-in-sales-at-5-1x-roas,case-studies,,290,90,65,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-313k-in-sales-at-4-2x-roas,case-studies,,394,193,48,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-376k-in-25-days,case-studies,,262,93,57,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-37k-in-sales-at-2-94x-roas,case-studies,,219,34,75,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-4000-day-in-sales-at-4-2x-roas,case-studies,,280,59,69,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-40k-in-sales-at-4-2x-roas,case-studies,,561,345,33,yes,yes,,0,,unique<600
+/case-studies/dtc-brand-41k-in-14-days-at-4-2x-roas,case-studies,,321,119,59,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-42k-day-in-sales-at-4-6x-roas,case-studies,,579,380,31,yes,yes,,0,,unique<600
+/case-studies/dtc-brand-50k-day-in-sales-at-5-2x-roas,case-studies,,414,220,42,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-55k-in-sales-at-4-43x-roas,case-studies,,407,217,40,no,no,,0,,unique<600
+/case-studies/dtc-brand-6000-day-in-sales-at-2-06x-roas,case-studies,,332,137,50,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-6000-day-in-sales-at-4-2x-jun-2022,case-studies,,357,147,53,no,no,,1,104,shared>40% unique<600
+/case-studies/dtc-brand-6000-day-in-sales-at-4-2x-roas,case-studies,,346,124,58,no,no,,0,,shared>40% unique<600
+/case-studies/dtc-brand-62k-in-sales-at-3-80x-roas,case-studies,,417,231,40,no,no,,0,,unique<600
+/case-studies/dtc-brand-95k-in-21-days-at-4-6x-roas,case-studies,,286,82,67,no,no,,0,,shared>40% unique<600
+/case-studies/fashion-apparel-ecommerce,case-studies,,841,443,34,yes,yes,,2,42.5,unique<600
+/case-studies/fashion-brand-148k-in-sales-at-4-7x-roas,case-studies,,283,83,64,no,no,,1,46,shared>40% unique<600
+/case-studies/fashion-brand-165k-in-sales-at-4-6x-roas,case-studies,,320,105,54,no,no,,0,,shared>40% unique<600
+/case-studies/fashion-brand-41k-in-14-days-at-5-49x-roas,case-studies,,251,51,70,no,no,,1,99,shared>40% unique<600
+/case-studies/fashion-brand-53k-month-in-sales-at-4-41x-roas,case-studies,,476,284,33,yes,yes,,2,39,unique<600
+/case-studies/fashion-brand-59k-in-sales-at-3-56x-roas,case-studies,,402,207,41,no,no,,1,219,shared>40% unique<600
+/case-studies/fashion-brand-74k-in-sales-at-4-36x-roas,case-studies,,326,140,50,no,no,,0,,shared>40% unique<600
+/case-studies/fashion-brand-98k-in-sales-at-4-2x-roas,case-studies,,440,245,37,no,no,,1,216,unique<600
+/case-studies/final-expense-2440-leads-at-7-79-cpl,case-studies,,335,141,51,no,no,,1,175,shared>40% unique<600
+/case-studies/final-expense-55-leads,case-studies,,247,54,67,no,no,,1,58,shared>40% unique<600
+/case-studies/fitness-brand-102k-in-sales-at-4-2x-roas,case-studies,,242,46,73,no,no,,0,,shared>40% unique<600
+/case-studies/fitness-brand-156k-in-sales-at-4-8x-roas,case-studies,,569,363,30,yes,yes,,0,,unique<600
+/case-studies/fitness-brand-19k-in-sales-at-3-61x-roas,case-studies,,414,196,40,no,no,,0,,unique<600
+/case-studies/fitness-brand-308k-in-30-days,case-studies,,226,53,68,no,no,,0,,shared>40% unique<600
+/case-studies/fitness-brand-38k-in-14-days-at-3-77x-roas,case-studies,,361,167,46,no,no,,1,91,shared>40% unique<600
+/case-studies/fitness-brand-70k-in-sales-at-4-37x-roas,case-studies,,246,57,68,no,no,,0,,shared>40% unique<600
+/case-studies/fitness-brand-80k-in-sales-at-4-2x-roas,case-studies,,231,37,75,no,no,,0,,shared>40% unique<600
+/case-studies/hackathon-27169-enquiries-at-7-59,case-studies,,268,79,62,no,no,,0,,shared>40% unique<600
+/case-studies/hackathon-34397-enquiries-at-7-82,case-studies,,242,47,70,no,no,,0,,shared>40% unique<600
+/case-studies/home-services-15538-leads-at-10-64-cpl,case-studies,,279,77,63,no,no,,0,,shared>40% unique<600
+/case-studies/home-services-180-leads-at-14-25-cpl,case-studies,,297,107,57,no,no,,1,177,shared>40% unique<600
+/case-studies/home-services-1811-leads,case-studies,,253,73,64,no,no,,0,,shared>40% unique<600
+/case-studies/home-services-337-appointments-booked,case-studies,,380,207,39,yes,yes,,0,,unique<600
+/case-studies/home-services-49-leads-at-13-03-cpl,case-studies,,328,135,49,yes,yes,,0,,shared>40% unique<600
+/case-studies/home-services-5-10-cost-per-lead,case-studies,,384,175,45,yes,yes,,0,,shared>40% unique<600
+/case-studies/home-services-542-leads-at-23-82-cpl,case-studies,,270,73,65,no,no,,1,180,shared>40% unique<600
+/case-studies/hvac-326-leads-at-5-57-cpl,case-studies,,347,130,49,no,no,,0,,shared>40% unique<600
+/case-studies/hvac-36k-in-revenue,case-studies,,305,134,50,no,no,,1,91,shared>40% unique<600
+/case-studies/hvac-55-leads-at-11-02-cpl,case-studies,,554,346,29,yes,yes,,0,,unique<600
+/case-studies/hvac-5628-appointments-booked,case-studies,,457,278,34,yes,yes,,2,51.5,unique<600
+/case-studies/hvac-630-leads-at-23-09-cpl,case-studies,,449,229,39,yes,yes,,0,,unique<600
+/case-studies/hvac-custom-offer-creation-for-hvac-businesses,case-studies,,237,77,60,no,no,,0,,shared>40% unique<600
+/case-studies/hvac-lead-generation,case-studies,,791,468,32,yes,yes,,4,31.3,unique<600
+/case-studies/lead-gen-1131-leads-at-24-37-cpl,case-studies,,574,372,28,yes,yes,,1,176,unique<600
+/case-studies/lead-gen-152-leads,case-studies,,452,268,33,yes,yes,,0,,unique<600
+/case-studies/lead-gen-501-leads-at-40-cpl,case-studies,,282,87,58,no,no,,0,,shared>40% unique<600
+/case-studies/lead-gen-561-buyers,case-studies,,331,183,41,no,no,,1,96,shared>40% unique<600
+/case-studies/lead-gen-7-75-cost-per-lead,case-studies,,333,157,46,no,no,,0,,shared>40% unique<600
+/case-studies/lead-gen-89-leads,case-studies,,383,177,43,no,no,,0,,shared>40% unique<600
+/case-studies/low-ticket-funnel-1061-profit-at-28-23-roas,case-studies,,347,173,43,no,no,,0,,shared>40% unique<600
+/case-studies/low-ticket-funnel-121k-revenue-on-42k-ad-spend,case-studies,,328,147,47,no,no,,0,,shared>40% unique<600
+/case-studies/low-ticket-funnel-132-sales,case-studies,,332,158,46,no,no,,2,68.5,shared>40% unique<600
+/case-studies/low-ticket-funnel-135k-revenue-on-36k-ad-spend,case-studies,,354,175,43,no,no,,0,,shared>40% unique<600
+/case-studies/low-ticket-funnel-1566-memberships-sold,case-studies,,326,148,46,yes,yes,,11,66.8,shared>40% unique<600
+/case-studies/low-ticket-funnel-166-courses-sold-in-a-day,case-studies,,247,81,58,no,no,,1,217,shared>40% unique<600
+/case-studies/low-ticket-funnel-17200-in-one-day,case-studies,,265,106,52,no,no,,0,,shared>40% unique<600
+/case-studies/low-ticket-funnel-20k-revenue-on-20k-ad-spend,case-studies,,438,254,33,yes,yes,,0,,unique<600
+/case-studies/low-ticket-funnel-22k-revenue-on-22k-ad-spend,case-studies,,356,193,39,no,no,,1,64,unique<600
+/case-studies/low-ticket-funnel-3248-in-revenue,case-studies,,489,305,31,yes,yes,,0,,unique<600
+/case-studies/low-ticket-funnel-4394-revenue-at-2-15x-roas,case-studies,,242,81,59,no,no,,0,,shared>40% unique<600
+/case-studies/low-ticket-funnel-5-93x-roas,case-studies,,233,75,61,no,no,,1,97,shared>40% unique<600
+/case-studies/low-ticket-funnel-53662-sales,case-studies,,348,186,41,no,no,,0,,shared>40% unique<600
+/case-studies/low-ticket-funnel-537-memberships-sold,case-studies,,344,188,42,no,no,,0,,shared>40% unique<600
+/case-studies/low-ticket-funnel-58108-in-one-day-at-4-52x,case-studies,,369,208,37,no,no,,0,,unique<600
+/case-studies/low-ticket-funnel-58k-revenue-on-23k-ad-spend,case-studies,,446,247,36,yes,yes,,2,43.5,unique<600
+/case-studies/low-ticket-funnel-63-98-roas-on-an-lto-campaign,case-studies,,221,47,69,no,no,,0,,shared>40% unique<600
+/case-studies/low-ticket-funnel-66k-in-revenue,case-studies,,309,120,52,no,no,,1,132,shared>40% unique<600
+/case-studies/low-ticket-funnel-67k-plus-revenue-on-25k-ad-spend,case-studies,,392,207,39,no,no,,0,,unique<600
+/case-studies/low-ticket-funnel-689-buyers,case-studies,,333,193,38,no,no,,0,,unique<600
+/case-studies/low-ticket-funnel-68k-in-revenue,case-studies,,291,111,52,no,no,,1,134,shared>40% unique<600
+/case-studies/low-ticket-funnel-69652-in-8-days-at-3-65x,case-studies,,247,68,62,no,no,,0,,shared>40% unique<600
+/case-studies/low-ticket-funnel-79k-in-revenue,case-studies,,339,175,42,no,no,,1,94,shared>40% unique<600
+/case-studies/low-ticket-funnel-86k-revenue-on-29k-ad-spend,case-studies,,287,121,50,no,no,,1,10,shared>40% unique<600
+/case-studies/low-ticket-funnels,case-studies,,1057,643,27,yes,yes,,8,51.6,ok
+/case-studies/med-spa-0-50-cost-per-lead,case-studies,,333,159,46,no,no,,0,,shared>40% unique<600
+/case-studies/med-spa-1011-leads,case-studies,,450,247,38,yes,yes,,10,54,unique<600
+/case-studies/med-spa-11-leads,case-studies,,227,35,73,no,no,,1,95,shared>40% unique<600
+/case-studies/med-spa-12k-revenue-on-590-ad-spend,case-studies,,419,210,40,yes,yes,,3,56.7,unique<600
+/case-studies/med-spa-46-leads,case-studies,,261,72,64,no,no,,0,,shared>40% unique<600
+/case-studies/med-spa-639k-in-revenue,case-studies,,489,292,32,yes,yes,,2,75.5,unique<600
+/case-studies/med-spa-74k-revenue-on-10k-ad-spend,case-studies,,350,157,46,no,no,,1,9,shared>40% unique<600
+/case-studies/med-spa-marketing,case-studies,,996,693,23,yes,yes,,23,72.3,ok
+/case-studies/mortgage-142-leads-at-4-31-cpl,case-studies,,343,122,53,no,no,,1,140,shared>40% unique<600
+/case-studies/mortgage-154-leads-at-14-58-cpl,case-studies,,453,244,37,yes,yes,,2,72,unique<600
+/case-studies/mortgage-492-leads-at-5-23-cpl,case-studies,,475,272,36,yes,yes,,0,,unique<600
+/case-studies/mortgage-5-offers-that-book-more-appointments,case-studies,,303,133,49,no,no,,8,52.8,shared>40% unique<600
+/case-studies/mortgage-65k-plus-revenue-on-5300-ad-spend,case-studies,,399,186,42,yes,yes,,1,179,shared>40% unique<600
+/case-studies/mortgage-823-leads-at-23-97-cpl,case-studies,,348,124,54,no,no,,0,,shared>40% unique<600
+/case-studies/mortgage-insurance-lead-generation,case-studies,,921,564,28,yes,yes,,2,74,unique<600
+/case-studies/mortgage-offer-and-ad-copy-strategy-session,case-studies,,305,135,48,no,no,,3,101.3,shared>40% unique<600
+/case-studies/mva-126-leads-at-17-16-cpl,case-studies,,389,183,46,yes,yes,,0,,shared>40% unique<600
+/case-studies/mva-164-leads,case-studies,,241,48,73,no,no,,0,,shared>40% unique<600
+/case-studies/mva-1865-leads-at-5-24-cpl,case-studies,,321,106,57,no,no,,1,135,shared>40% unique<600
+/case-studies/mva-203-leads,case-studies,,381,178,45,no,no,,0,,shared>40% unique<600
+/case-studies/mva-25-94-cost-per-lead,case-studies,,267,70,65,no,no,,0,,shared>40% unique<600
+/case-studies/mva-276-otp-verified-calls-in-5-days,case-studies,,316,141,49,no,no,,0,,shared>40% unique<600
+/case-studies/mva-387-appointments-booked,case-studies,,229,58,70,no,no,,2,61,shared>40% unique<600
+/case-studies/mva-388k-revenue-on-20k-ad-spend,case-studies,,396,179,45,yes,yes,,0,,shared>40% unique<600
+/case-studies/mva-4-92-cost-per-lead,case-studies,,244,47,73,no,no,,0,,shared>40% unique<600
+/case-studies/mva-465-leads-at-14-21-cpl,case-studies,,344,144,51,no,no,,0,,shared>40% unique<600
+/case-studies/mva-530-leads-at-27-cpl,case-studies,,474,257,37,yes,yes,,0,,unique<600
+/case-studies/mva-6275-leads-at-4-38-cpl,case-studies,,351,146,52,no,no,,0,,shared>40% unique<600
+/case-studies/mva-8810-leads-at-7-61-cpl,case-studies,,358,148,51,no,no,,0,,shared>40% unique<600
+/case-studies/mva-personal-injury-lead-generation,case-studies,,978,636,26,yes,yes,,2,54,ok
+/case-studies/real-estate-10-appointments-booked,case-studies,,298,104,53,no,no,,0,,shared>40% unique<600
+/case-studies/real-estate-157-leads-at-28-cpl,case-studies,,448,234,38,yes,yes,,0,,unique<600
+/case-studies/real-estate-247-leads-at-16-48-cpl,case-studies,,434,221,40,yes,yes,,0,,unique<600
+/case-studies/real-estate-69-leads-at-11-57-cpl,case-studies,,456,239,40,yes,yes,,0,,unique<600
+/case-studies/real-estate-71-leads-at-12-12-cpl,case-studies,,344,137,50,no,no,,1,173,shared>40% unique<600
+/case-studies/real-estate-lead-generation,case-studies,,802,485,31,yes,yes,,22,88,unique<600
+/case-studies/roofing-101-leads-at-8-95-cpl,case-studies,,277,96,56,no,no,,0,,shared>40% unique<600
+/case-studies/roofing-1024-leads-at-24-cpl,case-studies,,320,118,53,no,no,,0,,shared>40% unique<600
+/case-studies/roofing-1068-leads-at-17-40-cpl,case-studies,,438,240,37,yes,yes,,1,79,unique<600
+/case-studies/roofing-177-leads,case-studies,,292,86,60,no,no,,2,16.5,shared>40% unique<600
+/case-studies/roofing-18-percent-ctr-creatives-in-a-live-ads-audit,case-studies,,275,104,53,no,no,,0,,shared>40% unique<600
+/case-studies/roofing-215-leads,case-studies,,266,89,58,no,no,,2,17,shared>40% unique<600
+/case-studies/roofing-52-booked-calls,case-studies,,447,274,32,yes,yes,,1,97,unique<600
+/case-studies/roofing-537-leads-at-4-27-cpl,case-studies,,335,144,48,yes,yes,,0,,shared>40% unique<600
+/case-studies/roofing-54-leads-at-23-81-cpl,case-studies,,318,93,58,no,no,,0,,shared>40% unique<600
+/case-studies/roofing-635-leads-at-6-cpl,case-studies,,314,125,51,no,no,,0,,shared>40% unique<600
+/case-studies/roofing-686-leads-at-5-31-cpl,case-studies,,310,116,52,no,no,,0,,shared>40% unique<600
+/case-studies/roofing-850-leads,case-studies,,294,80,58,no,no,,0,,shared>40% unique<600
+/case-studies/roofing-lead-generation,case-studies,,1009,626,28,yes,yes,,7,21.1,ok
+/case-studies/roofing-otp-verified-lead-forms-strategy-session,case-studies,,259,82,58,no,no,,0,,shared>40% unique<600
+/case-studies/saas-237-buyers,case-studies,,327,178,42,no,no,,0,,shared>40% unique<600
+/case-studies/saas-65k-revenue-on-20k-ad-spend,case-studies,,316,149,44,no,no,,1,4,shared>40% unique<600
+/case-studies/saas-71934-in-24-days-for-an-ai-saas,case-studies,,298,141,47,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-dtc-ecommerce,case-studies,,2329,1122,27,yes,yes,,0,,ok
+/case-studies/shopify-store-100k-in-sales-at-4-2x-aug-2024,case-studies,,288,70,67,no,no,,1,100,shared>40% unique<600
+/case-studies/shopify-store-100k-in-sales-at-4-2x-oct-2022,case-studies,,270,51,73,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-100k-in-sales-at-4-2x-roas,case-studies,,333,79,69,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-100k-plus-in-sales-at-4-2x-roas,case-studies,,399,143,58,no,no,,2,9,shared>40% unique<600
+/case-studies/shopify-store-105k-in-5-days-at-4-2x-roas,case-studies,,281,84,63,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-105k-in-sales-at-4-2x-roas,case-studies,,245,39,76,no,no,,1,3,shared>40% unique<600
+/case-studies/shopify-store-10k-in-sales-at-4-2x-roas,case-studies,,305,105,60,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-114k-month-in-sales-at-4-8x-roas,case-studies,,374,181,47,no,no,,1,97,shared>40% unique<600
+/case-studies/shopify-store-117k-in-sales-at-4-2x-roas,case-studies,,235,38,77,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-118k-in-5-days-at-4-45x-roas,case-studies,,353,148,49,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-11k-day-in-sales-at-3-97x-roas,case-studies,,414,208,40,no,no,,0,,unique<600
+/case-studies/shopify-store-124k-in-sales-at-4-4x-roas,case-studies,,314,59,70,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-129k-in-sales-at-4-4x-roas,case-studies,,544,341,33,yes,yes,,0,,unique<600
+/case-studies/shopify-store-134k-month-in-sales-at-4-3x-roas,case-studies,,276,85,63,no,no,,1,9,shared>40% unique<600
+/case-studies/shopify-store-145k-in-sales-at-4-6x-roas,case-studies,,355,138,53,no,no,,1,212,shared>40% unique<600
+/case-studies/shopify-store-148k-in-sales-at-37-percent-margin,case-studies,,531,340,33,yes,yes,,0,,unique<600
+/case-studies/shopify-store-148k-in-sales-at-4-2x-roas,case-studies,,443,244,42,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-1500-in-sales-at-4-2x-roas,case-studies,,292,96,61,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-156k-month-in-sales-at-4-5x-roas,case-studies,,282,76,64,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-15k-in-sales-at-4-2x-roas,case-studies,,292,92,61,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-161k-in-sales-at-4-2x-roas,case-studies,,283,72,65,no,no,,2,114,shared>40% unique<600
+/case-studies/shopify-store-162k-in-q4-at-4-7x-roas,case-studies,,277,78,64,no,no,,1,215,shared>40% unique<600
+/case-studies/shopify-store-164k-in-sales-at-4-6x-roas,case-studies,,299,106,57,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-175k-month-in-sales-at-4-6x-roas,case-studies,,236,45,74,no,no,,1,98,shared>40% unique<600
+/case-studies/shopify-store-182k-in-sales-at-4-8x-roas,case-studies,,238,20,81,no,no,,1,2,shared>40% unique<600
+/case-studies/shopify-store-184k-in-sales-at-4-5x-jan-2025,case-studies,,333,136,54,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-184k-in-sales-at-4-5x-roas,case-studies,,325,126,57,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-186k-in-sales-at-56-percent-margin,case-studies,,392,215,37,no,no,,0,,unique<600
+/case-studies/shopify-store-195k-in-sales-at-4-5x-roas,case-studies,,263,69,67,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-198k-in-sales-at-5-2x-roas,case-studies,,382,183,46,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-2-3m-in-sales-at-11-6x-roas,case-studies,,441,243,39,no,no,,0,,unique<600
+/case-studies/shopify-store-20k-in-12-days-at-4-2x-nov-2022,case-studies,,376,168,49,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-20k-in-12-days-at-4-2x-roas,case-studies,,299,97,63,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-21k-in-sales-at-4-2x-roas,case-studies,,349,153,51,no,no,,1,214,shared>40% unique<600
+/case-studies/shopify-store-230k-month-in-sales-at-4-8x-roas,case-studies,,315,124,55,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-240k-in-8-months-at-4-5x-roas,case-studies,,300,90,61,no,no,,1,8,shared>40% unique<600
+/case-studies/shopify-store-276k-in-sales-at-5-1x-roas,case-studies,,473,272,39,no,no,,0,,unique<600
+/case-studies/shopify-store-279k-in-21-days-at-4-7x-roas,case-studies,,351,141,53,no,no,,2,24.5,shared>40% unique<600
+/case-studies/shopify-store-3000-in-sales-at-2-53x-roas,case-studies,,273,89,59,no,no,,1,31,shared>40% unique<600
+/case-studies/shopify-store-301k-in-sales-at-4-9x-roas,case-studies,,479,212,48,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-313k-in-sales-at-4-2x-roas,case-studies,,288,88,65,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-422k-in-november-at-4-8x-roas,case-studies,,289,96,60,no,no,,1,8,shared>40% unique<600
+/case-studies/shopify-store-449k-in-49-days-at-4-2x-roas,case-studies,,386,149,50,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-492k-in-sales-at-4-2x-roas,case-studies,,422,229,41,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-63k-in-14-days-at-4-1x-roas,case-studies,,423,206,42,no,no,,1,92,shared>40% unique<600
+/case-studies/shopify-store-68k-in-bfcm-at-3-51x-roas,case-studies,,264,77,62,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-69k-in-sales-at-4-2x-roas,case-studies,,252,52,69,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-77k-in-18-days-at-4-4x-roas,case-studies,,233,38,77,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-85k-in-sales-at-4-5x-roas,case-studies,,420,227,42,no,no,,2,8,shared>40% unique<600
+/case-studies/shopify-store-92k-in-sales-at-4-3x-roas,case-studies,,291,73,67,no,no,,0,,shared>40% unique<600
+/case-studies/shopify-store-95k-in-21-days-at-4-6x-roas,case-studies,,399,176,48,no,no,,0,,shared>40% unique<600
+/case-studies/skincare-brand-100k-in-sales-at-4-2x-roas,case-studies,,368,164,50,no,no,,0,,shared>40% unique<600
+/case-studies/skincare-brand-100k-plus-in-sales-at-4-2x-roas,case-studies,,244,43,76,no,no,,1,93,shared>40% unique<600
+/case-studies/skincare-brand-118k-in-1st-month-at-4-7x-roas,case-studies,,235,44,69,no,no,,0,,shared>40% unique<600
+/case-studies/skincare-brand-11k-day-in-sales-at-4-2x-roas,case-studies,,261,60,73,no,no,,0,,shared>40% unique<600
+/case-studies/skincare-brand-178k-in-sales-at-4-8x-roas,case-studies,,227,32,71,no,no,,2,5,shared>40% unique<600
+/case-studies/skincare-brand-26k-in-sales-at-4-39x-roas,case-studies,,402,209,41,yes,yes,,1,220,shared>40% unique<600
+/case-studies/skincare-brand-313k-in-sales-at-4-2x-roas,case-studies,,279,78,66,no,no,,0,,shared>40% unique<600
+/case-studies/skincare-brand-320k-in-q4-at-5-3x-roas,case-studies,,335,147,49,no,no,,2,28.5,shared>40% unique<600
+/case-studies/skincare-brand-340k-in-sales-at-5-4x-roas,case-studies,,253,57,65,no,no,,0,,shared>40% unique<600
+/case-studies/skincare-brand-89k-month-in-sales-at-4-4x-roas,case-studies,,243,50,67,no,no,,0,,shared>40% unique<600
+/case-studies/solar-232-leads,case-studies,,270,89,59,no,no,,0,,shared>40% unique<600
+/case-studies/solar-300-leads-at-14-71-cpl,case-studies,,346,126,53,no,no,,0,,shared>40% unique<600
+/case-studies/solar-353-leads-at-10-32-cpl,case-studies,,264,66,65,no,no,,0,,shared>40% unique<600
+/case-studies/solar-home-services-lead-generation,case-studies,,852,501,31,yes,yes,,1,61,unique<600
+/case-studies/summit-2000-plus-investor-summit-registrations,case-studies,,220,45,72,no,no,,0,,shared>40% unique<600
+/case-studies/supplement-brand-100k-in-sales-at-4-2x-roas,case-studies,,460,262,38,no,no,,0,,unique<600
+/case-studies/supplement-brand-138k-in-30-days-at-4-6x-roas,case-studies,,247,29,75,no,no,,0,,shared>40% unique<600
+/case-studies/supplement-brand-166k-in-april-2023,case-studies,,590,387,28,yes,yes,,0,,unique<600
+/case-studies/supplement-brand-52k-in-sales-at-4-51x-roas,case-studies,,347,161,47,no,no,,2,27,shared>40% unique<600
+/case-studies/supplement-brand-62k-in-sales-at-4-50x-roas,case-studies,,259,69,67,no,no,,0,,shared>40% unique<600
+/case-studies/supplement-brand-72k-in-sales-at-4-09x-roas,case-studies,,288,82,59,no,no,,0,,shared>40% unique<600
+/case-studies/supplements-fitness-ecommerce,case-studies,,868,457,35,yes,yes,,0,,unique<600
+/case-studies/webinar-115k-revenue-on-15k-ad-spend,case-studies,,429,225,38,yes,yes,,2,7.5,unique<600
+/case-studies/webinar-5-27-cost-per-lead,case-studies,,328,137,50,no,no,,0,,shared>40% unique<600
+/case-studies/webinar-58k-revenue-on-23k-ad-spend,case-studies,,395,214,41,no,no,,1,4,shared>40% unique<600
+/case-studies/webinar-65k-revenue-on-2184-ad-spend,case-studies,,342,147,49,no,no,,1,6,shared>40% unique<600
+/case-studies/webinar-81k-in-revenue,case-studies,,354,175,43,no,no,,0,,shared>40% unique<600
+/case-studies/webinar-835-paid-registrations-at-4-57,case-studies,,263,110,53,no,no,,0,,shared>40% unique<600
+/case-studies/webinar-live-summit-and-webinar-ads-breakdown,case-studies,,232,50,69,no,no,,0,,shared>40% unique<600
+/compare,hub-or-service,funnel software and service comparisons,1597,,,yes,yes,,42,22.8,ok
+/compare/ai-voice-agent-vs-human-setter,compare,ai voice agent vs human setter,1464,1122,20,yes,yes,,0,,ok
+/compare/clickfunnels-alternatives,compare,clickfunnels alternative,1362,841,32,yes,yes,,0,,ok
+/compare/clickfunnels-vs-kajabi,compare,clickfunnels vs kajabi,1328,804,35,yes,yes,,0,,ok
+/compare/funnel-agency-vs-freelancer,compare,funnel agency vs freelancer,1582,1158,22,yes,yes,17 Dec 2026 (one FAQ),39,27.3,ok
+/compare/gohighlevel-alternatives,compare,gohighlevel alternatives,1560,991,31,yes,yes,,0,,ok
+/compare/gohighlevel-vs-hubspot,compare,,1501,880,36,yes,yes,,244,75.5,ok
+/compare/gohighlevel-vs-systeme-io,compare,gohighlevel vs systeme.io,1409,769,39,yes,yes,,0,,ok
+/compare/meta-pixel-vs-conversions-api,compare,meta pixel vs conversions api,1492,1171,20,yes,yes,,0,,ok
+/compare/vsl-funnel-vs-webinar-funnel,compare,vsl funnel vs webinar funnel,1703,1316,20,yes,yes,,0,,ok
+/contact,hub-or-service,,331,,,yes,yes,,11,5.2,ok
+/crm-automation,hub-or-service,crm automation,2339,,,yes,yes,9 Dec 2026 (title),1,13,ok
+/facebook-ads-agency,hub-or-service,,2075,,,yes,yes,,24,50.9,ok
+/funnel-builder,hub-or-service,funnel builder,2121,,,yes,yes,,76,53.8,ok
+/funnels-for,hub-or-service,funnels by industry,2322,,,yes,yes,,3,48.3,ok
+/funnels-for/car-dealerships,funnels-for,,2120,1149,40,yes,yes,,1,96,ok
+/funnels-for/coaches,funnels-for,coaching funnel,1671,717,53,yes,yes,,9,32.8,shared>40%
+/funnels-for/consultants,funnels-for,consulting funnel,1660,706,54,yes,yes,,0,,shared>40%
+/funnels-for/course-creators,funnels-for,sales funnel for online courses,1937,1080,40,yes,yes,,0,,ok
+/funnels-for/dentists,funnels-for,dental marketing,1927,920,47,yes,yes,,0,,shared>40%
+/funnels-for/ecommerce,funnels-for,ecommerce funnel,1856,830,49,yes,yes,,1,5,shared>40%
+/funnels-for/fashion-brands,funnels-for,facebook ads for fashion brands,1911,1045,40,yes,yes,,5,26.4,ok
+/funnels-for/gyms,funnels-for,gym membership funnel,1592,698,51,yes,yes,,0,,shared>40%
+/funnels-for/home-services,funnels-for,home services funnel,1725,683,56,yes,yes,,8,59.1,shared>40%
+/funnels-for/hvac,funnels-for,hvac lead generation,1958,953,48,yes,yes,,3,9,shared>40%
+/funnels-for/insurance,funnels-for,insurance leads,1782,852,48,yes,yes,,0,,shared>40%
+/funnels-for/marketing-agencies,funnels-for,agency software,2668,1634,34,yes,yes,,26,63.5,ok
+/funnels-for/med-spas,funnels-for,med spa lead generation,2422,1296,41,yes,yes,,5,43.8,shared>40%
+/funnels-for/mortgage,funnels-for,mortgage leads,2030,893,51,yes,yes,,2,53.5,shared>40%
+/funnels-for/personal-injury-lawyers,funnels-for,personal injury leads,2052,911,51,yes,yes,,2,72.5,shared>40%
+/funnels-for/pressure-washing,funnels-for,pressure washing leads,2685,1625,35,yes,yes,,28,65.6,ok
+/funnels-for/real-estate,funnels-for,real estate lead generation,2006,1014,45,yes,yes,,1,82,shared>40%
+/funnels-for/roofing,funnels-for,,2144,955,50,yes,yes,,1,15,shared>40%
+/funnels-for/saas,funnels-for,saas demo funnel,1680,741,51,yes,yes,,3,26,shared>40%
+/funnels-for/skincare-brands,funnels-for,facebook ads for skincare brands,1976,1102,39,yes,yes,,3,12,ok
+/funnels-for/solar,funnels-for,solar lead generation,1875,866,48,yes,yes,,2,46.5,shared>40%
+/funnels-for/supplement-brands,funnels-for,facebook ads for supplement brands,1942,1070,41,yes,yes,,2,24.5,shared>40%
+/geo-expert,hub-or-service,geo expert,1888,,,yes,yes,,19,53.7,ok
+/glossary,hub-or-service,,1833,,,yes,yes,,2,1.5,ok
+/glossary/ai-voice-agent,glossary,what is an ai voice agent,1389,874,32,yes,yes,,2,15,ok
+/glossary/conversions-api,glossary,what is conversions api,1350,831,32,yes,yes,,25,77.8,ok
+/glossary/cost-per-lead,glossary,what is cost per lead,1313,771,35,yes,yes,,2,5.5,ok
+/glossary/crm-pipeline,glossary,crm sales pipeline,1650,1128,27,yes,yes,"22 Dec 2026 (title, description, H1, intro)",406,69.4,ok
+/glossary/gohighlevel,glossary,what is gohighlevel,1527,1068,25,yes,yes,,0,,ok
+/glossary/gohighlevel-snapshot,glossary,gohighlevel snapshot,1419,851,34,yes,yes,,7,59.7,ok
+/glossary/lead-magnet,glossary,lead magnet,1222,728,36,yes,yes,,1,17,ok
+/glossary/meta-pixel,glossary,meta pixel,1507,953,31,yes,yes,,0,,ok
+/glossary/order-bump,glossary,order bump,1153,645,38,yes,yes,,2,51.5,ok
+/glossary/sales-funnel,glossary,what is a sales funnel,1568,1018,29,yes,yes,,14,76.8,ok
+/glossary/self-liquidating-offer,glossary,self-liquidating offer,1265,762,36,yes,yes,,5,39.4,ok
+/glossary/show-rate,glossary,show rate,1279,811,31,yes,yes,,17,17.1,ok
+/glossary/speed-to-lead,glossary,what is speed to lead,1288,816,31,yes,yes,,0,,ok
+/glossary/tripwire-offer,glossary,tripwire offer,1430,891,33,yes,yes,,6,66.3,ok
+/glossary/upsell-and-downsell,glossary,upsell vs downsell,1150,653,39,yes,yes,,20,46.5,ok
+/glossary/vsl,glossary,what is a vsl,1235,820,29,yes,yes,,4,57.5,ok
+/gohighlevel-agency,hub-or-service,gohighlevel support,2844,,,yes,yes,,7,30,ok
+/gohighlevel-white-label,hub-or-service,white label software,2406,,,yes,yes,,0,,ok
+/landing-page-design,hub-or-service,landing page design agency,2030,,,yes,yes,,14,40.9,ok
+/lead-generation-agency,hub-or-service,lead generation funnel,2300,,,yes,yes,,92,62.6,ok
+/lead-generation-agency-dubai,hub-or-service,,1961,,,yes,yes,,6,51.8,ok
+/lead-reactivation,hub-or-service,database reactivation campaign,1897,,,yes,yes,,0,,ok
+/meta-conversions-api-setup,hub-or-service,meta conversions api setup,2329,,,yes,yes,,3,24,ok
+/milliondollarcasestudy,hub-or-service,,966,,,yes,yes,,44,24.8,ok
+/pricing,hub-or-service,,2093,,,yes,yes,,12,56.9,ok
+/quiz-funnels,hub-or-service,quiz funnel agency,1586,,,yes,yes,,1,1,ok
+/sales-funnel-audit,hub-or-service,sales funnel audit,2259,,,yes,yes,17 Dec 2026,54,54.8,ok
+/scalelowticket,hub-or-service,,1031,,,yes,yes,,323,46.1,ok
+/seo-expert,hub-or-service,seo expert,1834,,,yes,yes,,0,,ok
+/services,hub-or-service,ai sales tools,2589,,,yes,yes,,0,,ok
+/speed-to-lead,hub-or-service,speed to lead automation,2280,,,yes,yes,,2,57,ok
+/team/gaurav-kapoor,team,,795,635,10,yes,yes,,0,,ok
+/team/rahul-kapoor,team,,877,708,10,yes,yes,,2,8,ok
+/templates,hub-or-service,free sales funnel templates,1260,,,yes,yes,,7,36.7,ok
+/templates/ai-voice-agent-script,templates,ai voice agent script,1990,1558,18,yes,yes,,15,68.9,ok
+/templates/email-nurture-sequence,templates,email nurture sequence template,1734,1215,25,yes,yes,,0,,ok
+/templates/funnel-copy-template,templates,sales funnel copy template,1834,1375,21,yes,yes,,0,,ok
+/templates/funnel-kpi-dashboard,templates,funnel kpi dashboard template,1699,1328,19,yes,yes,,0,,ok
+/templates/lead-qualification-questions,templates,lead qualification questions,1731,1321,21,yes,yes,,2,12,ok
+/templates/no-show-reminder-sequence,templates,no-show reminder sequence,1728,1291,22,yes,yes,,1,6,ok
+/templates/sms-follow-up-templates,templates,sms follow up templates,1857,1409,20,yes,yes,,19,50.7,ok
+/templates/vsl-script-template,templates,,1982,1573,17,yes,yes,,1,37,ok
+/tools,hub-or-service,sales funnel calculators,1401,,,yes,yes,,9,60,ok
+/tools/ai-voice-agent-roi-calculator,tools,ai voice agent roi calculator,1627,1212,21,yes,yes,,5,60.4,ok
+/tools/cost-per-lead-calculator,tools,cost per lead calculator,2234,1790,16,yes,yes,,13,79.2,ok
+/tools/funnel-conversion-calculator,tools,,1511,972,30,yes,yes,,20,56.1,ok
+/tools/no-show-cost-calculator,tools,no-show cost calculator,1372,890,29,yes,yes,,2,41,ok
+/tools/roas-calculator,tools,roas calculator,1797,1356,20,yes,yes,,5,79.6,ok
+/vsl-funnels,hub-or-service,vsl funnel,2169,,,yes,yes,,8,51.5,ok
+/webinar-funnels,hub-or-service,webinar funnel,2032,,,yes,yes,,13,30.5,ok
