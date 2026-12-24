@@ -34,6 +34,9 @@ export default function Case1MPage() {
             From inconsistent cold traffic to $1.52M in 19 months, on a turnkey
             Funnels That Print&trade; acquisition stack.
           </h1>
+          <p className="k1lead">
+            This high-ticket funnel case study shows how a consulting offer went from inconsistent cold traffic to $1,520,000 collected in 19 months. We built a VSL and application funnel with qualification filters, email and SMS follow-up and Meta Conversions API tracking. Show-up rose from 62% to 88.4% and cost per booked call fell from $280 to $112.
+          </p>
           <div className="hb">
             <Link className="btn o" href="/contact">
               Build my funnel <i>&#8599;</i>
@@ -210,6 +213,31 @@ export default function Case1MPage() {
             </ol>
           </div>
         </div>
+
+        <section className="sx-sec lt-more" aria-labelledby="ht-res-h">
+          <h2 id="ht-res-h">High-ticket funnel results at a glance</h2>
+          <div className="seo-prose">
+            <div className="table-wrap"><table>
+              <thead><tr><th>Metric</th><th>Before</th><th>After</th></tr></thead>
+              <tbody>
+                <tr><td>Show-up rate on booked calls</td><td>62%</td><td>88.4%</td></tr>
+                <tr><td>Cost per booked call</td><td>$280</td><td>$112</td></tr>
+                <tr><td>Revenue collected</td><td>Inconsistent from cold traffic</td><td>$1,520,000 over 19 months</td></tr>
+              </tbody>
+            </table></div>
+            <p>The build matches our complete suite: funnel, CRM, follow-up automation and tracking for a one-time fee. See the <Link href="/pricing">pricing page</Link> or how we build <Link href="/vsl-funnels">VSL funnels</Link>.</p>
+            <h2>More high-ticket and webinar results</h2>
+            <div className="table-wrap"><table>
+              <thead><tr><th>Case study</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr><td><Link href="/case-studies/webinar-115k-revenue-on-15k-ad-spend">Webinar funnel</Link></td><td>$115K revenue on $15K ad spend</td></tr>
+                <tr><td><Link href="/case-studies/coaching-116k-revenue-on-2214-ad-spend">Coaching funnel</Link></td><td>$116K revenue on $2,214 ad spend</td></tr>
+                <tr><td><Link href="/case-studies/webinar-65k-revenue-on-2184-ad-spend">Webinar funnel</Link></td><td>$65K revenue on $2,184 ad spend</td></tr>
+              </tbody>
+            </table></div>
+            <p>Browse every <Link href="/case-studies/coaching-consulting-funnels">coaching and consulting funnel case study</Link> or read <Link href="/blog/how-to-build-a-high-ticket-funnel">how to build a high-ticket funnel</Link>.</p>
+          </div>
+        </section>
 
         <div className="kcta rv">
           <h2>Want the same stack behind your offer?</h2>
