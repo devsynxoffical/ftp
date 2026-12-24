@@ -2,7 +2,7 @@
 
 URL: https://www.funnelsthatprint.com/blog/how-much-does-a-sales-funnel-cost
 Author: Gaurav Kapoor
-Published: 2026-11-05 · Updated: 2026-11-17
+Published: 2026-11-05 · Updated: 2026-12-24
 
 ## Key takeaways
 
