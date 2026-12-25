@@ -1,9 +1,9 @@
-# Answering Service for Law Firms That Captures Every Intake
+# Legal Intake Answering Service That Books Every Consult
 
 URL: https://www.funnelsthatprint.com/answering-service/law-firms
-Last updated: 2026-12-01
+Last updated: 2026-12-26
 
-An **answering service for law firms** makes sure a potential client who calls at 7 pm reaches someone. Ours is an AI receptionist for law firms: it answers every call, asks the intake questions your firm approves, screens for urgency, books a consultation with your intake team and logs the details in your CRM. It does not give legal advice. The build is part of our one-time $1,999 complete suite and is usually live in 5 to 10 business days.
+A **legal intake answering service** answers every call to your law firm 24/7, asks the intake questions your attorneys approve, flags urgent matters for the on-call person and books the consultation. Ours is an AI receptionist that logs each call in your CRM, never gives legal advice and is usually live in 5 to 10 business days.
 
 ## What does an answering service for law firms do?
 
@@ -27,6 +27,19 @@ It answers every call to the firm 24/7, asks your approved intake questions, fla
 5. The best phone number, email and time for a consultation.
 
 Your firm writes and approves the list for each practice area, and the service asks nothing beyond it. It collects facts; it does not assess the case or tell the caller whether they have a claim.
+
+## Legal intake services, step by step
+
+| Step | What happens | Who handles it |
+| --- | --- | --- |
+| 1. Call answered | The firm's name is used and the caller hears that this is an AI assistant | AI receptionist |
+| 2. Intake questions | Matter type, what happened and when, location, prior attorney, contact details | AI receptionist, using your approved script |
+| 3. Urgency check | Calls that match your urgency rules are transferred, with a backup number and text alert | Your on-call person |
+| 4. Conflict names | Names of other parties are collected for your check | Your staff run the check |
+| 5. Consultation booked | Real openings on your intake calendar, with a confirmation sent | AI receptionist |
+| 6. Handoff | Answers, recording and outcome saved to the contact in your CRM | Your intake team |
+
+Existing clients and anything outside the script go straight to your team with a summary. For firms that also want more new matters, see our [personal injury lead funnel](https://www.funnelsthatprint.com/funnels-for/personal-injury-lawyers) and the [speed-to-lead](https://www.funnelsthatprint.com/speed-to-lead) follow-up it uses.
 
 ## Conflict and urgency screening
 

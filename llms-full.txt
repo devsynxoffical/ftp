@@ -48,7 +48,7 @@
 - [Real Estate Answering Service That Qualifies Every Lead](https://www.funnelsthatprint.com/ai-receptionist/real-estate): Real estate answering service that answers listing and sign calls 24/7, qualifies buyers and sellers, books showings and logs every lead in your CRM.
 - [An AI answering service that books the call, not just the message](https://www.funnelsthatprint.com/ai-answering-service): AI answering service for small business: an AI receptionist answers every call 24/7, handles questions and books the appointment. Live in 5 to 10 days.
 - [After Hours Answering Service That Books Jobs Overnight](https://www.funnelsthatprint.com/after-hours-answering-service): After hours answering service that picks up nights, weekends and holidays, books jobs into your calendar and routes emergencies to the on-call person.
-- [Answering Service for Law Firms That Captures Every Intake](https://www.funnelsthatprint.com/answering-service/law-firms): Answering service for law firms that answers every call 24/7, runs your intake questions, screens urgency and books the consult with your team.
+- [Legal Intake Answering Service That Books Every Consult](https://www.funnelsthatprint.com/answering-service/law-firms): Legal intake answering service for law firms: answers every call 24/7, asks your approved intake questions, flags urgent matters and books the consult.
 - [Pricing for AI Receptionist, Answering and Funnel Builds](https://www.funnelsthatprint.com/pricing): AI receptionist pricing and funnel packages: one-time builds at $999, $1,499 and $1,999, usage from $0.10 a minute and no monthly fee from us.
 - [Funnel Building Services: We Build It, You Own It](https://www.funnelsthatprint.com/funnel-builder): Funnel building services, not software: we plan, write, design and build your sales funnel in GoHighLevel or ClickFunnels in 5 to 10 days. Get a quote.
 - [Medical Answering Service for Clinics and Practices](https://www.funnelsthatprint.com/answering-service/medical-offices): Medical answering service that picks up every call, books and reschedules appointments, routes urgent calls to staff and covers nights and weekends.
@@ -332,9 +332,9 @@ A: It can collect the basic claim details, such as the date of the storm, the in
 Q: What if I only want it after hours?
 A: That is common. Calls ring your phone or office first during the day and forward to the AI receptionist when unanswered, after hours and at weekends. You can change the rules at any time, for example to cover lunch breaks, busy seasons or the days you are on a large job, without changing your number or telling your customers.
 
-### Answering Service for Law Firms: AI Legal Intake
+### Legal Intake Answering Service for Law Firms, 24/7
 URL: https://www.funnelsthatprint.com/answering-service/law-firms
-Last updated: 2026-12-01
+Last updated: 2026-12-26
 What does an answering service for law firms do? It answers every call to the firm 24/7, asks your approved intake questions, flags urgent matters, books a consultation with your intake team and logs the call in your CRM. It never gives legal advice. Ours is AI-powered, part of a one-time $1,999 complete suite, and usually live in 5 to 10 business days.
 Q: What is a legal intake answering service?
 A: It is a service that answers calls from potential clients, asks the firm's intake questions and passes the details to the firm, usually with a booked consultation. Ours is AI-powered and follows only the questions your firm approves. It gives no legal advice.
