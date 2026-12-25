@@ -50,7 +50,7 @@
 - [After Hours Answering Service That Books Jobs Overnight](https://www.funnelsthatprint.com/after-hours-answering-service): After hours answering service that picks up nights, weekends and holidays, books jobs into your calendar and routes emergencies to the on-call person.
 - [Answering Service for Law Firms That Captures Every Intake](https://www.funnelsthatprint.com/answering-service/law-firms): Answering service for law firms that answers every call 24/7, runs your intake questions, screens urgency and books the consult with your team.
 - [Pricing for AI Receptionist, Answering and Funnel Builds](https://www.funnelsthatprint.com/pricing): AI receptionist pricing and funnel packages: one-time builds at $999, $1,499 and $1,999, usage from $0.10 a minute and no monthly fee from us.
-- [Funnel Builder Service: We Build It, You Own It](https://www.funnelsthatprint.com/funnel-builder): Funnel builder service, not software: we plan, write, design and build your sales funnel in ClickFunnels or GoHighLevel in 5 to 10 days. From $999.
+- [Funnel Building Services: We Build It, You Own It](https://www.funnelsthatprint.com/funnel-builder): Funnel building services, not software: we plan, write, design and build your sales funnel in GoHighLevel or ClickFunnels in 5 to 10 days. Get a quote.
 - [Medical Answering Service for Clinics and Practices](https://www.funnelsthatprint.com/answering-service/medical-offices): Medical answering service that picks up every call, books and reschedules appointments, routes urgent calls to staff and covers nights and weekends.
 - [An SEO expert who ties rankings to booked calls](https://www.funnelsthatprint.com/seo-expert): Hire an SEO expert who fixes what blocks rankings: technical audit, page targeting, content and links, tied to booked calls. Scoped and quoted in writing.
 - [An AEO expert who makes your page the answer](https://www.funnelsthatprint.com/aeo-expert): An AEO expert structures your pages so search and voice assistants use them as the direct answer: quick answers, FAQs, schema and clear facts.
@@ -65,7 +65,7 @@
 - [Insurance leads from a lead generation funnel agents can call with confidence](https://www.funnelsthatprint.com/funnels-for/insurance): Exclusive insurance leads for final expense and life agents: eligibility quiz, verified phones and consent-first follow-up. Real cases at $7.79 per lead.
 - [Med Spa Lead Generation with a Patient Acquisition Funnel That Books](https://www.funnelsthatprint.com/funnels-for/med-spas): Med spa lead generation funnels with intro offers, deposits and reminders. Results include $639,000 from 178 clients and $11,700 from $590 in ads.
 - [Personal injury leads from a funnel that delivers signable accident cases](https://www.funnelsthatprint.com/funnels-for/personal-injury-lawyers): Exclusive personal injury leads for motor vehicle accident cases: case qualifier, verified calls and instant intake. $388K revenue on $20,324 spend.
-- [A coaching funnel that books calls with people ready to invest](https://www.funnelsthatprint.com/funnels-for/coaches): A coaching funnel built on a VSL or webinar, an application and a booked call. Real cases include $680K on $15,483 and $115,500 on $2,214 of spend.
+- [A sales funnel for coaches that books calls with buyers ready to invest](https://www.funnelsthatprint.com/funnels-for/coaches): Sales funnel for coaches: a VSL or webinar, an application and a booked call. Real cases: $680K on $15,483 and $115,500 on $2,214. Book a strategy call.
 - [A consulting funnel that replaces referrals with predictable pipeline](https://www.funnelsthatprint.com/funnels-for/consultants): A consulting funnel built on authority content, a diagnostic application and booked strategy calls. Includes our $1.52M high-ticket consulting case.
 - [An ecommerce funnel that raises order value, not just traffic](https://www.funnelsthatprint.com/funnels-for/ecommerce): An ecommerce funnel that lifts average order value with bundles, order bumps and post-purchase upsells. Cases include $2.3M in sales at 11.6x ROAS.
 - [A dental marketing funnel that fills the new-patient schedule](https://www.funnelsthatprint.com/funnels-for/dentists): Dental marketing that books new patients: a funnel for exams, implants and aligner consults, with online booking, reminders and HIPAA-aware tracking.
@@ -176,7 +176,7 @@ A: Most builds launch in 5 to 10 business days. Larger projects with several fun
 Q: Which platforms do you build on?
 A: Most lead generation builds run on GoHighLevel because the CRM, SMS, email, calendar and automation live in one account. Product funnels with order bumps and upsells often use ClickFunnels for checkout. We also integrate HubSpot, Shopify, Calendly and custom code when the business already depends on them.
 
-### Funnel Builder Service: Done-For-You Sales Funnels
+### Funnel Building Services: Done-For-You Funnels From $999
 URL: https://www.funnelsthatprint.com/funnel-builder
 Last updated: 2026-11-30
 What is a funnel builder service? A funnel builder service is a team that builds your sales funnel for you, instead of software you learn and build in yourself. Ours covers strategy, copy, design, the build in ClickFunnels or GoHighLevel, follow-up automation and tracking. Packages cost $999 to $1,999 one-time, and most funnels are live in 5 to 10 business days.
@@ -306,9 +306,9 @@ A: In most cases the receptionist books into a GoHighLevel or Google calendar an
 Q: Is this an HVAC phone answering service or a call center?
 A: It is an HVAC phone answering service run by an AI receptionist, not a call center with agents. It answers your own business number, asks what is wrong, books a service window from your calendar and transfers emergencies to your on-call tech. Callers are told at the start that they are speaking with an AI assistant.
 
-### Real Estate Answering Service for Agents and Teams
+### Real Estate Answering Service for Realtors and Teams
 URL: https://www.funnelsthatprint.com/ai-receptionist/real-estate
-Last updated: 2026-12-16
+Last updated: 2026-12-25
 What is a real estate answering service? A real estate answering service picks up listing and sign calls when you are at a showing or a closing. Ours is an AI voice agent for real estate: it answers 24/7, qualifies buyers and sellers, books showings and logs each lead in your CRM. The build is part of our one-time $1,999 complete suite and is usually live in 5 to 10 business days.
 Q: Can an AI receptionist answer questions about my listings?
 A: Yes, from the listing details you approve: price, bedrooms, bathrooms, square footage, HOA, school district names and open house times. If a caller asks something that is not in the details, it says it will check with the agent and books a callback.

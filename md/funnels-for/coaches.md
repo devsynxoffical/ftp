@@ -1,9 +1,9 @@
-# A coaching funnel that books calls with people ready to invest
+# A sales funnel for coaches that books calls with buyers ready to invest
 
 URL: https://www.funnelsthatprint.com/funnels-for/coaches
 Last updated: 2026-11-05
 
-A **coaching funnel** sells a transformation that costs thousands, so the buyer needs time with your thinking before they get on a call. That is why the best coaching funnels teach first and ask second. Our coaching results include $680,125 from 34 sales on $15,483 of ad spend, and $115,500 from 174 appointments on $2,214.
+A **sales funnel for coaches** sells a transformation that costs thousands, so it teaches first with a VSL or webinar, filters with a short application, then books a call with buyers who fit. Our coaching funnel results include $680,125 from 34 sales on $15,483 of ad spend, and $115,500 from 174 appointments on $2,214.
 
 ## What is the best coaching funnel structure?
 

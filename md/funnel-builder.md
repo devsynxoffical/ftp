@@ -1,9 +1,9 @@
-# Funnel Builder Service: We Build It, You Own It
+# Funnel Building Services: We Build It, You Own It
 
 URL: https://www.funnelsthatprint.com/funnel-builder
 Last updated: 2026-11-30
 
-Most searches for a **funnel builder** find software. This page is about the other kind: a funnel builder service, where a team plans, writes, designs and builds the funnel for you inside the software you choose. We build in ClickFunnels and GoHighLevel, hand over every asset, and have documented 275+ client results since 2019. Builds start at $999 and are usually live in 5 to 10 business days.
+**Funnel building services** mean a team plans, writes, designs and builds your sales funnel for you inside the funnel builder you choose, usually GoHighLevel or ClickFunnels. You own every page and workflow. Our builds start at $999, are live in 5 to 10 business days, and come from a team with 275+ documented client results since 2019.
 
 ## What is a funnel builder service?
 
