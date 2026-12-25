@@ -33,7 +33,7 @@ url,type,main_keyword,word_count,unique_words,shared_pct,indexable,in_sitemap,la
 /ai-receptionist/contractors,ai-receptionist,answering service for contractors,2784,1533,39,yes,yes,17 Dec 2026 (one phrase),221,74,ok
 /ai-receptionist/hvac,ai-receptionist,hvac answering service,2951,1587,39,yes,yes,16 Dec 2026,0,,ok
 /ai-receptionist/plumbers,ai-receptionist,plumbing answering service,2538,1112,48,yes,yes,,22,78.5,shared>40%
-/ai-receptionist/real-estate,ai-receptionist,real estate answering service,2721,1500,39,yes,yes,16 Dec 2026,93,70.4,ok
+/ai-receptionist/real-estate,ai-receptionist,real estate answering service,2721,1500,39,yes,yes,25 Dec 2026,93,70.4,ok
 /ai-sales-funnels,hub-or-service,,1734,,,yes,yes,,4,63.5,ok
 /ai-voice-agent-dubai,hub-or-service,ai voice agent dubai,1795,,,yes,yes,,2,10,ok
 /ai-voice-agents,hub-or-service,ai outbound calling,2380,,,yes,yes,,19,38.7,ok
@@ -362,10 +362,10 @@ url,type,main_keyword,word_count,unique_words,shared_pct,indexable,in_sitemap,la
 /contact,hub-or-service,,331,,,yes,yes,,11,5.2,ok
 /crm-automation,hub-or-service,crm automation,2339,,,yes,yes,9 Dec 2026 (title),1,13,ok
 /facebook-ads-agency,hub-or-service,,2075,,,yes,yes,,24,50.9,ok
-/funnel-builder,hub-or-service,funnel builder,2121,,,yes,yes,,76,53.8,ok
+/funnel-builder,hub-or-service,funnel building services,2121,,,yes,yes,25 Dec 2026,76,53.8,ok
 /funnels-for,hub-or-service,funnels by industry,2322,,,yes,yes,,3,48.3,ok
 /funnels-for/car-dealerships,funnels-for,,2120,1149,40,yes,yes,,1,96,ok
-/funnels-for/coaches,funnels-for,coaching funnel,1671,717,53,yes,yes,,9,32.8,shared>40%
+/funnels-for/coaches,funnels-for,sales funnel for coaches,1671,717,53,yes,yes,25 Dec 2026,9,32.8,shared>40%
 /funnels-for/consultants,funnels-for,consulting funnel,1660,706,54,yes,yes,,0,,shared>40%
 /funnels-for/course-creators,funnels-for,sales funnel for online courses,1937,1080,40,yes,yes,,0,,ok
 /funnels-for/dentists,funnels-for,dental marketing,1927,920,47,yes,yes,,0,,shared>40%

@@ -723,14 +723,14 @@ export const INDUSTRY_PAGES: SeoPage[] = [
   {
     path: "/funnels-for/coaches",
     kind: "industry",
-    keyword: "coaching funnel",
+    keyword: "sales funnel for coaches",
     serviceType: "Coaching funnel",
-    title: "Coaching Funnel That Books Qualified Sales Calls",
-    description: "A coaching funnel built on a VSL or webinar, an application and a booked call. Real cases include $680K on $15,483 and $115,500 on $2,214 of spend.",
+    title: "Sales Funnel for Coaches: $680K From 34 Sales",
+    description: "Sales funnel for coaches: a VSL or webinar, an application and a booked call. Real cases: $680K on $15,483 and $115,500 on $2,214. Book a strategy call.",
     eyebrow: "Funnels for coaches",
-    h1: "A coaching funnel that books calls with people ready to invest",
+    h1: "A sales funnel for coaches that books calls with buyers ready to invest",
     intro:
-      "A <strong>coaching funnel</strong> sells a transformation that costs thousands, so the buyer needs time with your thinking before they get on a call. That is why the best coaching funnels teach first and ask second. Our coaching results include $680,125 from 34 sales on $15,483 of ad spend, and $115,500 from 174 appointments on $2,214.",
+      "A <strong>sales funnel for coaches</strong> sells a transformation that costs thousands, so it teaches first with a VSL or webinar, filters with a short application, then books a call with buyers who fit. Our coaching funnel results include $680,125 from 34 sales on $15,483 of ad spend, and $115,500 from 174 appointments on $2,214.",
     quick: {
       q: "What is the best coaching funnel structure?",
       a: "For offers over about $2,000, an ad leads to a VSL or webinar that teaches one core idea, then an application with qualifying questions, then a booked sales call. Reminders protect the show rate, and buyers who are not ready receive a nurture sequence and retargeting until they reapply.",

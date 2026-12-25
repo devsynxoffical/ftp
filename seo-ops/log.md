@@ -21,3 +21,6 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | 2026-12-24 (evening) | /milliondollarcasestudy | New title and description; 56-word direct answer under the H1; results table; more high-ticket results table with 3 case links; links to pricing, VSL funnels, coaching hub, high-ticket guide | high ticket funnel case study | 24.8 |
 | 2026-12-25 (morning) | /case-studies/roofing-lead-generation | New title; 53-word direct answer as opening paragraph with the hub's own CPL results | roofing lead generation case studies | 22.1 |
 | 2026-12-25 (morning) | /tools/cost-per-lead-calculator | New title; opening tightened to a 57-word direct answer with CPL and a scale or fix verdict | cost per lead calculator | 28.5 (21 to 24 Dec) |
+| 2026-12-25 (owner request) | /funnel-builder | Retargeted to buyer queries: title, H1, description, 57-word direct answer | funnel building services | 54.4 (27 Nov to 10 Dec), 48 now |
+| 2026-12-25 (owner request) | /funnels-for/coaches | Title with $680K result, description with CTA, H1, 54-word direct answer | sales funnel for coaches | 53.7 ("sales funnel for coaches"), page 42.9 |
+| 2026-12-25 (owner request) | /ai-receptionist/real-estate | Title adds realtors; opening cut from 84 to 58 words | real estate answering service | 25.8 (query), page 52.2 |

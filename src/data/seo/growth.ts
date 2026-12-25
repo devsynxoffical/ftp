@@ -134,14 +134,14 @@ export const GROWTH_PAGES: SeoPage[] = [
   {
     path: "/funnel-builder",
     kind: "service",
-    keyword: "funnel builder",
+    keyword: "funnel building services",
     serviceType: "Done-for-you funnel building service",
-    title: "Funnel Builder Service: Done-For-You Sales Funnels",
-    description: "Funnel builder service, not software: we plan, write, design and build your sales funnel in ClickFunnels or GoHighLevel in 5 to 10 days. From $999.",
-    eyebrow: "Funnel builder service",
-    h1: "Funnel Builder Service: We Build It, You Own It",
+    title: "Funnel Building Services: Done-For-You Funnels From $999",
+    description: "Funnel building services, not software: we plan, write, design and build your sales funnel in GoHighLevel or ClickFunnels in 5 to 10 days. Get a quote.",
+    eyebrow: "Funnel building services",
+    h1: "Funnel Building Services: We Build It, You Own It",
     intro:
-      "Most searches for a <strong>funnel builder</strong> find software. This page is about the other kind: a funnel builder service, where a team plans, writes, designs and builds the funnel for you inside the software you choose. We build in ClickFunnels and GoHighLevel, hand over every asset, and have documented 275+ client results since 2019. Builds start at $999 and are usually live in 5 to 10 business days.",
+      "<strong>Funnel building services</strong> mean a team plans, writes, designs and builds your sales funnel for you inside the funnel builder you choose, usually GoHighLevel or ClickFunnels. You own every page and workflow. Our builds start at $999, are live in 5 to 10 business days, and come from a team with 275+ documented client results since 2019.",
     quick: {
       q: "What is a funnel builder service?",
       a: "A funnel builder service is a team that builds your sales funnel for you, instead of software you learn and build in yourself. Ours covers strategy, copy, design, the build in ClickFunnels or GoHighLevel, follow-up automation and tracking. Packages cost $999 to $1,999 one-time, and most funnels are live in 5 to 10 business days.",
