@@ -381,12 +381,12 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
     kind: "service",
     keyword: "real estate answering service",
     serviceType: "AI receptionist for real estate agents and brokerages",
-    title: "Real Estate Answering Service for Agents and Teams",
+    title: "Real Estate Answering Service for Realtors and Teams",
     description: "Real estate answering service that answers listing and sign calls 24/7, qualifies buyers and sellers, books showings and logs every lead in your CRM.",
     eyebrow: "Real estate answering service",
     h1: "Real Estate Answering Service That Qualifies Every Lead",
     intro:
-      "Our <strong>real estate answering service</strong> is an AI receptionist for real estate that answers sign calls, listing inquiries and seller questions when you are at a showing, a closing or asleep. It answers questions about the property from your approved listing details, finds out whether the caller is buying, selling or both, checks their timeline and financing status, books a showing or a valuation call into your calendar, and logs every conversation in your CRM. Fewer warm leads go cold because nobody picked up.",
+      "Our <strong>real estate answering service</strong> is an AI receptionist that answers sign calls and listing inquiries 24/7 while you are at a showing or a closing. It answers from your approved listing details, asks whether the caller is buying or selling, checks timeline and financing, books a showing or valuation call, and logs every lead in your CRM.",
     quick: {
       q: "What is a real estate answering service?",
       a: "A real estate answering service picks up listing and sign calls when you are at a showing or a closing. Ours is an AI voice agent for real estate: it answers 24/7, qualifies buyers and sellers, books showings and logs each lead in your CRM. The build is part of our one-time $1,999 complete suite and is usually live in 5 to 10 business days.",
@@ -497,6 +497,6 @@ export const AI_RECEPTIONIST_PAGES: SeoPage[] = [
     ],
     related: ["/ai-receptionist", "/ai-appointment-setter/real-estate", "/funnels-for/real-estate", "/ai-receptionist/contractors", "/lead-reactivation", "/ai-appointment-setter", "/gohighlevel-agency", "/case-studies/real-estate-lead-generation", "/ai-answering-service/miami-fl", "/ai-answering-service/los-angeles-ca", "/ai-answering-service/sydney", "/ai-answering-service/toronto"],
     parent: RECEPTIONIST,
-    updated: "2026-12-16",
+    updated: "2026-12-25",
   },
 ];
