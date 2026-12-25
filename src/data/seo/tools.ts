@@ -154,12 +154,12 @@ export const TOOL_PAGES: SeoPage[] = [
     kind: "tool",
     tool: "cost-per-lead",
     keyword: "cost per lead calculator",
-    title: "Cost Per Lead Calculator: CPL and Break-Even CPL",
+    title: "Cost Per Lead Calculator: Free CPL and Break-Even Tool",
     description: "Free cost per lead calculator: get your CPL, break-even CPL and cost per customer, plus average cost per lead by industry from 40+ real campaigns.",
     eyebrow: "Free tool",
     h1: "Cost per lead calculator with break-even CPL",
     intro:
-      "This <strong>cost per lead calculator</strong> does two jobs. It divides ad spend by leads to give your cost per lead, then works backwards from revenue, margin and close rate to the break-even cost per lead: the most you can pay for a lead before it stops making money. The gap between the two numbers tells you whether to scale or fix.",
+      "This free <strong>cost per lead calculator</strong> divides ad spend by leads to give your CPL, then works back from revenue, margin and close rate to your break-even cost per lead: the most you can pay for a lead and still make money. If your CPL sits below break-even, scale. If it sits above, fix the funnel first.",
     quick: {
       q: "How do you calculate cost per lead?",
       a: "Cost per lead is ad spend divided by the number of leads. $5,000 spent for 250 leads is a $20 cost per lead. To know if that is good, multiply revenue per customer by gross margin and by your lead-to-customer rate. That is your break-even cost per lead, here $100.",
@@ -265,7 +265,7 @@ ${cplBenchmarkTable()}
     ],
     related: ["/tools", "/tools/funnel-conversion-calculator", "/tools/roas-calculator", "/glossary/cost-per-lead", "/blog/how-to-reduce-cost-per-lead", "/blog/roofing-lead-generation-funnel-cost-per-lead-playbook", "/facebook-ads-agency", "/funnel-builder", "/speed-to-lead", "/pricing"],
     parent: HUB,
-    updated: "2026-11-30",
+    updated: "2026-12-25",
   },
   {
     path: "/tools/roas-calculator",
