@@ -33,11 +33,11 @@ export const CASE_INDUSTRIES: CaseIndustry[] = [
     niches: ["Roofing"],
     label: "Roofing",
     hubTitle: "Roofing Lead Generation Case Studies",
-    hubMetaTitle: "Roofing Lead Generation Case Studies & Results",
+    hubMetaTitle: "Roofing Lead Generation Case Studies: CPL From $4.27",
     hubDescription:
       "Real roofing lead generation results: exclusive roofing leads, cost per lead, booked inspections and ad spend from Meta funnels with 60-second follow-up.",
     intro: [
-      "Roofing is one of the most expensive lead markets in home services. Replacement jobs are worth $10,000 to $40,000, so every roofer bids on the same homeowners and lead marketplaces sell each request to three to five companies at once.",
+      "These roofing lead generation case studies show exclusive leads from Meta funnels the roofer owns, at $4.27 to about $24 per lead. Examples: 537 leads at $4.27 on $2,292 of ad spend, 1,068 leads at $17.40, and 52 booked calls on $646. Replacement jobs are worth $10,000 to $40,000, so each lead counts.",
       "These case studies show the alternative: exclusive roofing leads from a funnel the roofer owns. Each one documents the cost per lead, lead volume, ad spend and, where available, booked inspections and closed jobs, taken from the client's ad account and CRM.",
     ],
     build: [
