@@ -592,9 +592,9 @@ A: If the office cannot call every lead within a minute, yes. An AI agent calls 
 Q: How long should we follow up with a home services lead?
 A: At least 14 days with a mix of calls and texts, then a monthly or seasonal check-in. Many homeowners are collecting quotes or waiting on budget. A lead that went cold in spring often books in the fall when the follow-up references their original request.
 
-### Cost Per Lead Calculator: CPL and Break-Even CPL
+### Cost Per Lead Calculator: Free CPL and Break-Even Tool
 URL: https://www.funnelsthatprint.com/tools/cost-per-lead-calculator
-Last updated: 2026-11-30
+Last updated: 2026-12-25
 How do you calculate cost per lead? Cost per lead is ad spend divided by the number of leads. $5,000 spent for 250 leads is a $20 cost per lead. To know if that is good, multiply revenue per customer by gross margin and by your lead-to-customer rate. That is your break-even cost per lead, here $100.
 Q: What is the average cost per lead by industry?
 A: In our published campaigns, the median cost per lead was $14.21 for MVA and personal injury, $8.95 for roofing, $13.03 for solar and home services, $7.75 for agency, SaaS and B2B. Ranges are wide inside every industry because offer, market, season and qualification change the price. Compare any average with your own break-even cost per lead before deciding a lead is expensive.

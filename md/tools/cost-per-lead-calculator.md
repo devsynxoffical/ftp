@@ -1,9 +1,9 @@
 # Cost per lead calculator with break-even CPL
 
 URL: https://www.funnelsthatprint.com/tools/cost-per-lead-calculator
-Last updated: 2026-11-30
+Last updated: 2026-12-25
 
-This **cost per lead calculator** does two jobs. It divides ad spend by leads to give your cost per lead, then works backwards from revenue, margin and close rate to the break-even cost per lead: the most you can pay for a lead before it stops making money. The gap between the two numbers tells you whether to scale or fix.
+This free **cost per lead calculator** divides ad spend by leads to give your CPL, then works back from revenue, margin and close rate to your break-even cost per lead: the most you can pay for a lead and still make money. If your CPL sits below break-even, scale. If it sits above, fix the funnel first.
 
 ## How do you calculate cost per lead?
 
