@@ -429,14 +429,14 @@ ${worldCitiesList}
   {
     path: "/answering-service/law-firms",
     kind: "service",
-    keyword: "answering service for law firms",
+    keyword: "legal intake answering service",
     serviceType: "Answering service for law firms",
-    title: "Answering Service for Law Firms: AI Legal Intake",
-    description: "Answering service for law firms that answers every call 24/7, runs your intake questions, screens urgency and books the consult with your team.",
-    eyebrow: "Answering service for law firms",
-    h1: "Answering Service for Law Firms That Captures Every Intake",
+    title: "Legal Intake Answering Service for Law Firms, 24/7",
+    description: "Legal intake answering service for law firms: answers every call 24/7, asks your approved intake questions, flags urgent matters and books the consult.",
+    eyebrow: "Legal intake answering service",
+    h1: "Legal Intake Answering Service That Books Every Consult",
     intro:
-      "An <strong>answering service for law firms</strong> makes sure a potential client who calls at 7 pm reaches someone. Ours is an AI receptionist for law firms: it answers every call, asks the intake questions your firm approves, screens for urgency, books a consultation with your intake team and logs the details in your CRM. It does not give legal advice. The build is part of our one-time $1,999 complete suite and is usually live in 5 to 10 business days.",
+      "A <strong>legal intake answering service</strong> answers every call to your law firm 24/7, asks the intake questions your attorneys approve, flags urgent matters for the on-call person and books the consultation. Ours is an AI receptionist that logs each call in your CRM, never gives legal advice and is usually live in 5 to 10 business days.",
     quick: {
       q: "What does an answering service for law firms do?",
       a: "It answers every call to the firm 24/7, asks your approved intake questions, flags urgent matters, books a consultation with your intake team and logs the call in your CRM. It never gives legal advice. Ours is AI-powered, part of a one-time $1,999 complete suite, and usually live in 5 to 10 business days.",
@@ -466,6 +466,20 @@ ${worldCitiesList}
 <li>The best phone number, email and time for a consultation.</li>
 </ol>
 <p>Your firm writes and approves the list for each practice area, and the service asks nothing beyond it. It collects facts; it does not assess the case or tell the caller whether they have a claim.</p>`,
+      },
+      {
+        h2: "Legal intake services, step by step",
+        html: `<div class="table-wrap"><table>
+<thead><tr><th>Step</th><th>What happens</th><th>Who handles it</th></tr></thead>
+<tbody>
+<tr><td>1. Call answered</td><td>The firm's name is used and the caller hears that this is an AI assistant</td><td>AI receptionist</td></tr>
+<tr><td>2. Intake questions</td><td>Matter type, what happened and when, location, prior attorney, contact details</td><td>AI receptionist, using your approved script</td></tr>
+<tr><td>3. Urgency check</td><td>Calls that match your urgency rules are transferred, with a backup number and text alert</td><td>Your on-call person</td></tr>
+<tr><td>4. Conflict names</td><td>Names of other parties are collected for your check</td><td>Your staff run the check</td></tr>
+<tr><td>5. Consultation booked</td><td>Real openings on your intake calendar, with a confirmation sent</td><td>AI receptionist</td></tr>
+<tr><td>6. Handoff</td><td>Answers, recording and outcome saved to the contact in your CRM</td><td>Your intake team</td></tr>
+</tbody></table></div>
+<p>Existing clients and anything outside the script go straight to your team with a summary. For firms that also want more new matters, see our <a href="/funnels-for/personal-injury-lawyers">personal injury lead funnel</a> and the <a href="/speed-to-lead">speed-to-lead</a> follow-up it uses.</p>`,
       },
       {
         h2: "Conflict and urgency screening",
@@ -532,6 +546,6 @@ ${worldCitiesList}
     ],
     related: ["/ai-answering-service", "/after-hours-answering-service", "/ai-receptionist", "/ai-appointment-setter", "/speed-to-lead", "/ai-answering-service/chicago-il", "/ai-answering-service/atlanta-ga", "/ai-answering-service/london", "/ai-answering-service/california"],
     parent: PILLAR,
-    updated: "2026-12-01",
+    updated: "2026-12-26",
   },
 ];
