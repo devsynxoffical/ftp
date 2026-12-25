@@ -24,3 +24,4 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | 2026-12-25 (owner request) | /funnel-builder | Retargeted to buyer queries: title, H1, description, 57-word direct answer | funnel building services | 54.4 (27 Nov to 10 Dec), 48 now |
 | 2026-12-25 (owner request) | /funnels-for/coaches | Title with $680K result, description with CTA, H1, 54-word direct answer | sales funnel for coaches | 53.7 ("sales funnel for coaches"), page 42.9 |
 | 2026-12-25 (owner request) | /ai-receptionist/real-estate | Title adds realtors; opening cut from 84 to 58 words | real estate answering service | 25.8 (query), page 52.2 |
+| 2026-12-25 (evening) | sitewide | Checks only: 0 broken internal links, 0 UTM links, 0 noindex URLs in sitemaps, llms.txt current | n/a | n/a |
