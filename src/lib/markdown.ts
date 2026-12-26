@@ -87,7 +87,7 @@ function homeMarkdown(): string {
     cols(RESOURCE_COLUMNS),
     faqMd(faqs).trim(),
     "## Contact",
-    `- Book a call: ${SITE}/book-a-call\n- Pricing: ${SITE}/pricing\n- Email: info@funnelsthatprint.com\n- Phone and WhatsApp: +91 96256 95456\n- About: ${SITE}/about\n- Full page list for AI tools: ${SITE}/llms.txt`,
+    `- Book a call: ${SITE}/book-a-call\n- Pricing: ${SITE}/pricing\n- Email: info@funnelsthatprint.com\n- Phone: +91 96256 95456\n- WhatsApp: +1 929 706 3144\n- About: ${SITE}/about\n- Full page list for AI tools: ${SITE}/llms.txt`,
   ].join("\n\n");
 }
 

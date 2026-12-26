@@ -29,3 +29,4 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | 2026-12-26 (morning) | /milliondollarcasestudy | Clean: removed table link to noindexed /case-studies/webinar-65k-revenue-on-2184-ad-spend (link fix) | n/a | n/a |
 | 2026-12-26 (morning) | /webinar-funnels | Title with $115K result, description with CTA, 54-word direct answer with two webinar results | webinar funnel | 32.8 |
 | 2026-12-26 (morning) | /gohighlevel-agency | Title adds funnels; opening cut from 64 to 58 words | gohighlevel support | 34.4 |
+| 2026-12-26 (owner request) | sitewide | WhatsApp number changed to +1 929 706 3144 on all buttons, contact page, llms.txt and agent data; call number unchanged | n/a | n/a |

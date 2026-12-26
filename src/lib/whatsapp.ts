@@ -1,8 +1,11 @@
 /** WhatsApp chat links with a first message tailored to the current page. */
 /** WhatsApp Business number (international format, digits only). */
-export const WHATSAPP_NUMBER = "919625695456";
-/** Click-to-call number (same line as WhatsApp). */
-export const PHONE_HREF = `tel:+${WHATSAPP_NUMBER}`;
+export const WHATSAPP_NUMBER = "19297063144";
+/** WhatsApp number as shown to visitors. */
+export const WHATSAPP_DISPLAY = "+1 929 706 3144";
+/** Click-to-call number (separate line from WhatsApp). */
+export const PHONE_NUMBER = "919625695456";
+export const PHONE_HREF = `tel:+${PHONE_NUMBER}`;
 export const PHONE_DISPLAY = "+91 96256 95456";
 const SITE = "https://www.funnelsthatprint.com";
 
