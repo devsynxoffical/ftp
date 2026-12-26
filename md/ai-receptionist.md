@@ -41,7 +41,7 @@ An AI receptionist answers your phone 24/7 in a natural voice, answers common qu
 
 Voicemail loses most callers. An answering service takes messages but rarely books. An AI receptionist answers instantly, books directly into your calendar and costs a fraction of a staffed service; the price comparison with a live service is on our [AI answering service](https://www.funnelsthatprint.com/ai-answering-service) page.
 
-The real cost of a missed call is rarely visible. Callers who reach voicemail often hang up and dial the next company on the list, and nobody on your team ever knows they called. The AI receptionist turns those silent losses into logged contacts with a reason, a number and usually a booked time, which also tells you how many calls you were missing before. A human receptionist is still better for complex, emotional or high-trust calls. That is why transfer rules are part of every build, and why many clients use the AI only after hours and as overflow.
+The real cost of a missed call is rarely visible. Callers who reach voicemail often hang up and dial the next company on the list, and nobody on your team ever knows they called. The AI receptionist turns those silent losses into logged contacts with a reason, a number and usually a booked time, which also tells you how many calls you were missing before. A human receptionist is still better for complex, emotional or high-trust calls. That is why transfer rules are part of every build, and why many clients use the AI only after hours and as overflow. To compare providers, read [how to choose an answering service](https://www.funnelsthatprint.com/blog/how-to-choose-an-answering-service).
 
 ## Industry setups
 
@@ -70,7 +70,7 @@ An AI receptionist has two costs: the build and the call minutes.
 | Call minutes | Usually $0.10 to $0.25 per minute of talk time | The voice platform, directly |
 | Monthly fee from us | None | Not applicable |
 
-For comparison, a fully human answering service is billed by the minute on a monthly plan; the numbers are on our [AI answering service](https://www.funnelsthatprint.com/ai-answering-service) page.
+For comparison, a fully human answering service is billed by the minute on a monthly plan; the numbers are on our [AI answering service](https://www.funnelsthatprint.com/ai-answering-service) page. The full breakdown is in [how much an AI receptionist costs](https://www.funnelsthatprint.com/blog/ai-receptionist-cost).
 
 ## Is an AI receptionist worth it?
 

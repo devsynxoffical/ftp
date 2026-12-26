@@ -30,7 +30,7 @@ Live answering services are a real option, and for some businesses they are the 
 | Busy periods | Depends on staffing | Every call answered at once, even when many come in together |
 | Best for | Sensitive or complex calls that need human judgment | High call volume, after-hours calls and calls that should end in a booking |
 
-Many of our clients use both: the AI answers and books routine calls, and anything sensitive transfers to a person. You choose the rules.
+Many of our clients use both: the AI answers and books routine calls, and anything sensitive transfers to a person. You choose the rules. Before you pick any provider, read [how to choose an answering service](https://www.funnelsthatprint.com/blog/how-to-choose-an-answering-service), and see [how much an AI receptionist costs](https://www.funnelsthatprint.com/blog/ai-receptionist-cost).
 
 ## What the AI answering service does on every call
 

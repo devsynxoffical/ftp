@@ -63,7 +63,7 @@ Most builds are live in 5 to 10 business days. Texts, calls and software are pai
 
 ## When speed to lead automation is not the fix
 
-Fast follow-up multiplies good leads; it does not repair bad ones. It is not the fix if most of your leads have wrong phone numbers, if you get only a few leads a month and already call each one at once, or if your offer does not convert even when you reach people quickly. In those cases start with the lead source and the offer, then add the automation.
+Fast follow-up multiplies good leads; it does not repair bad ones. It is not the fix if most of your leads have wrong phone numbers, if you get only a few leads a month and already call each one at once, or if your offer does not convert even when you reach people quickly. In those cases start with the lead source and the offer, then add the automation. If you already hold a list of older leads who never booked, [lead reactivation](https://www.funnelsthatprint.com/lead-reactivation) is often the faster first step.
 
 ## Published results
 

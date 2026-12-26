@@ -82,7 +82,7 @@ Prices are as published on this site in November 2026. The full comparison is in
 
 ## Need a CRM automation agency for another CRM?
 
-We started as a **CRM automation agency**, and the same work applies outside GoHighLevel: pipeline stages, routing, reminders and nurture can be built in HubSpot and other CRMs that support workflows. If you are happy with your current CRM, we automate it rather than move you. If your tools are spread across a page builder, a calendar app and a separate texting tool, moving to one GoHighLevel account usually removes the gaps where leads get lost. Our [GoHighLevel agency](https://www.funnelsthatprint.com/gohighlevel-agency) page covers the wider builds.
+We started as a **CRM automation agency**, and the same work applies outside GoHighLevel: pipeline stages, routing, reminders and nurture can be built in HubSpot and other CRMs that support workflows. If you are happy with your current CRM, we automate it rather than move you. If your tools are spread across a page builder, a calendar app and a separate texting tool, moving to one GoHighLevel account usually removes the gaps where leads get lost. Our [GoHighLevel agency](https://www.funnelsthatprint.com/gohighlevel-agency) page covers the wider builds. Agencies that resell HighLevel under their own brand can see our [GoHighLevel white label setup](https://www.funnelsthatprint.com/gohighlevel-white-label).
 
 ## Published results
 
