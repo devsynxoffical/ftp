@@ -1,9 +1,9 @@
 # Webinar funnel builds that fill the room and sell after the event
 
 URL: https://www.funnelsthatprint.com/webinar-funnels
-Last updated: 2026-11-30
+Last updated: 2026-12-26
 
-A **webinar funnel** invites prospects to a live or automated presentation, gets them to attend, and turns attendees into buyers or booked calls. We build the registration page, the reminder sequence that lifts show-up, the replay and follow-up, and the tracking, for live webinars, automated webinars, challenges and online summits.
+A **webinar funnel** invites prospects to a live or automated presentation, gets them to attend, then turns attendees into buyers or booked calls. We build the registration page, reminders that lift show-up, the replay, follow-up and tracking. One client's webinar funnel brought in $115K on $15K of ad spend; another made $65K on $2,184.
 
 ## What is a webinar funnel?
 

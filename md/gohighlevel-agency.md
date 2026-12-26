@@ -1,9 +1,9 @@
 # GoHighLevel support for setup, fixes and automation
 
 URL: https://www.funnelsthatprint.com/gohighlevel-agency
-Last updated: 2026-12-01
+Last updated: 2026-12-26
 
-Need **GoHighLevel support** that goes beyond the help desk? We set up, fix and automate HighLevel accounts for businesses and agencies: funnels and forms, pipelines, calendars, SMS and email workflows, AI calling and reporting. We are an independent GoHighLevel agency, not GoHighLevel itself, so for billing or a platform outage contact GoHighLevel directly. A typical build is live in 5 to 10 business days.
+Need **GoHighLevel support** beyond the help desk? We set up, fix and automate HighLevel accounts for businesses and agencies: funnels, pipelines, calendars, SMS and email workflows, AI calling and reporting, at a fixed one-time price. We are an independent GoHighLevel agency, so billing and outages go to GoHighLevel. Most builds are live in 5 to 10 business days.
 
 ## What GoHighLevel support do you offer?
 

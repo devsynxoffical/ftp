@@ -26,7 +26,7 @@
 - [Speed to lead automation: every lead contacted in under a minute](https://www.funnelsthatprint.com/speed-to-lead): Speed to lead automation that texts, calls and emails new leads within 60 seconds, with missed-call text-back and a 5-day nurture for unreached leads.
 - [VSL funnel builds that book calls for high-ticket offers](https://www.funnelsthatprint.com/vsl-funnels): VSL funnel builds that book calls: the script, VSL page, application, calendar, reminders and tracking, built for you in 5 to 10 business days. From $999.
 - [A quiz funnel agency for interactive, qualifying funnels](https://www.funnelsthatprint.com/quiz-funnels): A quiz funnel agency building interactive quizzes, estimators and diagnostics that capture more leads, qualify them and route each to the right next step.
-- [Webinar funnel builds that fill the room and sell after the event](https://www.funnelsthatprint.com/webinar-funnels): Webinar funnel builds: registration page, paid or free entry, reminders that lift attendance, replay and sales follow-up. Built in 5 to 10 business days.
+- [Webinar funnel builds that fill the room and sell after the event](https://www.funnelsthatprint.com/webinar-funnels): Webinar funnel builds: registration page, reminders that lift attendance, replay and sales follow-up, live in 5 to 10 business days. Book a strategy call.
 - [Meta Conversions API setup for lead generation and eCommerce](https://www.funnelsthatprint.com/meta-conversions-api-setup): Meta Conversions API setup done for you: server-side events, deduplication, CRM stage events and Event Match Quality above 8, so ads find real buyers.
 - [A lead generation agency Dubai real estate and B2B teams can measure](https://www.funnelsthatprint.com/lead-generation-agency-dubai): A lead generation agency Dubai businesses use for real estate and B2B leads: funnels, 60-second follow-up, AI qualification and tracking, from $999.
 - [AI voice agent Dubai: calls every lead in under a minute](https://www.funnelsthatprint.com/ai-voice-agent-dubai): AI voice agent Dubai setup for brokers, clinics, car rental, education and B2B: English and Arabic voices, WhatsApp follow-up, from $0.10 per minute.
@@ -254,9 +254,9 @@ A: Any CRM that can send texts and trigger calls in real time from a form. We bu
 Q: What if the lead does not answer?
 A: The workflow retries the call at 10 minutes and 2 hours, keeps the SMS thread open, then moves the lead into a 5-day sequence of texts and emails with a booking link. Any reply stops the sequence and alerts a rep immediately.
 
-### GoHighLevel Support: Setup, Fixes and Automation Help
+### GoHighLevel Support: Setup, Funnels and Automation Help
 URL: https://www.funnelsthatprint.com/gohighlevel-agency
-Last updated: 2026-12-01
+Last updated: 2026-12-26
 What GoHighLevel support do you offer? We set up new HighLevel accounts, fix broken workflows, build automations, snapshots and white label setups, and support your team after launch. We are an independent agency, not GoHighLevel, so billing and outages go to GoHighLevel's own support. Builds cost $999 to $1,999 one-time and include 14 days of QA or 30 days of support.
 Q: Do I need my own GoHighLevel account?
 A: Yes. We build inside your account so you own every funnel, workflow and contact. If you do not have one yet, we help you choose the right plan: a single-business plan for one company, or the agency plan if you want sub-accounts and snapshots for your own clients.
@@ -449,9 +449,9 @@ A: Yes, when the VSL is placed after some qualification rather than as a locked 
 Q: What should a VSL funnel include besides the video?
 A: A strong headline above the video, proof below it, an application with qualifying questions, a booking calendar, confirmation and reminders, a pre-call video, and tracking of booked, attended and closed calls. The follow-up after booking often decides more revenue than the video itself.
 
-### Webinar Funnel: Done-For-You Registration to Sales
+### Webinar Funnel Builds: $115K Revenue on $15K Ad Spend
 URL: https://www.funnelsthatprint.com/webinar-funnels
-Last updated: 2026-11-30
+Last updated: 2026-12-26
 What is a webinar funnel? A webinar funnel is a sequence that turns ad traffic into webinar registrants, attendees and buyers: a registration page, confirmation and reminder messages, the webinar itself with an offer, then replay and follow-up emails, texts and calls. Its key numbers are cost per registration, show-up rate and sales per attendee.
 Q: Live or automated webinar?
 A: Start live: you learn which parts of the presentation land, handle real questions and close more. Once the presentation converts consistently, an automated or hybrid version scales it without you presenting every time. Many clients run live monthly and automated in between.
