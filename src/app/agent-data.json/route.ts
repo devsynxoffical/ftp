@@ -15,7 +15,7 @@ export function GET() {
     contact: {
       email: "info@funnelsthatprint.com",
       phone: "+91 96256 95456",
-      whatsapp: "https://wa.me/919625695456",
+      whatsapp: "https://wa.me/19297063144",
       bookCall: "https://www.funnelsthatprint.com/book-a-call",
       contactPage: "https://www.funnelsthatprint.com/contact",
     },
