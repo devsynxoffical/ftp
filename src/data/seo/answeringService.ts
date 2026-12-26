@@ -74,7 +74,7 @@ export const ANSWERING_SERVICE_PAGES: SeoPage[] = [
 <tr><td>Best for</td><td>Sensitive or complex calls that need human judgment</td><td>High call volume, after-hours calls and calls that should end in a booking</td></tr>
 </tbody>
 </table></div>
-<p>Many of our clients use both: the AI answers and books routine calls, and anything sensitive transfers to a person. You choose the rules.</p>`,
+<p>Many of our clients use both: the AI answers and books routine calls, and anything sensitive transfers to a person. You choose the rules. Before you pick any provider, read <a href="/blog/how-to-choose-an-answering-service">how to choose an answering service</a>, and see <a href="/blog/ai-receptionist-cost">how much an AI receptionist costs</a>.</p>`,
       },
       {
         h2: "What the AI answering service does on every call",

@@ -376,7 +376,7 @@ export const SERVICE_PAGES: SeoPage[] = [
       },
       {
         h2: "Need a CRM automation agency for another CRM?",
-        html: `<p>We started as a <strong>CRM automation agency</strong>, and the same work applies outside GoHighLevel: pipeline stages, routing, reminders and nurture can be built in HubSpot and other CRMs that support workflows. If you are happy with your current CRM, we automate it rather than move you. If your tools are spread across a page builder, a calendar app and a separate texting tool, moving to one GoHighLevel account usually removes the gaps where leads get lost. Our <a href="/gohighlevel-agency">GoHighLevel agency</a> page covers the wider builds.</p>`,
+        html: `<p>We started as a <strong>CRM automation agency</strong>, and the same work applies outside GoHighLevel: pipeline stages, routing, reminders and nurture can be built in HubSpot and other CRMs that support workflows. If you are happy with your current CRM, we automate it rather than move you. If your tools are spread across a page builder, a calendar app and a separate texting tool, moving to one GoHighLevel account usually removes the gaps where leads get lost. Our <a href="/gohighlevel-agency">GoHighLevel agency</a> page covers the wider builds. Agencies that resell HighLevel under their own brand can see our <a href="/gohighlevel-white-label">GoHighLevel white label setup</a>.</p>`,
       },
     ],
     proof: {
@@ -569,7 +569,7 @@ export const SERVICE_PAGES: SeoPage[] = [
       },
       {
         h2: "Best fit",
-        html: `<p>Businesses with steady inbound leads and a sales call: <a href="/funnels-for/coaches">coaching</a>, <a href="/ai-appointment-setter/insurance">insurance</a>, <a href="/ai-appointment-setter/real-estate">real estate</a>, <a href="/funnels-for/med-spas">med spas</a>, <a href="/funnels-for/home-services">home services</a>, legal and agencies. See how it fits the full system on our <a href="/">AI automation agency</a> page. The voice technology itself is covered on our <a href="/ai-voice-agents">AI voice agents</a> page, and the human alternative in <a href="/compare/ai-voice-agent-vs-human-setter">AI voice agent vs human setter</a>.</p>`,
+        html: `<p>Businesses with steady inbound leads and a sales call: <a href="/funnels-for/coaches">coaching</a>, <a href="/ai-appointment-setter/insurance">insurance</a>, <a href="/ai-appointment-setter/real-estate">real estate</a>, <a href="/funnels-for/med-spas">med spas</a>, <a href="/funnels-for/home-services">home services</a>, legal and agencies. See how it fits the full system on our <a href="/">AI automation agency</a> page. The voice technology itself is covered on our <a href="/ai-voice-agents">AI voice agents</a> page, and the human alternative in <a href="/compare/ai-voice-agent-vs-human-setter">AI voice agent vs human setter</a>. Older leads already sitting in your CRM can be worked first with <a href="/lead-reactivation">database lead reactivation</a>.</p>`,
       },
       {
         h2: "How an AI appointment setter works, step by step",
@@ -719,7 +719,7 @@ export const SERVICE_PAGES: SeoPage[] = [
       },
       {
         h2: "When speed to lead automation is not the fix",
-        html: `<p>Fast follow-up multiplies good leads; it does not repair bad ones. It is not the fix if most of your leads have wrong phone numbers, if you get only a few leads a month and already call each one at once, or if your offer does not convert even when you reach people quickly. In those cases start with the lead source and the offer, then add the automation.</p>`,
+        html: `<p>Fast follow-up multiplies good leads; it does not repair bad ones. It is not the fix if most of your leads have wrong phone numbers, if you get only a few leads a month and already call each one at once, or if your offer does not convert even when you reach people quickly. In those cases start with the lead source and the offer, then add the automation. If you already hold a list of older leads who never booked, <a href="/lead-reactivation">lead reactivation</a> is often the faster first step.</p>`,
       },
     ],
     proof: {
