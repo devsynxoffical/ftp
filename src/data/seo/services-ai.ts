@@ -305,7 +305,7 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
 <tr><td>Handles many calls at once</td><td>n/a</td><td>Depends on staffing</td><td>Yes</td></tr>
 </tbody></table></div>
 <p>Voicemail loses most callers. An answering service takes messages but rarely books. An AI receptionist answers instantly, books directly into your calendar and costs a fraction of a staffed service; the price comparison with a live service is on our <a href="/ai-answering-service">AI answering service</a> page.</p>
-<p>The real cost of a missed call is rarely visible. Callers who reach voicemail often hang up and dial the next company on the list, and nobody on your team ever knows they called. The AI receptionist turns those silent losses into logged contacts with a reason, a number and usually a booked time, which also tells you how many calls you were missing before. A human receptionist is still better for complex, emotional or high-trust calls. That is why transfer rules are part of every build, and why many clients use the AI only after hours and as overflow.</p>`,
+<p>The real cost of a missed call is rarely visible. Callers who reach voicemail often hang up and dial the next company on the list, and nobody on your team ever knows they called. The AI receptionist turns those silent losses into logged contacts with a reason, a number and usually a booked time, which also tells you how many calls you were missing before. A human receptionist is still better for complex, emotional or high-trust calls. That is why transfer rules are part of every build, and why many clients use the AI only after hours and as overflow. To compare providers, read <a href="/blog/how-to-choose-an-answering-service">how to choose an answering service</a>.</p>`,
       },
       {
         h2: "Industry setups",
@@ -335,7 +335,7 @@ export const AI_SERVICE_PAGES: SeoPage[] = [
 <tr><td>Call minutes</td><td>Usually $0.10 to $0.25 per minute of talk time</td><td>The voice platform, directly</td></tr>
 <tr><td>Monthly fee from us</td><td>None</td><td>Not applicable</td></tr>
 </tbody></table></div>
-<p>For comparison, a fully human answering service is billed by the minute on a monthly plan; the numbers are on our <a href="/ai-answering-service">AI answering service</a> page.</p>`,
+<p>For comparison, a fully human answering service is billed by the minute on a monthly plan; the numbers are on our <a href="/ai-answering-service">AI answering service</a> page. The full breakdown is in <a href="/blog/ai-receptionist-cost">how much an AI receptionist costs</a>.</p>`,
       },
       {
         h2: "Is an AI receptionist worth it?",
