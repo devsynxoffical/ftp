@@ -134,12 +134,12 @@ export const SERVICE_PAGES: SeoPage[] = [
     kind: "service",
     keyword: "gohighlevel support",
     serviceType: "GoHighLevel support, setup and automation",
-    title: "GoHighLevel Support: Setup, Fixes and Automation Help",
+    title: "GoHighLevel Support: Setup, Funnels and Automation Help",
     description: "GoHighLevel support from a done-for-you team: account setup, broken workflow fixes, automation, snapshots and white label, at a fixed one-time price.",
     eyebrow: "GoHighLevel support",
     h1: "GoHighLevel support for setup, fixes and automation",
     intro:
-      "Need <strong>GoHighLevel support</strong> that goes beyond the help desk? We set up, fix and automate HighLevel accounts for businesses and agencies: funnels and forms, pipelines, calendars, SMS and email workflows, AI calling and reporting. We are an independent GoHighLevel agency, not GoHighLevel itself, so for billing or a platform outage contact GoHighLevel directly. A typical build is live in 5 to 10 business days.",
+      "Need <strong>GoHighLevel support</strong> beyond the help desk? We set up, fix and automate HighLevel accounts for businesses and agencies: funnels, pipelines, calendars, SMS and email workflows, AI calling and reporting, at a fixed one-time price. We are an independent GoHighLevel agency, so billing and outages go to GoHighLevel. Most builds are live in 5 to 10 business days.",
     quick: {
       q: "What GoHighLevel support do you offer?",
       a: "We set up new HighLevel accounts, fix broken workflows, build automations, snapshots and white label setups, and support your team after launch. We are an independent agency, not GoHighLevel, so billing and outages go to GoHighLevel's own support. Builds cost $999 to $1,999 one-time and include 14 days of QA or 30 days of support.",
@@ -278,7 +278,7 @@ export const SERVICE_PAGES: SeoPage[] = [
     ],
     related: ["/crm-automation", "/funnels-for/hvac", "/funnels-for/real-estate", "/funnels-for/med-spas", "/compare/gohighlevel-vs-hubspot", "/glossary/gohighlevel-snapshot", "/tools/cost-per-lead-calculator", "/funnels-for/marketing-agencies", "/ai-chat-agent", "/gohighlevel-white-label", "/glossary/gohighlevel", "/pricing", "/blog/gohighlevel-pricing", "/funnel-builder", "/seo-expert", "/compare/gohighlevel-alternatives", "/compare/gohighlevel-vs-systeme-io"],
     parent: HUB,
-    updated: "2026-12-01",
+    updated: "2026-12-26",
   },
   {
     path: "/crm-automation",
@@ -926,12 +926,12 @@ export const SERVICE_PAGES: SeoPage[] = [
     kind: "service",
     keyword: "webinar funnel",
     serviceType: "Webinar funnel build",
-    title: "Webinar Funnel: Done-For-You Registration to Sales",
-    description: "Webinar funnel builds: registration page, paid or free entry, reminders that lift attendance, replay and sales follow-up. Built in 5 to 10 business days.",
+    title: "Webinar Funnel Builds: $115K Revenue on $15K Ad Spend",
+    description: "Webinar funnel builds: registration page, reminders that lift attendance, replay and sales follow-up, live in 5 to 10 business days. Book a strategy call.",
     eyebrow: "Webinar funnels",
     h1: "Webinar funnel builds that fill the room and sell after the event",
     intro:
-      "A <strong>webinar funnel</strong> invites prospects to a live or automated presentation, gets them to attend, and turns attendees into buyers or booked calls. We build the registration page, the reminder sequence that lifts show-up, the replay and follow-up, and the tracking, for live webinars, automated webinars, challenges and online summits.",
+      "A <strong>webinar funnel</strong> invites prospects to a live or automated presentation, gets them to attend, then turns attendees into buyers or booked calls. We build the registration page, reminders that lift show-up, the replay, follow-up and tracking. One client's webinar funnel brought in $115K on $15K of ad spend; another made $65K on $2,184.",
     quick: {
       q: "What is a webinar funnel?",
       a: "A webinar funnel is a sequence that turns ad traffic into webinar registrants, attendees and buyers: a registration page, confirmation and reminder messages, the webinar itself with an offer, then replay and follow-up emails, texts and calls. Its key numbers are cost per registration, show-up rate and sales per attendee.",
@@ -1020,7 +1020,7 @@ export const SERVICE_PAGES: SeoPage[] = [
     ],
     related: ["/vsl-funnels", "/quiz-funnels", "/funnels-for/coaches", "/funnels-for/consultants", "/funnels-for/saas", "/compare/clickfunnels-vs-kajabi", "/tools/roas-calculator", "/compare/vsl-funnel-vs-webinar-funnel", "/funnels-for/course-creators", "/pricing", "/funnel-builder", "/blog/vsl-funnel-examples", "/blog/sales-funnel-examples"],
     parent: HUB,
-    updated: "2026-11-30",
+    updated: "2026-12-26",
   },
   {
     path: "/meta-conversions-api-setup",
