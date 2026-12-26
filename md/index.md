@@ -133,6 +133,7 @@ Published examples include 387 MVA appointments at $19.62 each and 174 coaching 
 - Book a call: https://www.funnelsthatprint.com/book-a-call
 - Pricing: https://www.funnelsthatprint.com/pricing
 - Email: info@funnelsthatprint.com
-- Phone and WhatsApp: +91 96256 95456
+- Phone: +91 96256 95456
+- WhatsApp: +1 929 706 3144
 - About: https://www.funnelsthatprint.com/about
 - Full page list for AI tools: https://www.funnelsthatprint.com/llms.txt
