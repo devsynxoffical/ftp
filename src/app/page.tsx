@@ -49,6 +49,16 @@ export default function Home() {
       <AdvantageFlow />
       <JournalPreview
         slugs={["ai-sales-funnels-voice-lead-qualification-2026", "ai-appointment-setter-voice-agent-cost-setup-results", "gohighlevel-vs-clickfunnels-lead-generation-2026"]}
+        more={[
+          { href: "/blog/sales-funnel-examples", label: "sales funnel examples with real numbers" },
+          { href: "/blog/sales-funnel-stages", label: "sales funnel stages" },
+          { href: "/compare/gohighlevel-alternatives", label: "GoHighLevel alternatives" },
+          { href: "/compare/clickfunnels-alternatives", label: "ClickFunnels alternatives" },
+          { href: "/blog/ai-receptionist-cost", label: "AI receptionist cost" },
+          { href: "/blog/how-to-choose-an-answering-service", label: "how to choose an answering service" },
+          { href: "/lead-reactivation", label: "database lead reactivation" },
+          { href: "/services", label: "all services" },
+        ]}
       />
       <BookingCta />
       <FAQSection />

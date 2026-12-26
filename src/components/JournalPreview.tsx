@@ -10,6 +10,8 @@ interface JournalPreviewProps {
   title?: React.ReactNode;
   lead?: string;
   id?: string;
+  /** Optional row of plain text links to related guides, shown under the cards. */
+  more?: { href: string; label: string }[];
 }
 
 /**
@@ -28,6 +30,7 @@ export default function JournalPreview({
   ),
   lead = "The frameworks we use on every build: AI qualification, speed-to-lead automation, server-side tracking and funnel architecture.",
   id = "journal",
+  more,
 }: JournalPreviewProps) {
   const picked: BlogPost[] = (slugs ?? [])
     .map((s) => BLOG_POSTS.find((p) => p.slug === s))
@@ -81,6 +84,18 @@ export default function JournalPreview({
           </article>
         ))}
       </div>
+
+      {more && more.length > 0 && (
+        <p className="journal-more">
+          More guides:{" "}
+          {more.map((m, i) => (
+            <span key={m.href}>
+              <Link href={m.href}>{m.label}</Link>
+              {i < more.length - 1 ? ", " : "."}
+            </span>
+          ))}
+        </p>
+      )}
 
       <div className="journal-all">
         <Link className="btn g" href="/blog">
