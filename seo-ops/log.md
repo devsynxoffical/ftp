@@ -26,3 +26,6 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | 2026-12-25 (owner request) | /ai-receptionist/real-estate | Title adds realtors; opening cut from 84 to 58 words | real estate answering service | 25.8 (query), page 52.2 |
 | 2026-12-25 (evening) | sitewide | Checks only: 0 broken internal links, 0 UTM links, 0 noindex URLs in sitemaps, llms.txt current | n/a | n/a |
 | 2026-12-26 (owner request) | /answering-service/law-firms | Retargeted to lost legal intake searches: title, H1, description, 57-word direct answer, legal intake step-by-step table with 2 new internal links | legal intake answering service | 72.5 ("legal intake answering service", 27 Nov to 10 Dec) |
+| 2026-12-26 (morning) | /milliondollarcasestudy | Clean: removed table link to noindexed /case-studies/webinar-65k-revenue-on-2184-ad-spend (link fix) | n/a | n/a |
+| 2026-12-26 (morning) | /webinar-funnels | Title with $115K result, description with CTA, 54-word direct answer with two webinar results | webinar funnel | 32.8 |
+| 2026-12-26 (morning) | /gohighlevel-agency | Title adds funnels; opening cut from 64 to 58 words | gohighlevel support | 34.4 |

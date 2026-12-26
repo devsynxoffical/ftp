@@ -232,7 +232,6 @@ export default function Case1MPage() {
               <tbody>
                 <tr><td><Link href="/case-studies/webinar-115k-revenue-on-15k-ad-spend">Webinar funnel</Link></td><td>$115K revenue on $15K ad spend</td></tr>
                 <tr><td><Link href="/case-studies/coaching-116k-revenue-on-2214-ad-spend">Coaching funnel</Link></td><td>$116K revenue on $2,214 ad spend</td></tr>
-                <tr><td><Link href="/case-studies/webinar-65k-revenue-on-2184-ad-spend">Webinar funnel</Link></td><td>$65K revenue on $2,184 ad spend</td></tr>
               </tbody>
             </table></div>
             <p>Browse every <Link href="/case-studies/coaching-consulting-funnels">coaching and consulting funnel case study</Link> or read <Link href="/blog/how-to-build-a-high-ticket-funnel">how to build a high-ticket funnel</Link>.</p>
