@@ -1,13 +1,28 @@
 # AI voice agent script template
 
 URL: https://www.funnelsthatprint.com/templates/ai-voice-agent-script
-Last updated: 2026-11-05
+Last updated: 2026-12-27
 
-This **AI voice agent script** template gives you everything an AI caller needs to call new leads, qualify them and book appointments: a system prompt with guardrails, a call flow that opens with AI disclosure, objection replies, a voicemail and the fields to write back to your CRM. It is built for speed-to-lead calls to people who consented at opt-in.
+This **AI voice agent script** template is a ready call flow for AI callers: an opening that says it is an AI, a need check, three or four qualifying questions, a booking step with two time options, objection replies, a voicemail and CRM handoff fields. It is built for speed-to-lead calls to people who consented at opt-in.
 
 ## What should an AI voice agent script include?
 
 A clear role and goal, an opening line that discloses the caller is an AI, a short need check, three or four qualifying questions in order, a booking step with two time options, replies to common objections, a voicemail, and rules for opt-outs and handing off to a human. Keep each turn under 20 seconds.
+
+## AI agent call flow script at a glance
+
+Each step of the call flow has one job. Keep every agent turn under 20 seconds and ask one question at a time.
+
+| Step | Example line | Goal |
+| --- | --- | --- |
+| 1. Opening and disclosure | "This is {agent_name}, an AI assistant with {company}. Do you have two minutes?" | Say it is an AI, get permission to continue |
+| 2. Confirm the need | "Can you tell me a little about what is going on with {topic}?" | Hear the problem in their words |
+| 3. Qualify | "How soon are you hoping to get this done?" | Three or four qualifiers in order, with a polite exit if not a fit |
+| 4. Book | "I have {slot 1} or {slot 2}. Which works better?" | A confirmed time on the real calendar |
+| 5. Close | "Is there anything you want {human_name} to know before the appointment?" | Notes for the person who takes the appointment |
+| Voicemail | "I will send you a text with a link to book." | A booking link by text when nobody answers |
+
+The same flow works for inbound callbacks. For more sales call script examples with qualifiers by industry, pair it with our [lead qualification questions](https://www.funnelsthatprint.com/templates/lead-qualification-questions), and see how the agent runs live on the [AI appointment setter](https://www.funnelsthatprint.com/ai-appointment-setter) page.
 
 ## How to use this template
 
