@@ -155,12 +155,12 @@ export const INDUSTRY_PAGES: SeoPage[] = [
     kind: "industry",
     keyword: "hvac lead generation",
     serviceType: "HVAC lead generation funnel",
-    title: "HVAC Lead Generation Funnel for Installs and Tune-Ups",
-    description: "An HVAC lead generation funnel that separates emergency repairs, tune-ups and replacements, then books them fast. Real cases from $5.57 per lead.",
+    title: "HVAC Lead Generation Funnels: Leads From $5.57 Each",
+    description: "HVAC lead generation funnels that sort repairs, tune-ups and replacements, then book them fast. Real cases: 326 leads at $5.57. Book an HVAC strategy call.",
     eyebrow: "Funnels for HVAC companies",
     h1: "An HVAC lead generation funnel that routes repair, tune-up and replacement leads",
     intro:
-      "An <strong>HVAC lead generation funnel</strong> has to handle three very different buyers: someone whose AC just died in July, someone who wants a cheap seasonal tune-up, and someone pricing a full system replacement. Treating them the same wastes the high-value ones. Our HVAC builds sort them in the first question, and our cases include 326 leads at $5.57 and 5,628 booked appointments.",
+      "An <strong>HVAC lead generation funnel</strong> sorts three buyers in the first question: the emergency repair, the seasonal tune-up and the full system replacement, so the high-value jobs get called first. Our HVAC builds have produced 326 leads at $5.57 each and 5,628 booked appointments, with every lead going straight into your CRM and calendar.",
     quick: {
       q: "How is an HVAC lead generation funnel different from other home service funnels?",
       a: "HVAC demand is seasonal and split between urgent repairs, low-ticket maintenance and high-ticket replacements. The funnel asks the job type first, routes emergencies to an immediate call, books tune-ups straight onto the calendar, and sends replacement leads to a comfort consultant with financing information ready.",
@@ -168,12 +168,13 @@ export const INDUSTRY_PAGES: SeoPage[] = [
     sections: [
       {
         h2: "HVAC lead generation: the channels compared",
-        html: `<p>Most HVAC companies get leads from five places. They differ in who else gets the same lead, how fast it turns into a booked job, and whether you own the system afterwards.</p>
+        html: `<p>Most HVAC companies get leads from six places. They differ in who else gets the same lead, how fast it turns into a booked job, and whether you own the system afterwards.</p>
 <div class="table-wrap"><table><thead><tr><th>Channel</th><th>How you pay</th><th>Is the lead yours alone?</th><th>Best for</th></tr></thead><tbody>
 <tr><td>Google Local Services Ads</td><td>Per lead</td><td>Yes, the homeowner calls you</td><td>Emergency repair calls in peak season</td></tr>
 <tr><td>Google Search ads</td><td>Per click</td><td>Yes</td><td>High-intent searches like "AC repair near me"</td></tr>
 <tr><td>Google Business Profile and local SEO</td><td>Time and content, no media cost</td><td>Yes</td><td>Steady inbound calls once reviews build up</td></tr>
 <tr><td>Meta ads into a funnel</td><td>Per impression</td><td>Yes</td><td>Tune-up offers, replacement estimates and maintenance plans, at volume</td></tr>
+<tr><td>Pay-per-call networks (buying inbound calls)</td><td>Per qualified call</td><td>Check the contract: some calls are exclusive, some are not</td><td>Phones ringing without running your own ads</td></tr>
 <tr><td>Shared lead marketplaces</td><td>Per lead</td><td>Often no, the same request can go to several contractors</td><td>Filling gaps, if you can call back within minutes</td></tr>
 </tbody></table></div>
 <p>Search channels catch demand that already exists. Meta ads create it, which is why they suit tune-ups and replacements that homeowners put off until prompted. Whatever the channel, the job is won by the first company to call back, so <a href="/speed-to-lead">speed to lead</a> matters more than the source. The rest of this page shows the funnel we put behind Meta ads, the channel we run for HVAC clients.</p>`,
@@ -223,7 +224,7 @@ export const INDUSTRY_PAGES: SeoPage[] = [
     ],
     related: ["/case-studies/hvac-lead-generation", "/speed-to-lead", "/ai-voice-agents", "/funnels-for/roofing", "/funnels-for/solar", "/funnels-for/home-services", "/templates/lead-qualification-questions", "/funnels-for/pressure-washing", "/ai-answering-service", "/ai-answering-service/phoenix-az", "/ai-answering-service/florida", "/ai-answering-service/miami-fl"],
     parent: HUB,
-    updated: U,
+    updated: "2026-12-27",
   },
   {
     path: "/funnels-for/solar",
