@@ -765,12 +765,12 @@ Reply "1" -> send times or book. Reply "2" -> set a 90-day task. Reply "3" -> re
     path: "/templates/ai-voice-agent-script",
     kind: "template",
     keyword: "ai voice agent script",
-    title: "AI Voice Agent Script Template: Prompt + Call Flow",
-    description: "Free AI voice agent script: system prompt, AI disclosure opening, qualifying questions, booking flow, objection replies, voicemail and CRM handoff fields.",
+    title: "AI Voice Agent Script Template: Call Flow and Examples",
+    description: "Free AI voice agent script with a full call flow: AI disclosure opening, qualifying questions, booking, objections and voicemail. Copy the template now.",
     eyebrow: "Free template",
     h1: "AI voice agent script template",
     intro:
-      "This <strong>AI voice agent script</strong> template gives you everything an AI caller needs to call new leads, qualify them and book appointments: a system prompt with guardrails, a call flow that opens with AI disclosure, objection replies, a voicemail and the fields to write back to your CRM. It is built for speed-to-lead calls to people who consented at opt-in.",
+      "This <strong>AI voice agent script</strong> template is a ready call flow for AI callers: an opening that says it is an AI, a need check, three or four qualifying questions, a booking step with two time options, objection replies, a voicemail and CRM handoff fields. It is built for speed-to-lead calls to people who consented at opt-in.",
     template: { file: "ai-voice-agent-script.txt", body: `AI VOICE AGENT SCRIPT TEMPLATE
 Funnels That Print | funnelsthatprint.com/templates/ai-voice-agent-script
 
@@ -860,6 +860,21 @@ Compliance note: get prior consent to call and text at opt-in, honor opt-outs im
     },
     sections: [
       {
+        h2: "AI agent call flow script at a glance",
+        html: `<p>Each step of the call flow has one job. Keep every agent turn under 20 seconds and ask one question at a time.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Step</th><th>Example line</th><th>Goal</th></tr></thead>
+<tbody>
+<tr><td>1. Opening and disclosure</td><td>"This is {agent_name}, an AI assistant with {company}. Do you have two minutes?"</td><td>Say it is an AI, get permission to continue</td></tr>
+<tr><td>2. Confirm the need</td><td>"Can you tell me a little about what is going on with {topic}?"</td><td>Hear the problem in their words</td></tr>
+<tr><td>3. Qualify</td><td>"How soon are you hoping to get this done?"</td><td>Three or four qualifiers in order, with a polite exit if not a fit</td></tr>
+<tr><td>4. Book</td><td>"I have {slot 1} or {slot 2}. Which works better?"</td><td>A confirmed time on the real calendar</td></tr>
+<tr><td>5. Close</td><td>"Is there anything you want {human_name} to know before the appointment?"</td><td>Notes for the person who takes the appointment</td></tr>
+<tr><td>Voicemail</td><td>"I will send you a text with a link to book."</td><td>A booking link by text when nobody answers</td></tr>
+</tbody></table></div>
+<p>The same flow works for inbound callbacks. For more sales call script examples with qualifiers by industry, pair it with our <a href="/templates/lead-qualification-questions">lead qualification questions</a>, and see how the agent runs live on the <a href="/ai-appointment-setter">AI appointment setter</a> page.</p>`,
+      },
+      {
         h2: "How to use this template",
         html: `<ol>
 <li><strong>Fill Part A</strong> with your company, offer and the facts the agent may share. Anything not listed should be handed to a person.</li>
@@ -910,7 +925,7 @@ Compliance note: get prior consent to call and text at opt-in, honor opt-outs im
     ],
     related: ["/templates", "/ai-voice-agents", "/ai-appointment-setter", "/glossary/ai-voice-agent", "/tools/ai-voice-agent-roi-calculator", "/blog/ai-calling-for-lead-generation", "/ai-receptionist"],
     parent: HUB,
-    updated: U,
+    updated: "2026-12-27",
   },
   {
     path: "/templates/no-show-reminder-sequence",

@@ -333,11 +333,11 @@ export const CASE_INDUSTRIES: CaseIndustry[] = [
     niches: ["Low-Ticket Offers"],
     label: "Low-Ticket",
     hubTitle: "Low-Ticket Funnel Case Studies",
-    hubMetaTitle: "Low-Ticket & Self-Liquidating Offer Funnel Case Studies",
+    hubMetaTitle: "Low-Ticket Funnel Case Studies: $847K From a $27 Offer",
     hubDescription:
-      "Low-ticket and self-liquidating offer funnel results: front-end sales, buyers, ROAS and revenue from $7 to $97 offers with order bumps and upsells.",
+      "Low-ticket funnel case studies: a self-liquidating offer that made $847,307, $135,143 on $36,198 of ads and 132 sales at 11.7x ROAS. Book a strategy call.",
     intro: [
-      "Low-ticket offers, usually $7 to $97, turn cold traffic into buyers and pay for the ads on the front end. The profit comes from order bumps, upsells and the backend offer sold to the buyer list.",
+      "Low-ticket funnel case studies show how a $7 to $97 front-end offer turns cold traffic into buyers who pay for the ads. Our best self-liquidating offer recovered 112% of ad spend on day zero and went on to $847,307; another made $135,143 from 892 sales on $36,198. Profit comes from bumps, upsells and the backend.",
       "These cases show front-end sales, buyer counts, ROAS and revenue for low-ticket funnels. The $847,307 self-liquidating offer result has its own full breakdown.",
     ],
     build: [

@@ -32,3 +32,5 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | 2026-12-26 (owner request) | sitewide | WhatsApp number changed to +1 929 706 3144 on all buttons, contact page, llms.txt and agent data; call number unchanged | n/a | n/a |
 | 2026-12-26 (owner request) | /crm-automation, /ai-appointment-setter, /speed-to-lead, /ai-answering-service, /ai-receptionist | Internal links (exempt) to not-yet-read pages: /gohighlevel-white-label, /lead-reactivation (2), /blog/how-to-choose-an-answering-service (2), /blog/ai-receptionist-cost (2) | n/a | n/a |
 | 2026-12-26 (evening) | / | Internal links (exempt): "More guides" text row under the guides block linking 8 pages Google has not read yet | n/a | n/a |
+| 2026-12-27 (morning) | /case-studies/low-ticket-funnels | Title with $847K result, description with CTA, 55-word direct answer with real results | low ticket funnel case studies | 21.4 |
+| 2026-12-27 (morning) | /templates/ai-voice-agent-script | Title for call flow searches, description with CTA, 57-word opening, call flow at a glance table, 2 internal links | ai voice agent script | 31.7 ("agent scripts for call flow" 15.5) |
