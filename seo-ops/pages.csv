@@ -214,7 +214,7 @@ url,type,main_keyword,word_count,unique_words,shared_pct,indexable,in_sitemap,la
 /case-studies/low-ticket-funnel-69652-in-8-days-at-3-65x,case-studies,,247,68,62,no,no,,0,,shared>40% unique<600
 /case-studies/low-ticket-funnel-79k-in-revenue,case-studies,,339,175,42,no,no,,1,94,shared>40% unique<600
 /case-studies/low-ticket-funnel-86k-revenue-on-29k-ad-spend,case-studies,,287,121,50,no,no,,1,10,shared>40% unique<600
-/case-studies/low-ticket-funnels,case-studies,,1057,643,27,yes,yes,,8,51.6,ok
+/case-studies/low-ticket-funnels,case-studies,low ticket funnel case studies,1057,643,27,yes,yes,27 Dec 2026,8,51.6,ok
 /case-studies/med-spa-0-50-cost-per-lead,case-studies,,333,159,46,no,no,,0,,shared>40% unique<600
 /case-studies/med-spa-1011-leads,case-studies,,450,247,38,yes,yes,,10,54,unique<600
 /case-studies/med-spa-11-leads,case-studies,,227,35,73,no,no,,1,95,shared>40% unique<600
@@ -422,7 +422,7 @@ url,type,main_keyword,word_count,unique_words,shared_pct,indexable,in_sitemap,la
 /team/gaurav-kapoor,team,,795,635,10,yes,yes,,0,,ok
 /team/rahul-kapoor,team,,877,708,10,yes,yes,,2,8,ok
 /templates,hub-or-service,free sales funnel templates,1260,,,yes,yes,,7,36.7,ok
-/templates/ai-voice-agent-script,templates,ai voice agent script,1990,1558,18,yes,yes,,15,68.9,ok
+/templates/ai-voice-agent-script,templates,ai voice agent script,1990,1558,18,yes,yes,27 Dec 2026,15,68.9,ok
 /templates/email-nurture-sequence,templates,email nurture sequence template,1734,1215,25,yes,yes,,0,,ok
 /templates/funnel-copy-template,templates,sales funnel copy template,1834,1375,21,yes,yes,,0,,ok
 /templates/funnel-kpi-dashboard,templates,funnel kpi dashboard template,1699,1328,19,yes,yes,,0,,ok
