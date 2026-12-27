@@ -1,9 +1,9 @@
 # An HVAC lead generation funnel that routes repair, tune-up and replacement leads
 
 URL: https://www.funnelsthatprint.com/funnels-for/hvac
-Last updated: 2026-11-05
+Last updated: 2026-12-27
 
-An **HVAC lead generation funnel** has to handle three very different buyers: someone whose AC just died in July, someone who wants a cheap seasonal tune-up, and someone pricing a full system replacement. Treating them the same wastes the high-value ones. Our HVAC builds sort them in the first question, and our cases include 326 leads at $5.57 and 5,628 booked appointments.
+An **HVAC lead generation funnel** sorts three buyers in the first question: the emergency repair, the seasonal tune-up and the full system replacement, so the high-value jobs get called first. Our HVAC builds have produced 326 leads at $5.57 each and 5,628 booked appointments, with every lead going straight into your CRM and calendar.
 
 ## How is an HVAC lead generation funnel different from other home service funnels?
 
@@ -11,7 +11,7 @@ HVAC demand is seasonal and split between urgent repairs, low-ticket maintenance
 
 ## HVAC lead generation: the channels compared
 
-Most HVAC companies get leads from five places. They differ in who else gets the same lead, how fast it turns into a booked job, and whether you own the system afterwards.
+Most HVAC companies get leads from six places. They differ in who else gets the same lead, how fast it turns into a booked job, and whether you own the system afterwards.
 
 | Channel | How you pay | Is the lead yours alone? | Best for |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ Most HVAC companies get leads from five places. They differ in who else gets the
 | Google Search ads | Per click | Yes | High-intent searches like "AC repair near me" |
 | Google Business Profile and local SEO | Time and content, no media cost | Yes | Steady inbound calls once reviews build up |
 | Meta ads into a funnel | Per impression | Yes | Tune-up offers, replacement estimates and maintenance plans, at volume |
+| Pay-per-call networks (buying inbound calls) | Per qualified call | Check the contract: some calls are exclusive, some are not | Phones ringing without running your own ads |
 | Shared lead marketplaces | Per lead | Often no, the same request can go to several contractors | Filling gaps, if you can call back within minutes |
 
 Search channels catch demand that already exists. Meta ads create it, which is why they suit tune-ups and replacements that homeowners put off until prompted. Whatever the channel, the job is won by the first company to call back, so [speed to lead](https://www.funnelsthatprint.com/speed-to-lead) matters more than the source. The rest of this page shows the funnel we put behind Meta ads, the channel we run for HVAC clients.
