@@ -151,12 +151,12 @@ const jsonLd = {
       sameAs: SOCIAL_PROFILES.map((s) => s.url),
       // The phone number is the WhatsApp line already published on every page
       // (src/lib/whatsapp.ts) and in llms.txt.
-      telephone: "+91-96256-95456",
+      telephone: "+1-929-706-3144",
       email: "info@funnelsthatprint.com",
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "sales & client strategy",
-        telephone: "+91-96256-95456",
+        telephone: "+1-929-706-3144",
         email: "info@funnelsthatprint.com",
         availableLanguage: ["English"],
         url: `${BASE_URL}/book-a-call`,
@@ -262,7 +262,7 @@ const jsonLd = {
       url: BASE_URL,
       image: `${BASE_URL}/img/og/funnels-that-print-og.jpg`,
       priceRange: "$999 to $1,999 one-time builds",
-      telephone: "+91-96256-95456",
+      telephone: "+1-929-706-3144",
       email: "info@funnelsthatprint.com",
       description:
         "Custom conversion journeys built around your offer, audience, and sales process. From first click to booked call.",
