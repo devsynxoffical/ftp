@@ -4,9 +4,9 @@ export const WHATSAPP_NUMBER = "19297063144";
 /** WhatsApp number as shown to visitors. */
 export const WHATSAPP_DISPLAY = "+1 929 706 3144";
 /** Click-to-call number (separate line from WhatsApp). */
-export const PHONE_NUMBER = "919625695456";
+export const PHONE_NUMBER = "19297063144";
 export const PHONE_HREF = `tel:+${PHONE_NUMBER}`;
-export const PHONE_DISPLAY = "+91 96256 95456";
+export const PHONE_DISPLAY = "+1 929 706 3144";
 const SITE = "https://www.funnelsthatprint.com";
 
 /**
