@@ -35,3 +35,7 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | 2026-12-27 (morning) | /case-studies/low-ticket-funnels | Title with $847K result, description with CTA, 55-word direct answer with real results | low ticket funnel case studies | 21.4 |
 | 2026-12-27 (morning) | /templates/ai-voice-agent-script | Title for call flow searches, description with CTA, 57-word opening, call flow at a glance table, 2 internal links | ai voice agent script | 31.7 ("agent scripts for call flow" 15.5) |
 | 2026-12-27 (evening) | /funnels-for/hvac | Title with $5.57 result, description with CTA, 54-word opening, pay-per-call row in channels table | hvac lead generation | 17.4 ("buy hvac inbound calls" 16.3) |
+| 2026-12-28 (morning) | /blog/gohighlevel-pricing | Title with the three plan prices, description with CTA, 50-word opening, setup section links to the agency vs freelancer comparison | gohighlevel pricing | 22.5 (19 to 25 Dec) |
+| 2026-12-28 (morning) | /compare | Description with CTA, 52-word opening, links to 5 comparison pages the hub did not list | funnel software and service comparisons | 18 (19 to 25 Dec) |
+| 2026-12-28 (morning) | /case-studies/all | Intent: link to /case-studies with anchor "sales funnel case studies" (exempt) | sales funnel case studies (owned by /case-studies) | /case-studies 41.7, /case-studies/all 68.3 |
+| 2026-12-28 (morning) | seo-ops/data, keywords.csv | Monday refresh: Pages.csv and Countries.csv (27 Sep to 25 Dec); weekly positions for 58 tracked keywords | n/a | n/a |

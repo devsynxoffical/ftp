@@ -69,7 +69,8 @@ export default function AllCaseStudiesPage() {
             <h1 className="h1 d">All {total} case studies by industry</h1>
             <p className="lead">
               Every documented client result in one place. Each entry links to its own page with the reported figures,
-              the full breakdown and the original post. Jump to an industry:
+              the full breakdown and the original post. For the best results by funnel type, start with our{" "}
+              <Link href="/case-studies">sales funnel case studies</Link>. Jump to an industry:
             </p>
             <ul className="all-jump">
               {groups.map(({ ind, cards }) => (
