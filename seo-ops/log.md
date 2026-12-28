@@ -40,3 +40,4 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | 2026-12-28 (morning) | /case-studies/all | Intent: link to /case-studies with anchor "sales funnel case studies" (exempt) | sales funnel case studies (owned by /case-studies) | /case-studies 41.7, /case-studies/all 68.3 |
 | 2026-12-28 (morning) | seo-ops/data, keywords.csv | Monday refresh: Pages.csv and Countries.csv (27 Sep to 25 Dec); weekly positions for 58 tracked keywords | n/a | n/a |
 | 2026-12-28 (owner request) | sitewide | Call buttons, schema telephone, llms.txt, markdown and agent data switched from +91 96256 95456 to +1 929 706 3144 (same as WhatsApp) | n/a | n/a |
+| 2026-12-28 (evening) | none | No content change: remaining candidates under 5 impressions a week; audit and live check clean | n/a | n/a |
