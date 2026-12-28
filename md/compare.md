@@ -1,9 +1,9 @@
 # Funnel software and service comparisons
 
 URL: https://www.funnelsthatprint.com/compare
-Last updated: 2026-11-05
+Last updated: 2026-12-28
 
-These **funnel software and service comparisons** come from building on the platforms, not from affiliate tables. We have shipped 275+ documented client results since 2019 on GoHighLevel, ClickFunnels, HubSpot and custom stacks, and each comparison below says plainly where the other option wins, what it costs as of November 2026, and who should pick it.
+These **funnel software and service comparisons** come from building on the platforms, not from affiliate tables. We have shipped 275+ documented client results since 2019 on GoHighLevel, ClickFunnels, HubSpot and custom stacks. Each comparison says where the other option wins, what it costs as of November 2026, and who should pick it.
 
 ## Which funnel platform or service should I choose?
 
@@ -15,12 +15,17 @@ Pick by where your funnel ends. Booked-call offers usually belong in GoHighLevel
 - [GoHighLevel vs Systeme.io](https://www.funnelsthatprint.com/compare/gohighlevel-vs-systeme-io): a CRM-first platform for booked calls against a low-cost, beginner-friendly builder for courses and simple funnels.
 - [ClickFunnels vs Kajabi](https://www.funnelsthatprint.com/compare/clickfunnels-vs-kajabi): the best checkout and upsell flow against the best course and community hosting.
 - [GoHighLevel vs ClickFunnels for lead generation](https://www.funnelsthatprint.com/blog/gohighlevel-vs-clickfunnels-lead-generation-2026): our long-form breakdown of the two platforms most clients ask about.
+- [GoHighLevel alternatives](https://www.funnelsthatprint.com/compare/gohighlevel-alternatives): seven platforms compared for businesses that want a CRM, funnels or both.
+- [ClickFunnels alternatives](https://www.funnelsthatprint.com/compare/clickfunnels-alternatives): six funnel builders compared on checkout, follow-up and price.
+- [GoHighLevel pricing](https://www.funnelsthatprint.com/blog/gohighlevel-pricing): the three plans, the usage fees on top and which plan to choose.
 
 ## Service and format comparisons
 
 - [AI voice agent vs human setter](https://www.funnelsthatprint.com/compare/ai-voice-agent-vs-human-setter): cost per booked appointment, speed, coverage and where people still beat software.
 - [Funnel agency vs freelancer](https://www.funnelsthatprint.com/compare/funnel-agency-vs-freelancer): price, accountability and when hiring a single specialist is the smarter call.
 - [High-ticket VSL vs interactive quiz funnel](https://www.funnelsthatprint.com/blog/high-ticket-vsl-vs-interactive-quiz-funnel-2026): which front end to put in front of cold traffic, and the hybrid we build most often.
+- [VSL funnel vs webinar funnel](https://www.funnelsthatprint.com/compare/vsl-funnel-vs-webinar-funnel): which format books more calls for a high-ticket offer.
+- [Meta Pixel vs Conversions API](https://www.funnelsthatprint.com/compare/meta-pixel-vs-conversions-api): what each tracks, and why most lead funnels need both.
 
 ## How we write these comparisons
 
