@@ -42,3 +42,4 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | 2026-12-28 (owner request) | sitewide | Call buttons, schema telephone, llms.txt, markdown and agent data switched from +91 96256 95456 to +1 929 706 3144 (same as WhatsApp) | n/a | n/a |
 | 2026-12-28 (evening) | none | No content change: remaining candidates under 5 impressions a week; audit and live check clean | n/a | n/a |
 | 2026-12-29 (morning) | / | Internal links (exempt) in More guides to /blog/business-calls-going-to-voicemail and /ai-agents; rechecks: /ai-agents 82.1 to 52.7, /glossary/crm-pipeline 74.1 to 54.6, voicemail post 6.5 | n/a | n/a |
+| 2026-12-29 (evening) | none | Checks only, nothing unlocked | n/a | n/a |
