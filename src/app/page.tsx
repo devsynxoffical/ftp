@@ -57,6 +57,8 @@ export default function Home() {
           { href: "/blog/ai-receptionist-cost", label: "AI receptionist cost" },
           { href: "/blog/how-to-choose-an-answering-service", label: "how to choose an answering service" },
           { href: "/lead-reactivation", label: "database lead reactivation" },
+          { href: "/blog/business-calls-going-to-voicemail", label: "why business calls go to voicemail" },
+          { href: "/ai-agents", label: "AI sales agents" },
           { href: "/services", label: "all services" },
         ]}
       />
