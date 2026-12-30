@@ -1,9 +1,9 @@
 # Med Spa Lead Generation with a Patient Acquisition Funnel That Books
 
 URL: https://www.funnelsthatprint.com/funnels-for/med-spas
-Last updated: 2026-11-29
+Last updated: 2026-12-30
 
-A med spa funnel is the core of effective **med spa marketing**: it sells a first visit, not a single treatment. The intro offer brings a new client through the door; the consultation, follow-up and rebooking turn them into someone worth thousands a year. Built as a patient acquisition funnel, it runs from ad to booked consult to rebooking. Our med spa results include $639,000 in revenue from 178 clients and $11,700 from $590 of ad spend.
+**Med spa lead generation** works best as a funnel that sells a first visit, not a single treatment: an intro offer, a short form, instant SMS follow-up, online booking with a deposit and reminders. Rebooking turns new clients into repeat ones. Our med spa results include $639,000 in revenue from 178 clients and $11,700 from $590 of ad spend.
 
 ## What should a med spa funnel include?
 
