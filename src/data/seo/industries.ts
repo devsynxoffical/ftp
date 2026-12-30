@@ -542,11 +542,11 @@ export const INDUSTRY_PAGES: SeoPage[] = [
     keyword: "med spa lead generation",
     serviceType: "Med spa funnel",
     title: "Med Spa Lead Generation Funnel That Books Consults | FTP",
-    description: "Med spa lead generation funnels with intro offers, deposits and reminders. Results include $639,000 from 178 clients and $11,700 from $590 in ads.",
+    description: "Med spa lead generation funnels with intro offers, deposits and reminders. Results include $639,000 from 178 clients. Book a med spa strategy call.",
     eyebrow: "Funnels for med spas and aesthetic clinics",
     h1: "Med Spa Lead Generation with a Patient Acquisition Funnel That Books",
     intro:
-      "A med spa funnel is the core of effective <strong>med spa marketing</strong>: it sells a first visit, not a single treatment. The intro offer brings a new client through the door; the consultation, follow-up and rebooking turn them into someone worth thousands a year. Built as a patient acquisition funnel, it runs from ad to booked consult to rebooking. Our med spa results include $639,000 in revenue from 178 clients and $11,700 from $590 of ad spend.",
+      "<strong>Med spa lead generation</strong> works best as a funnel that sells a first visit, not a single treatment: an intro offer, a short form, instant SMS follow-up, online booking with a deposit and reminders. Rebooking turns new clients into repeat ones. Our med spa results include $639,000 in revenue from 178 clients and $11,700 from $590 of ad spend.",
     quick: {
       q: "What should a med spa funnel include?",
       a: "An intro offer page, a short qualification form, instant SMS follow-up, online booking with a deposit, and reminders before the appointment. Each step protects your show rate. Builds start at $999 and go live in 5 to 10 days; published results include $639,000 from 178 clients and $11,700 from $590 in ad spend.",
@@ -637,7 +637,7 @@ export const INDUSTRY_PAGES: SeoPage[] = [
     ],
     related: ["/case-studies/med-spa-marketing", "/ai-appointment-setter", "/crm-automation", "/funnels-for/dentists", "/funnels-for/gyms", "/funnels-for/ecommerce", "/templates/no-show-reminder-sequence", "/blog/quiz-funnel-examples", "/ai-voice-agents/dental-clinics", "/ai-answering-service/new-york-ny", "/ai-answering-service", "/ai-receptionist", "/blog/med-spa-patient-acquisition", "/ai-answering-service/los-angeles-ca", "/ai-answering-service/miami-fl"],
     parent: HUB,
-    updated: "2026-11-29",
+    updated: "2026-12-30",
   },
   {
     path: "/funnels-for/personal-injury-lawyers",
