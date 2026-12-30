@@ -1,7 +1,7 @@
 # Lead qualification questions with a scoring model
 
 URL: https://www.funnelsthatprint.com/templates/lead-qualification-questions
-Last updated: 2026-11-05
+Last updated: 2026-12-30
 
 These **lead qualification questions** cover need, timing, authority, budget, fit and commitment, with industry-specific fit questions for home services, personal injury, mortgage, coaching, B2B and med spas. A simple scoring model tells you which leads go straight to a closer and which go to nurture.
 

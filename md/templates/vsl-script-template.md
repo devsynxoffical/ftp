@@ -1,7 +1,7 @@
 # VSL script template for high-ticket offers
 
 URL: https://www.funnelsthatprint.com/templates/vsl-script-template
-Last updated: 2026-11-05
+Last updated: 2026-12-30
 
 This **VSL script template** is the seven-part structure we use for video sales letters that book calls for coaching, consulting, agency and professional service offers. It is timed for an 8 to 15 minute video, uses {placeholders} for every variable, and ends with a checklist to run before you record.
 
