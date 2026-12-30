@@ -43,3 +43,5 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | 2026-12-28 (evening) | none | No content change: remaining candidates under 5 impressions a week; audit and live check clean | n/a | n/a |
 | 2026-12-29 (morning) | / | Internal links (exempt) in More guides to /blog/business-calls-going-to-voicemail and /ai-agents; rechecks: /ai-agents 82.1 to 52.7, /glossary/crm-pipeline 74.1 to 54.6, voicemail post 6.5 | n/a | n/a |
 | 2026-12-29 (evening) | none | Checks only, nothing unlocked | n/a | n/a |
+| 2026-12-30 (morning) | /templates/lead-qualification-questions | Description with call to action (151 chars); updated date | lead qualification questions | 14.8 |
+| 2026-12-30 (morning) | /templates/vsl-script-template | Description with call to action (152 chars); updated date | vsl script template | 12.5 |

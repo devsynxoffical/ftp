@@ -426,10 +426,10 @@ url,type,main_keyword,word_count,unique_words,shared_pct,indexable,in_sitemap,la
 /templates/email-nurture-sequence,templates,email nurture sequence template,1734,1215,25,yes,yes,,0,,ok
 /templates/funnel-copy-template,templates,sales funnel copy template,1834,1375,21,yes,yes,,0,,ok
 /templates/funnel-kpi-dashboard,templates,funnel kpi dashboard template,1699,1328,19,yes,yes,,0,,ok
-/templates/lead-qualification-questions,templates,lead qualification questions,1731,1321,21,yes,yes,,2,12,ok
+/templates/lead-qualification-questions,templates,lead qualification questions,1731,1321,21,yes,yes,2026-12-30,2,12,ok
 /templates/no-show-reminder-sequence,templates,no-show reminder sequence,1728,1291,22,yes,yes,,1,6,ok
 /templates/sms-follow-up-templates,templates,sms follow up templates,1857,1409,20,yes,yes,,19,50.7,ok
-/templates/vsl-script-template,templates,,1982,1573,17,yes,yes,,1,37,ok
+/templates/vsl-script-template,templates,vsl script template,1982,1573,17,yes,yes,2026-12-30,1,37,ok
 /tools,hub-or-service,sales funnel calculators,1401,,,yes,yes,,9,60,ok
 /tools/ai-voice-agent-roi-calculator,tools,ai voice agent roi calculator,1627,1212,21,yes,yes,,5,60.4,ok
 /tools/cost-per-lead-calculator,tools,cost per lead calculator,2234,1790,16,yes,yes,25 Dec 2026,13,79.2,ok
