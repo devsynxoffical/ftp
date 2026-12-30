@@ -68,7 +68,7 @@ export const TEMPLATE_PAGES: SeoPage[] = [
     kind: "template",
     keyword: "vsl script template",
     title: "VSL Script Template for High-Ticket Offers (Free)",
-    description: "Free VSL script template for high-ticket offers: hook, story, problem, three-pillar method, proof stack, offer and close, timed for an 8 to 15 min video.",
+    description: "VSL script template for high-ticket offers: hook, story, problem, method, proof, offer and close, timed for an 8 to 15 minute video. Copy it free today.",
     eyebrow: "Free template",
     h1: "VSL script template for high-ticket offers",
     intro:
@@ -232,7 +232,7 @@ CHECKLIST BEFORE RECORDING
     ],
     related: ["/templates", "/vsl-funnels", "/glossary/vsl", "/templates/funnel-copy-template", "/tools/funnel-conversion-calculator", "/blog/how-to-build-a-high-ticket-funnel", "/blog/vsl-funnel-examples", "/compare/vsl-funnel-vs-webinar-funnel"],
     parent: HUB,
-    updated: U,
+    updated: "2026-12-30",
   },
   {
     path: "/templates/funnel-copy-template",
@@ -1090,7 +1090,7 @@ CRM RULES
     kind: "template",
     keyword: "lead qualification questions",
     title: "Lead Qualification Questions by Industry (Scored)",
-    description: "Free lead qualification questions for forms, quizzes, AI agents and setters: need, timing, authority, budget and fit by industry, with a scoring model.",
+    description: "Lead qualification questions for forms, quizzes, AI agents and setters: need, timing, budget and fit by industry, plus a scoring model. Copy them free.",
     eyebrow: "Free template",
     h1: "Lead qualification questions with a scoring model",
     intro:
@@ -1229,7 +1229,7 @@ WRITING RULES
     ],
     related: ["/templates", "/quiz-funnels", "/glossary/crm-pipeline", "/templates/ai-voice-agent-script", "/tools/cost-per-lead-calculator", "/blog/ai-sales-funnels-voice-lead-qualification-2026", "/blog/quiz-funnel-examples"],
     parent: HUB,
-    updated: U,
+    updated: "2026-12-30",
   },
   {
     path: "/templates/funnel-kpi-dashboard",
