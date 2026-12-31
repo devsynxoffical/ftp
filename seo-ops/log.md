@@ -47,3 +47,4 @@ Seven day rule: a page's content or metadata is not edited again within 7 days o
 | 2026-12-30 (morning) | /templates/vsl-script-template | Description with call to action (152 chars); updated date | vsl script template | 12.5 |
 | 2026-12-30 (evening) | /funnels-for/med-spas | Description with call to action (147 chars); 59-word direct answer opening paragraph; updated date | med spa lead generation | 12.5 |
 | 2026-12-31 (morning) | /funnels-for/home-services | Title with result (54 chars); description with call to action (154); 55-word direct answer opening; updated date | home services funnel | 29.9 |
+| 2026-12-31 (evening) | /blog/gohighlevel-vs-clickfunnels-lead-generation-2026 | Title under 60 (54); description with call to action (151); direct answer moved to first paragraph (intent fix); updated date | gohighlevel vs clickfunnels | 10.0 |
