@@ -1,9 +1,9 @@
 # A home services funnel that books estimates before competitors call back
 
 URL: https://www.funnelsthatprint.com/funnels-for/home-services
-Last updated: 2026-11-05
+Last updated: 2026-12-31
 
-A **home services funnel** covers a wide range of trades, from plumbing and electrical to windows, gutters, remodeling and landscaping. The common thread is a homeowner with a specific job, a short attention span and several companies to choose from. Our home services builds have produced 337 booked appointments on $1,621 of spend and leads as low as $5.10.
+A **home services funnel** turns a homeowner with a specific job into a booked estimate: a job-specific offer, a short quiz on job type, scope and zip code, a verified phone number, then an instant call or text. Speed wins, because homeowners contact several companies. Our builds produced 337 booked appointments on $1,621 of spend.
 
 ## What makes a home services funnel convert?
 
