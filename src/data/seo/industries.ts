@@ -1017,12 +1017,12 @@ export const INDUSTRY_PAGES: SeoPage[] = [
     kind: "industry",
     keyword: "home services funnel",
     serviceType: "Home services funnel",
-    title: "Home Services Funnel That Books Estimates Fast",
-    description: "A home services funnel for remodeling, plumbing, windows and more: job-type quiz, verified phones and instant booking. 337 appointments on $1,621.",
+    title: "Home Services Funnel: 337 Appointments on $1,621 Spend",
+    description: "Home services funnel for plumbing, remodeling, windows and more: job-type quiz, verified phones, instant booking. 337 appointments on $1,621. Book a call.",
     eyebrow: "Funnels for home service companies",
     h1: "A home services funnel that books estimates before competitors call back",
     intro:
-      "A <strong>home services funnel</strong> covers a wide range of trades, from plumbing and electrical to windows, gutters, remodeling and landscaping. The common thread is a homeowner with a specific job, a short attention span and several companies to choose from. Our home services builds have produced 337 booked appointments on $1,621 of spend and leads as low as $5.10.",
+      "A <strong>home services funnel</strong> turns a homeowner with a specific job into a booked estimate: a job-specific offer, a short quiz on job type, scope and zip code, a verified phone number, then an instant call or text. Speed wins, because homeowners contact several companies. Our builds produced 337 booked appointments on $1,621 of spend.",
     quick: {
       q: "What makes a home services funnel convert?",
       a: "A job-specific offer, a short quiz on job type, scope, timeline and zip code, a verified phone number, then an instant call or text that books an estimate. Speed decides most jobs, because homeowners often contact three companies. Reviews, license details and clear service areas build the trust that closes.",
@@ -1082,7 +1082,7 @@ export const INDUSTRY_PAGES: SeoPage[] = [
     ],
     related: ["/case-studies/solar-home-services-lead-generation", "/speed-to-lead", "/ai-appointment-setter", "/funnels-for/roofing", "/funnels-for/hvac", "/funnels-for/solar", "/templates/lead-qualification-questions", "/funnels-for/pressure-washing", "/ai-answering-service", "/ai-answering-service/new-york-ny", "/ai-receptionist"],
     parent: HUB,
-    updated: U,
+    updated: "2026-12-31",
   },
   {
     path: "/funnels-for/gyms",
