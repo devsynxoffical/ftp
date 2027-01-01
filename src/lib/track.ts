@@ -18,6 +18,8 @@ const META_EVENT: Record<string, string> = {
   phone_click: "Contact",
   booking_click: "Schedule",
   generate_lead: "Lead",
+  // Newsletter sign-ups are sign_up in GA4 but stay a Lead in Meta, as before.
+  sign_up: "Lead",
 };
 
 export function track(event: string, params: Params = {}) {

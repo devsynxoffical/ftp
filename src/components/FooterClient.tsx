@@ -142,7 +142,7 @@ export default function FooterClient({ latestGuides }: { latestGuides: FooterLin
     }
     setNlError("");
     setSubscribed(true);
-    track("generate_lead", { method: "newsletter_footer", page_path: window.location.pathname });
+    track("sign_up", { method: "newsletter_footer", page_path: window.location.pathname });
   };
 
   return (
