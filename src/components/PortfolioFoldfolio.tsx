@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useCallback, useRef } from "react";
 import { FUNNELS_LIST } from "@/data/siteContent";
+import { track } from "@/lib/track";
 
 export default function PortfolioFoldfolio() {
   const [funnelIndex, setFunnelIndex] = useState(0);
@@ -251,6 +252,8 @@ export default function PortfolioFoldfolio() {
     const body = `Name: ${name}\nEmail: ${email}\nWebsite: ${site}\nMonthly ad spend: ${spend}\nNeeds: ${selectedNeeds.join(
       ", "
     )}\n\n${msg}`;
+
+    track("lead_email_fallback", { method: "portfolio_form", page_path: window.location.pathname });
 
     window.location.href = `mailto:info@funnelsthatprint.com?subject=${encodeURIComponent(
       "New funnel enquiry from " + name

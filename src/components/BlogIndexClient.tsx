@@ -64,7 +64,7 @@ export default function BlogIndexClient({ posts }: { posts: BlogCard[] }) {
     setNewsletterError("");
     setSubmitted(true);
     setNewsletterEmail("");
-    track("generate_lead", { method: "newsletter_blog", page_path: "/blog" });
+    track("sign_up", { method: "newsletter_blog", page_path: "/blog" });
   };
 
   return (
