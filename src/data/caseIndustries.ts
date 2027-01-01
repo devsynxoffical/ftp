@@ -267,12 +267,12 @@ export const CASE_INDUSTRIES: CaseIndustry[] = [
     niches: ["Coaching & Consulting", "Webinar"],
     label: "Coaching",
     hubTitle: "Coaching, Consulting & Webinar Funnel Case Studies",
-    hubMetaTitle: "Coaching, Consulting & Webinar Funnel Case Studies",
+    hubMetaTitle: "Coaching & Webinar Funnel Case Studies: $1.52M Result",
     hubDescription:
-      "High-ticket coaching, consulting and webinar funnel results: booked calls, cost per lead, revenue and ROAS from VSL, application and webinar funnels.",
+      "High-ticket coaching, consulting and webinar funnel case studies with booked calls, cost per lead, revenue and ROAS, plus a $1.52M result. Book a call.",
     intro: [
-      "Coaches and consultants sell high-ticket offers through a sales call or a webinar. The economics depend on cost per booked call, show rate and close rate, not on cheap leads.",
-      "The cases below cover application funnels, VSL funnels and live and automated webinars, with booked calls, revenue and ROAS where reported. They include the $1.52M consulting result documented in full on its own page.",
+      "These coaching, consulting and webinar funnel case studies show how high-ticket offers sell through a sales call or a webinar. Results depend on cost per booked call, show rate and close rate, not on cheap leads. The cases cover application, VSL and webinar funnels, including a $1.52M consulting result.",
+      "Each case lists booked calls, revenue and ROAS where reported, and the $1.52M result is documented in full on its own page.",
     ],
     build: [
       { title: "Diagnostic or VSL front end", body: "A short diagnostic quiz or a focused VSL qualifies the prospect before the calendar." },
