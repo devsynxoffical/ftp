@@ -5,7 +5,7 @@ export const PLAN_POSTS_A: BlogPost[] = [
   {
     slug: "how-much-does-a-sales-funnel-cost",
     metaTitle: "How Much Does a Sales Funnel Cost? 2026 Pricing Guide",
-    metaDescription: "How much does a sales funnel cost in 2026? Honest ranges for DIY, freelancers and agencies, what drives the price, and our fixed $999 to $1,999 builds.",
+    metaDescription: "How much does a sales funnel cost in 2026? DIY, freelancer and agency price ranges, funnel audit cost, and our fixed $999 to $1,999 builds. Get a quote.",
     keyTakeaways: [
       "A sales funnel costs $0 beyond software if you build it yourself, a few hundred to a few thousand dollars from a freelancer, and several thousand to five figures, often plus a monthly retainer, from a full-service agency. The build fee is rarely the biggest number; ad spend and lost leads are.",
       "Price is driven by five things: copy, number of pages, CRM and automation depth, tracking, and who owns the result after launch.",
@@ -18,7 +18,7 @@ export const PLAN_POSTS_A: BlogPost[] = [
     category: "Funnel Architecture",
     author: AUTHORS.gaurav,
     publishedAt: "2026-11-05",
-    updatedAt: "2026-12-24",
+    updatedAt: "2027-01-02",
     readTime: "10 min read",
     image: "/img/blog/how-much-does-a-sales-funnel-cost.jpg",
     imageAlt: "Notebook with a funnel budget worksheet next to a laptop showing a landing page, a checkout page and a CRM pipeline",
@@ -46,8 +46,9 @@ export const PLAN_POSTS_A: BlogPost[] = [
       { id: "payback-math", title: "6. Payback Math: Will the Funnel Pay for Itself?" },
       { id: "build-timeline", title: "7. What Happens During a 5 to 10 Day Build" },
       { id: "red-flags", title: "8. Red Flags in Funnel Quotes" },
-      { id: "how-to-choose", title: "9. How to Choose the Right Budget Level" },
-      { id: "faq", title: "10. Frequently Asked Questions" },
+      { id: "funnel-audit-cost", title: "9. How Much Does a Funnel Audit Cost?" },
+      { id: "how-to-choose", title: "10. How to Choose the Right Budget Level" },
+      { id: "faq", title: "11. Frequently Asked Questions" },
     ],
     faqs: [
       {
@@ -84,13 +85,6 @@ export const PLAN_POSTS_A: BlogPost[] = [
 <section id="what-you-pay-for">
   <h2>1. What You Are Actually Paying For</h2>
   <p><strong>How much does a sales funnel cost?</strong> Building it yourself costs $0 beyond a funnel builder subscription, a freelancer typically charges a few hundred to a few thousand dollars, and a full-service agency charges several thousand to five figures, often with a monthly retainer. Our fixed builds are $999 to $1,999 one-time. Where you land depends less on the pages and more on everything around them. A sales funnel is the full path from ad click to sale: the landing page or quiz, the offer, the checkout or booking calendar, the follow-up that reaches the lead, and the tracking that tells your ad platform which leads became customers. A quote that only covers pages is pricing a fraction of the system.</p>
-  <p>Since 2019 we have built and documented more than 275 client results, from $5 roofing leads to a <a href="/milliondollarcasestudy">$1.52M high-ticket consulting funnel</a>. The funnels that paid back fastest were rarely the most expensive. They were the ones where the build included the parts that most quotes leave out: instant follow-up, reminders and server-side tracking.</p>
-  <p>If you are new to the terminology, our <a href="/glossary/sales-funnel">sales funnel glossary entry</a> explains each stage. This guide focuses on money: what each option costs, what drives the number up, and how to judge whether a funnel is worth it before you sign anything.</p>
-</section>
-
-<section id="market-ranges">
-  <h2>2. Price Ranges: DIY vs Freelancer vs Agency</h2>
-  <p>There are three ways to get a funnel built, and each sits in a very different price band. The ranges below describe what we typically see when prospects show us quotes they have received. They are not a survey, and your quotes may differ.</p>
   <div class="table-wrap">
     <table class="data-table">
       <thead>
@@ -104,6 +98,13 @@ export const PLAN_POSTS_A: BlogPost[] = [
       </tbody>
     </table>
   </div>
+  <p>Since 2019 we have built and documented more than 275 client results, from $5 roofing leads to a <a href="/milliondollarcasestudy">$1.52M high-ticket consulting funnel</a>. The funnels that paid back fastest were rarely the most expensive. They were the ones where the build included the parts that most quotes leave out: instant follow-up, reminders and server-side tracking.</p>
+  <p>If you are new to the terminology, our <a href="/glossary/sales-funnel">sales funnel glossary entry</a> explains each stage. This guide focuses on money: what each option costs, what drives the number up, and how to judge whether a funnel is worth it before you sign anything.</p>
+</section>
+
+<section id="market-ranges">
+  <h2>2. Price Ranges: DIY vs Freelancer vs Agency</h2>
+  <p>There are three ways to get a funnel built, and each sits in a very different price band. The ranges in the table at the top describe what we typically see when prospects show us quotes they have received. They are not a survey, and your quotes may differ.</p>
   <p>DIY looks cheapest, but your time is the cost. Most owners we talk to spent weeks wiring tools together and still had no follow-up running. Freelancers can be excellent for pages, though few build the CRM and tracking layers. We compare the trade-offs in detail in <a href="/compare/funnel-agency-vs-freelancer">funnel agency vs freelancer</a>.</p>
 </section>
 
@@ -204,8 +205,15 @@ export const PLAN_POSTS_A: BlogPost[] = [
   </ul>
 </section>
 
+<section id="funnel-audit-cost">
+  <h2>9. How Much Does a Funnel Audit Cost?</h2>
+  <p>A funnel audit measures the funnel you already have before anything is changed. We do not publish a fixed audit price. If you go ahead with a funnel rebuild with us, the <a href="/sales-funnel-audit">sales funnel audit</a> is included as the first step rather than charged separately.</p>
+  <p>The audit follows every stage from ad click to sale, reports how many people entered and left each step and the ad spend attached to it, and ranks each leak by the revenue it costs per month. That ranking is what keeps a rebuild budget small: you pay to fix the costliest leak first instead of replacing pages that already work.</p>
+  <p>An audit makes sense when cost per lead looks fine but sales do not follow, when show rates are falling, or before you raise ad spend. To put a number on one common leak before the audit, run the <a href="/tools/no-show-cost-calculator">no-show cost calculator</a>.</p>
+</section>
+
 <section id="how-to-choose">
-  <h2>9. How to Choose the Right Budget Level</h2>
+  <h2>10. How to Choose the Right Budget Level</h2>
   <ul>
     <li><strong>You are pre-revenue and testing an idea:</strong> start DIY on an inexpensive builder and validate the offer with a small ad budget.</li>
     <li><strong>You have proven copy and a CRM you like:</strong> a design-only build is enough.</li>
