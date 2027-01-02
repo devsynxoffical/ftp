@@ -2,7 +2,7 @@
 
 URL: https://www.funnelsthatprint.com/blog/how-much-does-a-sales-funnel-cost
 Author: Gaurav Kapoor
-Published: 2026-11-05 · Updated: 2026-12-24
+Published: 2026-11-05 · Updated: 2027-01-02
 
 ## Key takeaways
 
@@ -15,20 +15,20 @@ Published: 2026-11-05 · Updated: 2026-12-24
 
 **How much does a sales funnel cost?** Building it yourself costs $0 beyond a funnel builder subscription, a freelancer typically charges a few hundred to a few thousand dollars, and a full-service agency charges several thousand to five figures, often with a monthly retainer. Our fixed builds are $999 to $1,999 one-time. Where you land depends less on the pages and more on everything around them. A sales funnel is the full path from ad click to sale: the landing page or quiz, the offer, the checkout or booking calendar, the follow-up that reaches the lead, and the tracking that tells your ad platform which leads became customers. A quote that only covers pages is pricing a fraction of the system.
 
-Since 2019 we have built and documented more than 275 client results, from $5 roofing leads to a [$1.52M high-ticket consulting funnel](https://www.funnelsthatprint.com/milliondollarcasestudy). The funnels that paid back fastest were rarely the most expensive. They were the ones where the build included the parts that most quotes leave out: instant follow-up, reminders and server-side tracking.
-
-If you are new to the terminology, our [sales funnel glossary entry](https://www.funnelsthatprint.com/glossary/sales-funnel) explains each stage. This guide focuses on money: what each option costs, what drives the number up, and how to judge whether a funnel is worth it before you sign anything.
-
-## 2. Price Ranges: DIY vs Freelancer vs Agency
-
-There are three ways to get a funnel built, and each sits in a very different price band. The ranges below describe what we typically see when prospects show us quotes they have received. They are not a survey, and your quotes may differ.
-
 | Option | Typical upfront cost | Ongoing cost | What you usually get |
 | --- | --- | --- | --- |
 | DIY with a funnel builder | $0 beyond software | Software subscription plus usage | Templates, your own copy, basic email; you do the integration work |
 | Freelancer | A few hundred to a few thousand dollars | Hourly for changes | Pages built to your copy; automation and tracking vary widely |
 | Full-service agency | Several thousand to five figures | Often a monthly retainer | Strategy, copy, pages, CRM, ads management; ownership terms vary |
 | **Funnels That Print** | **$999 to $1,999 one-time** | **Software and usage only** | **Fixed scope, live in 5 to 10 business days, you own everything** |
+
+Since 2019 we have built and documented more than 275 client results, from $5 roofing leads to a [$1.52M high-ticket consulting funnel](https://www.funnelsthatprint.com/milliondollarcasestudy). The funnels that paid back fastest were rarely the most expensive. They were the ones where the build included the parts that most quotes leave out: instant follow-up, reminders and server-side tracking.
+
+If you are new to the terminology, our [sales funnel glossary entry](https://www.funnelsthatprint.com/glossary/sales-funnel) explains each stage. This guide focuses on money: what each option costs, what drives the number up, and how to judge whether a funnel is worth it before you sign anything.
+
+## 2. Price Ranges: DIY vs Freelancer vs Agency
+
+There are three ways to get a funnel built, and each sits in a very different price band. The ranges in the table at the top describe what we typically see when prospects show us quotes they have received. They are not a survey, and your quotes may differ.
 
 DIY looks cheapest, but your time is the cost. Most owners we talk to spent weeks wiring tools together and still had no follow-up running. Freelancers can be excellent for pages, though few build the CRM and tracking layers. We compare the trade-offs in detail in [funnel agency vs freelancer](https://www.funnelsthatprint.com/compare/funnel-agency-vs-freelancer).
 
@@ -124,7 +124,15 @@ Whether you hire us or anyone else, these are the signs that a low quote will tu
 - **Tracking described as "pixel installed".** Browser-only tracking misses a large share of conversions. Ask about server-side events.
 - **Unlimited revisions with no defined scope.** It sounds generous but usually means the project has no end date.
 
-## 9. How to Choose the Right Budget Level
+## 9. How Much Does a Funnel Audit Cost?
+
+A funnel audit measures the funnel you already have before anything is changed. We do not publish a fixed audit price. If you go ahead with a funnel rebuild with us, the [sales funnel audit](https://www.funnelsthatprint.com/sales-funnel-audit) is included as the first step rather than charged separately.
+
+The audit follows every stage from ad click to sale, reports how many people entered and left each step and the ad spend attached to it, and ranks each leak by the revenue it costs per month. That ranking is what keeps a rebuild budget small: you pay to fix the costliest leak first instead of replacing pages that already work.
+
+An audit makes sense when cost per lead looks fine but sales do not follow, when show rates are falling, or before you raise ad spend. To put a number on one common leak before the audit, run the [no-show cost calculator](https://www.funnelsthatprint.com/tools/no-show-cost-calculator).
+
+## 10. How to Choose the Right Budget Level
 
 - **You are pre-revenue and testing an idea:** start DIY on an inexpensive builder and validate the offer with a small ad budget.
 - **You have proven copy and a CRM you like:** a design-only build is enough.
